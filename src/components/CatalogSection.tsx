@@ -1,9 +1,15 @@
 'use client'
 
-import React, { useState, useMemo } from 'react'
+import React, { useState, useMemo, useEffect } from 'react'
 import carsData from '@/data/cars.json'
 import { CarCard, CarItem } from '@/components/CarCard'
-import { useApp, DURATION_TIERS, calculateDailyPrice, getTierLabel } from '@/context/AppContext'
+import {
+  useApp,
+  DURATION_TIERS,
+  calculateDailyPrice,
+  getTierLabel,
+  RentalDuration,
+} from '@/context/AppContext'
 import { TRANSLATIONS } from '@/context/translations'
 
 const allCars = carsData as CarItem[]
@@ -17,20 +23,43 @@ function getCarBrand(carName: string): string {
 
 type SortOption = 'price-asc' | 'price-desc' | 'brand-asc'
 
-export const CatalogSection: React.FC<{ limit?: number; showFilters?: boolean }> = ({
+export interface CatalogSectionProps {
+  limit?: number
+  showFilters?: boolean
+  initialCategory?: 'all' | 'suv' | 'sedan' | 'cabrio' | 'minivan'
+  initial7Seats?: boolean
+  initialHybrid?: boolean
+  initialAwd?: boolean
+  initialNoDeposit?: boolean
+  initialDuration?: RentalDuration
+}
+
+export const CatalogSection: React.FC<CatalogSectionProps> = ({
   limit,
   showFilters = true,
+  initialCategory = 'all',
+  initial7Seats = false,
+  initialHybrid = false,
+  initialAwd = false,
+  initialNoDeposit = false,
+  initialDuration,
 }) => {
   const { lang, duration, setDuration, t } = useApp()
 
-  const [category, setCategory] = useState<'all' | 'suv' | 'sedan' | 'cabrio' | 'minivan'>('all')
+  const [category, setCategory] = useState<'all' | 'suv' | 'sedan' | 'cabrio' | 'minivan'>(initialCategory)
   const [selectedBrand, setSelectedBrand] = useState<string>('all')
   const [sortBy, setSortBy] = useState<SortOption>('price-asc')
-  const [filter7Seats, setFilter7Seats] = useState(false)
-  const [filterHybrid, setFilterHybrid] = useState(false)
+  const [filter7Seats, setFilter7Seats] = useState(initial7Seats)
+  const [filterHybrid, setFilterHybrid] = useState(initialHybrid)
   const [filterCarplay, setFilterCarplay] = useState(false)
-  const [filterAwd, setFilterAwd] = useState(false)
-  const [filterNoDeposit, setFilterNoDeposit] = useState(false)
+  const [filterAwd, setFilterAwd] = useState(initialAwd)
+  const [filterNoDeposit, setFilterNoDeposit] = useState(initialNoDeposit)
+
+  useEffect(() => {
+    if (initialDuration) {
+      setDuration(initialDuration)
+    }
+  }, [initialDuration])
 
   const allBrands = useMemo(() => {
     const counts: Record<string, number> = {}

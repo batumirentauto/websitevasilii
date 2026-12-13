@@ -5,11 +5,12 @@ import { GeistMono } from 'geist/font/mono'
 import { GeistSans } from 'geist/font/sans'
 import React from 'react'
 
-import { draftMode } from 'next/headers'
+import { draftMode, headers } from 'next/headers'
 import { InitTheme } from '@/providers/Theme/InitTheme'
 import { Providers } from '@/providers'
 import { mergeOpenGraph } from '@/utilities/mergeOpenGraph'
 import { getServerSideURL } from '@/utilities/getURL'
+import { DEFAULT_LOCALE, isRtlLocale, isValidLocale, Locale } from '@/i18n/config'
 import './globals.css'
 
 import { AdminBar } from '@/components/AdminBar'
@@ -24,9 +25,18 @@ export const revalidate = 0
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const { isEnabled } = await draftMode()
+  const headersList = await headers()
+  const rawLocale = headersList.get('x-locale')
+  const locale: Locale = isValidLocale(rawLocale) ? rawLocale : DEFAULT_LOCALE
+  const dir = isRtlLocale(locale) ? 'rtl' : 'ltr'
 
   return (
-    <html className={cn(GeistSans.variable, GeistMono.variable)} lang="en" suppressHydrationWarning>
+    <html
+      className={cn(GeistSans.variable, GeistMono.variable)}
+      lang={locale}
+      dir={dir}
+      suppressHydrationWarning
+    >
       <head>
         <InitTheme />
         <link href="/favicon.svg?v=20261001-v2" rel="icon" type="image/svg+xml" />
@@ -36,10 +46,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <link href="/favicon.ico?v=20261001-v2" rel="shortcut icon" />
         <link href="/apple-touch-icon.png?v=20261001-v2" rel="apple-touch-icon" sizes="180x180" />
         <link href="/apple-touch-icon-precomposed.png?v=20261001-v2" rel="apple-touch-icon-precomposed" sizes="180x180" />
-        <JsonLd />
+        <JsonLd locale={locale} />
       </head>
       <body className="bg-[#FFFFFF] text-[#1D1D1F] antialiased selection:bg-black selection:text-white">
-        <AppProvider>
+        <AppProvider initialLocale={locale}>
           <Providers>
             <AdminBar
               adminBarProps={{

@@ -54,7 +54,7 @@ interface HomePageProps {
 export default function HomePage({
   initialCity,
 }: HomePageProps = {}) {
-  const { lang, city, setCity } = useApp()
+  const { lang, city, setCity, lp } = useApp()
   const t = TRANSLATIONS[lang] || TRANSLATIONS.en || TRANSLATIONS.ru
 
   React.useEffect(() => {
@@ -70,19 +70,6 @@ export default function HomePage({
   const heroHeadline = initialCity
     ? (LOCAL_CITY_H1[city]?.[lang] || LOCAL_CITY_H1[initialCity]?.[lang] || t.heroTitle)
     : t.heroTitle
-
-  React.useEffect(() => {
-    if (!initialCity) {
-      document.title =
-        lang === 'ru'
-          ? 'Прокат автомобилей в Грузии с подачей в аэропорты Тбилиси, Кутаиси и Батуми — VASILII RENT'
-          : lang === 'ua'
-          ? 'Оренда авто в Грузії з подачею в аеропорти Тбілісі, Кутаїсі та Батумі — VASILII RENT'
-          : lang === 'tr'
-          ? 'Tiflis, Kutaisi ve Batum Havalimanı Teslimatlı Gürcistan Araç Kiralama — VASILII RENT'
-          : 'Car Rental in Georgia from 1 Day (Zero Deposit) — VASILII RENT'
-    }
-  }, [lang, initialCity])
 
   return (
     <div className="bg-[#FFFFFF]">
@@ -318,7 +305,7 @@ export default function HomePage({
             <p className="text-sm text-[#86868B] mt-1">{t.featuredSubtitle}</p>
           </div>
           <Link
-            href="/#catalog"
+            href={lp('/#catalog')}
             className="text-xs font-semibold text-[#0071E3] hover:underline flex items-center gap-1"
           >
             <span>{t.btnViewAll}</span>
@@ -521,7 +508,7 @@ export default function HomePage({
               </p>
             </div>
             <Link
-              href="/faq#payment-methods"
+              href={lp('/faq#payment-methods')}
               className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0071E3] hover:underline shrink-0"
             >
               <span>{lang === 'ru' ? 'Подробнее в FAQ' : 'More in FAQ'}</span>
@@ -609,7 +596,7 @@ export default function HomePage({
       <section className="max-w-7xl mx-auto px-4 sm:px-6 pb-12">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <Link
-            href="/faq"
+            href={lp('/faq')}
             className="p-6 bg-white rounded-3xl border border-black/[0.06] hover:border-[#0071E3]/40 hover:shadow-lg transition-all flex items-center justify-between group"
           >
             <div className="flex items-center gap-4">
@@ -636,7 +623,7 @@ export default function HomePage({
           </Link>
 
           <Link
-            href="/guide"
+            href={lp('/guide')}
             className="p-6 bg-white rounded-3xl border border-black/[0.06] hover:border-[#34C759]/40 hover:shadow-lg transition-all flex items-center justify-between group"
           >
             <div className="flex items-center gap-4">

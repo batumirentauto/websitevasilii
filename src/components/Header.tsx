@@ -3,8 +3,10 @@
 import React, { useState, useEffect } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
+import { usePathname, useRouter } from 'next/navigation'
 import { useApp, City, Currency, Lang, PHONE_NUMBER, getCityName } from '@/context/AppContext'
 import { TRANSLATIONS } from '@/context/translations'
+import { localizePath } from '@/i18n/config'
 
 const LANG_OPTIONS: { code: Lang; label: string; flag: string }[] = [
   { code: 'en', label: 'English', flag: '🇬🇧' },
@@ -20,8 +22,16 @@ const LANG_OPTIONS: { code: Lang; label: string; flag: string }[] = [
 ]
 
 export const Header: React.FC = () => {
-  const { city, setCity, currency, setCurrency, lang, setLang } = useApp()
+  const { city, setCity, currency, setCurrency, lang, setLang, lp } = useApp()
+  const router = useRouter()
+  const pathname = usePathname() || '/'
   const t = TRANSLATIONS[lang] || TRANSLATIONS.en || TRANSLATIONS.ru
+
+  const handleLangChange = (nextLang: Lang) => {
+    setLang(nextLang)
+    const nextUrl = localizePath(pathname, nextLang)
+    router.push(nextUrl)
+  }
 
   const [scrolled, setScrolled] = useState(false)
   const [langMenuOpen, setLangMenuOpen] = useState(false)
@@ -66,10 +76,10 @@ export const Header: React.FC = () => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
         {/* Brandmark */}
-        <Link href="/" className="flex items-center gap-2 group shrink-0">
+        <Link href={lp('/')} className="flex items-center gap-2 group shrink-0">
           <Image
             src="/images/vsl-logo-black.png"
-            alt="VASILII RENT — Прокат автомобилей в Грузии"
+            alt="VASILII RENT — Car Rental in Georgia"
             width={120}
             height={52}
             className="h-9 md:h-10 w-auto object-contain transition-transform group-hover:scale-105"
@@ -82,7 +92,7 @@ export const Header: React.FC = () => {
           {(['batumi', 'tbilisi', 'kutaisi'] as City[]).map((cKey) => (
             <Link
               key={cKey}
-              href={`/${cKey}`}
+              href={lp(`/${cKey}`)}
               onClick={() => setCity(cKey)}
               className={`px-3 py-1 rounded-full transition-all duration-200 ${
                 city === cKey
@@ -97,23 +107,23 @@ export const Header: React.FC = () => {
 
         {/* Center Desktop Navigation */}
         <nav className="hidden md:flex items-center gap-5 lg:gap-6 text-sm font-medium text-[#6E6E73] shrink-0">
-          <Link href="/#catalog" className="hover:text-[#1D1D1F] transition-colors">
+          <Link href={lp('/#catalog')} className="hover:text-[#1D1D1F] transition-colors">
             {t.navVehicles}
           </Link>
-          <Link href="/reviews" className="hover:text-[#1D1D1F] transition-colors">
+          <Link href={lp('/reviews')} className="hover:text-[#1D1D1F] transition-colors">
             {t.navReviews}
           </Link>
-          <Link href="/terms" className="hover:text-[#1D1D1F] transition-colors">
+          <Link href={lp('/terms')} className="hover:text-[#1D1D1F] transition-colors">
             {t.navTerms}
           </Link>
-          <Link href="/guide" className="hover:text-[#1D1D1F] transition-colors">
+          <Link href={lp('/guide')} className="hover:text-[#1D1D1F] transition-colors">
             {t.navGuide || 'Памятка'}
           </Link>
-          <Link href="/contacts" className="hover:text-[#1D1D1F] transition-colors">
+          <Link href={lp('/contacts')} className="hover:text-[#1D1D1F] transition-colors">
             {t.navContacts}
           </Link>
           <Link
-            href="/sos"
+            href={lp('/sos')}
             className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFF5F5] hover:bg-[#FFE5E5] text-[#FF3B30] text-xs font-bold border border-[#FF3B30]/25 transition-all shadow-xs shrink-0"
           >
             <span>🚨</span>
@@ -159,7 +169,7 @@ export const Header: React.FC = () => {
                 {LANG_OPTIONS.map((opt) => (
                   <button
                     key={opt.code}
-                    onClick={() => setLang(opt.code)}
+                    onClick={() => handleLangChange(opt.code)}
                     className={`w-full px-4 py-2 text-left text-xs font-medium flex items-center gap-2.5 hover:bg-[#F5F5F7] transition-colors ${
                       lang === opt.code ? 'text-[#1D1D1F] font-bold bg-[#F5F5F7]' : 'text-[#6E6E73]'
                     }`}
@@ -222,7 +232,7 @@ export const Header: React.FC = () => {
               {(['batumi', 'tbilisi', 'kutaisi'] as City[]).map((cKey) => (
                 <Link
                   key={cKey}
-                  href={`/${cKey}`}
+                  href={lp(`/${cKey}`)}
                   onClick={() => {
                     setCity(cKey)
                     setMobileMenuOpen(false)
@@ -241,42 +251,42 @@ export const Header: React.FC = () => {
 
           <div className="flex flex-col gap-3 pt-2 text-base font-semibold text-[#1D1D1F]">
             <Link
-              href="/#catalog"
+              href={lp('/#catalog')}
               onClick={() => setMobileMenuOpen(false)}
               className="py-1 hover:text-[#0071E3]"
             >
               {t.navVehicles}
             </Link>
             <Link
-              href="/reviews"
+              href={lp('/reviews')}
               onClick={() => setMobileMenuOpen(false)}
               className="py-1 hover:text-[#0071E3]"
             >
               {t.navReviews}
             </Link>
             <Link
-              href="/terms"
+              href={lp('/terms')}
               onClick={() => setMobileMenuOpen(false)}
               className="py-1 hover:text-[#0071E3]"
             >
               {t.navTerms}
             </Link>
             <Link
-              href="/guide"
+              href={lp('/guide')}
               onClick={() => setMobileMenuOpen(false)}
               className="py-1 hover:text-[#0071E3]"
             >
               {t.navGuide || 'Памятка водителю'}
             </Link>
             <Link
-              href="/contacts"
+              href={lp('/contacts')}
               onClick={() => setMobileMenuOpen(false)}
               className="py-1 hover:text-[#0071E3]"
             >
               {t.navContacts}
             </Link>
             <Link
-              href="/sos"
+              href={lp('/sos')}
               onClick={() => setMobileMenuOpen(false)}
               className="py-2 px-3 rounded-2xl bg-[#FFF5F5] border border-[#FF3B30]/20 text-[#FF3B30] font-bold flex items-center gap-2"
             >

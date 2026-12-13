@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react'
 import Image from 'next/image'
+import Link from 'next/link'
 import { useApp, DURATION_TIERS, calculateDailyPrice, RentalDuration, getTierLabel, Lang } from '@/context/AppContext'
 import { TRANSLATIONS } from '@/context/translations'
 
@@ -88,7 +89,7 @@ export function getExtensionHourlyRate(dailyPriceGel: number): number {
 }
 
 export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
-  const { formatPrice, getBookingLink, lang, duration: globalDuration, t } = useApp()
+  const { formatPrice, getBookingLink, lang, duration: globalDuration, lp, t } = useApp()
 
   const [activeImageIdx, setActiveImageIdx] = useState(0)
   const [modalOpen, setModalOpen] = useState(false)
@@ -134,7 +135,13 @@ export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
           <div className="flex items-start justify-between gap-2">
             <div>
               <h3 className="font-semibold text-lg text-[#1D1D1F] tracking-tight group-hover:text-black transition-colors">
-                {car.name}
+                <Link
+                  href={lp(`/cars/${car.slug}`)}
+                  onClick={(e) => e.stopPropagation()}
+                  className="hover:text-[#0071E3] transition-colors"
+                >
+                  {car.name}
+                </Link>
               </h3>
               <p className="text-xs text-[#86868B] font-normal mt-0.5">
                 {car.year} • {formatFuel(car.fuelType, lang)} • {formatTransmission(car.transmission, lang)} • <span className="text-[#6E6E73]">{t.orSimilarCar || 'или аналогичный'}</span>

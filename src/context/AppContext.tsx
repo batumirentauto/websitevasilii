@@ -2,6 +2,14 @@
 
 import React, { createContext, useContext, useState, useEffect } from 'react'
 import { TRANSLATIONS } from './translations'
+import {
+  DEFAULT_LOCALE,
+  Locale,
+  appLangToLocale,
+  localeToAppLang,
+  localizePath,
+  isValidLocale,
+} from '@/i18n/config'
 
 export type Currency = 'GEL' | 'USD' | 'EUR'
 export type City = 'batumi' | 'tbilisi' | 'kutaisi'
@@ -221,7 +229,9 @@ interface AppContextType {
   city: City
   setCity: (city: City) => void
   lang: Lang
+  locale: Locale
   setLang: (lang: Lang) => void
+  lp: (path: string) => string
   t: (typeof TRANSLATIONS)['ru']
   duration: RentalDuration
   setDuration: (d: RentalDuration) => void
@@ -244,42 +254,52 @@ interface AppContextType {
 
 const AppContext = createContext<AppContextType | null>(null)
 
-export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+export const AppProvider: React.FC<{
+  children: React.ReactNode
+  initialLocale?: Locale
+}> = ({ children, initialLocale = DEFAULT_LOCALE }) => {
   const [currency, setCurrencyState] = useState<Currency>('GEL')
   const [city, setCityState] = useState<City>('batumi')
-  const [lang, setLangState] = useState<Lang>('en')
+  const [lang, setLangState] = useState<Lang>(localeToAppLang(initialLocale))
   const [duration, setDurationState] = useState<RentalDuration>('1-2')
+
+  // Sync language whenever URL locale changes during client-side navigation
+  useEffect(() => {
+    const nextLang = localeToAppLang(initialLocale)
+    setLangState(nextLang)
+    try {
+      document.documentElement.lang = initialLocale
+      document.documentElement.dir = initialLocale === 'ar' || initialLocale === 'fa' ? 'rtl' : 'ltr'
+    } catch {}
+  }, [initialLocale])
 
   useEffect(() => {
     try {
       if (typeof window !== 'undefined') {
         const params = new URLSearchParams(window.location.search)
+        const pathname = window.location.pathname.toLowerCase()
 
-        // 1. Language from URL (?lang=... or ?l=...)
-        const rawUrlLang = (params.get('lang') || params.get('l'))?.toLowerCase()
-        const urlLang = (rawUrlLang === 'uk' ? 'ua' : rawUrlLang) as Lang
-        const validLangs: Lang[] = ['en', 'ru', 'ua', 'tr', 'ar', 'fa', 'pl', 'de', 'it', 'fr']
-        if (urlLang && validLangs.includes(urlLang)) {
-          setLangState(urlLang)
-          localStorage.setItem('vasilii_lang', urlLang)
-          document.documentElement.lang = urlLang === 'ua' ? 'uk' : urlLang
-          document.documentElement.dir = urlLang === 'ar' || urlLang === 'fa' ? 'rtl' : 'ltr'
+        // 1. Language from URL path segment (/[locale]/...) takes highest priority for SEO consistency
+        const firstSeg = pathname.split('/')[1]
+        if (isValidLocale(firstSeg)) {
+          const pathLang = localeToAppLang(firstSeg)
+          setLangState(pathLang)
+          localStorage.setItem('vasilii_lang', pathLang)
+          document.documentElement.lang = firstSeg
+          document.documentElement.dir = firstSeg === 'ar' || firstSeg === 'fa' ? 'rtl' : 'ltr'
         } else {
-          const rawSavedLang = localStorage.getItem('vasilii_lang')
-          const savedLang = (rawSavedLang === 'uk' ? 'ua' : rawSavedLang) as Lang
-          if (savedLang && validLangs.includes(savedLang)) {
-            setLangState(savedLang)
-            document.documentElement.lang = savedLang === 'ua' ? 'uk' : savedLang
-            document.documentElement.dir = savedLang === 'ar' || savedLang === 'fa' ? 'rtl' : 'ltr'
-          } else {
-            setLangState('en')
-            document.documentElement.lang = 'en'
-            document.documentElement.dir = 'ltr'
+          const rawUrlLang = (params.get('lang') || params.get('l'))?.toLowerCase()
+          const urlLang = (rawUrlLang === 'uk' ? 'ua' : rawUrlLang) as Lang
+          const validLangs: Lang[] = ['en', 'ru', 'ua', 'tr', 'ar', 'fa', 'pl', 'de', 'it', 'fr']
+          if (urlLang && validLangs.includes(urlLang)) {
+            setLangState(urlLang)
+            localStorage.setItem('vasilii_lang', urlLang)
+            document.documentElement.lang = urlLang === 'ua' ? 'uk' : urlLang
+            document.documentElement.dir = urlLang === 'ar' || urlLang === 'fa' ? 'rtl' : 'ltr'
           }
         }
 
         // 2. City from URL path or param (?city=... or ?c=...)
-        const pathname = window.location.pathname.toLowerCase()
         let pathCity: City | null = null
         if (pathname.includes('/batumi')) pathCity = 'batumi'
         else if (pathname.includes('/tbilisi')) pathCity = 'tbilisi'
@@ -421,6 +441,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     }
   }
 
+  const currentLocale = appLangToLocale(lang)
+  const lp = (path: string) => localizePath(path, currentLocale)
+
   return (
     <AppContext.Provider
       value={{
@@ -429,7 +452,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         city,
         setCity,
         lang,
+        locale: currentLocale,
         setLang,
+        lp,
         t: TRANSLATIONS[lang] || TRANSLATIONS.en || TRANSLATIONS.ru,
         duration,
         setDuration,
