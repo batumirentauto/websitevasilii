@@ -1,3 +1,5 @@
+import { trackGaEvent } from '@/utilities/ga4'
+
 export const YM_COUNTER_ID = Number(process.env.NEXT_PUBLIC_YM_ID) || 115100311
 
 export const YM_GOALS = {
@@ -47,6 +49,18 @@ export function reachGoal(goal: YmGoalName, params?: YmParams): void {
     }
   } catch {
     // Never break UX if analytics is blocked by adblockers
+  }
+
+  // Mirror all goals and micro-conversions to Google Analytics 4
+  trackGaEvent(goal, params)
+
+  // Also emit GA4's recommended generate_lead event for primary leads
+  if (goal === YM_GOALS.LEAD_ANY) {
+    trackGaEvent('generate_lead', {
+      ...params,
+      currency: 'GEL',
+      value: typeof params?.price_gel === 'number' ? params.price_gel : undefined,
+    })
   }
 }
 
