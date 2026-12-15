@@ -11,6 +11,7 @@ import {
   RentalDuration,
 } from '@/context/AppContext'
 import { TRANSLATIONS } from '@/context/translations'
+import { trackDurationSelect, trackFilterUse } from '@/utilities/metrika'
 
 const allCars = carsData as CarItem[]
 
@@ -154,7 +155,10 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
             {DURATION_TIERS.map((tier) => (
               <button
                 key={tier.id}
-                onClick={() => setDuration(tier.id)}
+                onClick={() => {
+                  setDuration(tier.id)
+                  trackDurationSelect({ duration: tier.id, source: 'catalog_banner' })
+                }}
                 className={`h-9 px-3.5 rounded-full text-xs font-bold whitespace-nowrap transition-all duration-200 flex items-center gap-1.5 ${
                   duration === tier.id
                     ? 'bg-[#1D1D1F] text-white shadow-sm scale-[1.02]'
@@ -185,7 +189,10 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
           {/* Main Body Category Tabs */}
           <div className="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
             <button
-              onClick={() => setCategory('all')}
+              onClick={() => {
+                setCategory('all')
+                trackFilterUse('category', 'all')
+              }}
               className={`h-10 px-5 rounded-full text-xs font-semibold whitespace-nowrap transition-all duration-200 ${
                 category === 'all'
                   ? 'bg-[#1D1D1F] text-white shadow-sm'
@@ -195,7 +202,10 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               {t.filterAll}
             </button>
             <button
-              onClick={() => setCategory('suv')}
+              onClick={() => {
+                setCategory('suv')
+                trackFilterUse('category', 'suv')
+              }}
               className={`h-10 px-5 rounded-full text-xs font-semibold whitespace-nowrap transition-all duration-200 ${
                 category === 'suv'
                   ? 'bg-[#1D1D1F] text-white shadow-sm'
@@ -205,7 +215,10 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               {t.filterSuv}
             </button>
             <button
-              onClick={() => setCategory('sedan')}
+              onClick={() => {
+                setCategory('sedan')
+                trackFilterUse('category', 'sedan')
+              }}
               className={`h-10 px-5 rounded-full text-xs font-semibold whitespace-nowrap transition-all duration-200 ${
                 category === 'sedan'
                   ? 'bg-[#1D1D1F] text-white shadow-sm'
@@ -215,7 +228,10 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               {t.filterSedan}
             </button>
             <button
-              onClick={() => setCategory('cabrio')}
+              onClick={() => {
+                setCategory('cabrio')
+                trackFilterUse('category', 'cabrio')
+              }}
               className={`h-10 px-5 rounded-full text-xs font-semibold whitespace-nowrap transition-all duration-200 ${
                 category === 'cabrio'
                   ? 'bg-[#1D1D1F] text-white shadow-sm'
@@ -225,7 +241,10 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               {t.filterCabrio}
             </button>
             <button
-              onClick={() => setCategory('minivan')}
+              onClick={() => {
+                setCategory('minivan')
+                trackFilterUse('category', 'minivan')
+              }}
               className={`h-10 px-5 rounded-full text-xs font-semibold whitespace-nowrap transition-all duration-200 ${
                 category === 'minivan'
                   ? 'bg-[#1D1D1F] text-white shadow-sm'
@@ -243,7 +262,10 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               <select
                 value={selectedBrand}
                 aria-label={t.brandFilterLabel}
-                onChange={(e) => setSelectedBrand(e.target.value)}
+                onChange={(e) => {
+                  setSelectedBrand(e.target.value)
+                  trackFilterUse('brand', e.target.value)
+                }}
                 className={`h-9 pl-3.5 pr-8 rounded-full border text-xs font-semibold appearance-none cursor-pointer transition-all focus:outline-hidden ${
                   selectedBrand !== 'all'
                     ? 'bg-[#1D1D1F] text-white border-[#1D1D1F] shadow-xs'
@@ -268,7 +290,11 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               </span>
             </div>
             <button
-              onClick={() => setFilter7Seats(!filter7Seats)}
+              onClick={() => {
+                const next = !filter7Seats
+                setFilter7Seats(next)
+                trackFilterUse('seats_7', next)
+              }}
               className={`px-3.5 py-1.5 rounded-full border transition-all ${
                 filter7Seats
                   ? 'bg-[#1D1D1F] text-white border-[#1D1D1F] font-semibold'
@@ -278,7 +304,11 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               🚐 {t.filter7Seats}
             </button>
             <button
-              onClick={() => setFilterHybrid(!filterHybrid)}
+              onClick={() => {
+                const next = !filterHybrid
+                setFilterHybrid(next)
+                trackFilterUse('hybrid', next)
+              }}
               className={`px-3.5 py-1.5 rounded-full border transition-all ${
                 filterHybrid
                   ? 'bg-[#1D1D1F] text-white border-[#1D1D1F] font-semibold'
@@ -288,7 +318,11 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               🔋 {t.filterHybrid}
             </button>
             <button
-              onClick={() => setFilterCarplay(!filterCarplay)}
+              onClick={() => {
+                const next = !filterCarplay
+                setFilterCarplay(next)
+                trackFilterUse('carplay', next)
+              }}
               className={`px-3.5 py-1.5 rounded-full border transition-all ${
                 filterCarplay
                   ? 'bg-[#1D1D1F] text-white border-[#1D1D1F] font-semibold'
@@ -298,7 +332,11 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               📱 {t.filterCarplay}
             </button>
             <button
-              onClick={() => setFilterAwd(!filterAwd)}
+              onClick={() => {
+                const next = !filterAwd
+                setFilterAwd(next)
+                trackFilterUse('awd', next)
+              }}
               className={`px-3.5 py-1.5 rounded-full border transition-all ${
                 filterAwd
                   ? 'bg-[#1D1D1F] text-white border-[#1D1D1F] font-semibold'
@@ -308,7 +346,11 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               ⛰️ {t.filterDriveAwd}
             </button>
             <button
-              onClick={() => setFilterNoDeposit(!filterNoDeposit)}
+              onClick={() => {
+                const next = !filterNoDeposit
+                setFilterNoDeposit(next)
+                trackFilterUse('no_deposit', next)
+              }}
               className={`px-3.5 py-1.5 rounded-full border transition-all ${
                 filterNoDeposit
                   ? 'bg-[#1D1D1F] text-white border-[#1D1D1F] font-semibold'

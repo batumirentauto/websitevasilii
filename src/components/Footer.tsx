@@ -188,6 +188,7 @@ export const Footer: React.FC = () => {
               <div>
                 <a
                   href={`tel:${PHONE_NUMBER.replace(/\s+/g, '')}`}
+                  data-ym-source="footer"
                   className="block text-sm font-bold text-[#1D1D1F] hover:text-[#0071E3] transition-colors"
                 >
                   {PHONE_NUMBER}
@@ -198,6 +199,7 @@ export const Footer: React.FC = () => {
                     href="https://wa.me/995591050752"
                     target="_blank"
                     rel="noreferrer"
+                    data-ym-source="footer"
                     className="px-4 py-2 rounded-full bg-[#25D366] text-white font-semibold text-xs hover:bg-[#20ba59] transition-colors"
                   >
                     WhatsApp
@@ -206,6 +208,7 @@ export const Footer: React.FC = () => {
                     href={`https://t.me/${currentCityData.telegram}`}
                     target="_blank"
                     rel="noreferrer"
+                    data-ym-source="footer"
                     className="px-4 py-2 rounded-full bg-[#1D1D1F] text-white font-semibold text-xs hover:bg-black transition-colors"
                   >
                     Telegram

@@ -67,12 +67,14 @@ export const SeoLandingPage: React.FC<{
                 )}`}
                 target="_blank"
                 rel="noreferrer"
+                data-ym-source={`seo_landing:${slug}`}
                 className="h-11 px-6 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white text-sm font-bold inline-flex items-center justify-center transition-colors shadow-sm"
               >
                 WhatsApp 24/7
               </a>
               <a
                 href={`tel:${PHONE_NUMBER.replace(/\s+/g, '')}`}
+                data-ym-source={`seo_landing:${slug}`}
                 className="h-11 px-5 rounded-full bg-[#F5F5F7] hover:bg-[#E5E5EA] text-[#1D1D1F] text-sm font-bold inline-flex items-center justify-center transition-colors"
               >
                 📞 {PHONE_NUMBER}

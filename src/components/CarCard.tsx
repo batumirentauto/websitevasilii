@@ -5,6 +5,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { useApp, DURATION_TIERS, calculateDailyPrice, RentalDuration, getTierLabel, Lang } from '@/context/AppContext'
 import { TRANSLATIONS } from '@/context/translations'
+import { trackCarBooking, trackCarView, trackDurationSelect } from '@/utilities/metrika'
 
 export interface CarItem {
   id: string
@@ -89,7 +90,7 @@ export function getExtensionHourlyRate(dailyPriceGel: number): number {
 }
 
 export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
-  const { formatPrice, getBookingLink, lang, duration: globalDuration, lp, t } = useApp()
+  const { formatPrice, getBookingLink, lang, city, duration: globalDuration, lp, t } = useApp()
 
   const [activeImageIdx, setActiveImageIdx] = useState(0)
   const [modalOpen, setModalOpen] = useState(false)
@@ -127,7 +128,15 @@ export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
   return (
     <>
       <article
-        onClick={() => setModalOpen(true)}
+        onClick={() => {
+          setModalOpen(true)
+          trackCarView({
+            carName: car.name,
+            carCategory: car.category,
+            priceGel: effectivePriceGel,
+            viewType: 'modal',
+          })
+        }}
         className="group relative bg-white rounded-3xl border border-black/[0.07] hover:border-black/[0.14] transition-all duration-300 p-5 flex flex-col justify-between hover:shadow-[0_12px_32px_-8px_rgba(0,0,0,0.06)] cursor-pointer"
       >
         <div>
@@ -292,7 +301,10 @@ export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
                 <button
                   key={tier.id}
                   type="button"
-                  onClick={() => setDuration(tier.id)}
+                  onClick={() => {
+                    setDuration(tier.id)
+                    trackDurationSelect({ duration: tier.id, source: 'car_card', carName: car.name })
+                  }}
                   className={`flex flex-col items-center justify-center py-1.5 px-1 rounded-xl transition-all cursor-pointer border ${
                     isSelected
                       ? 'bg-[#1D1D1F] text-white border-[#1D1D1F] shadow-xs scale-[1.02]'
@@ -393,6 +405,19 @@ export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
               href={getBookingLink(car.name, car.priceGel, 'telegram', duration, car.prices, datesInput)}
               target="_blank"
               rel="noreferrer"
+              data-ym-tracked="true"
+              onClick={() =>
+                trackCarBooking({
+                  messenger: 'telegram',
+                  carName: car.name,
+                  carCategory: car.category,
+                  priceGel: effectivePriceGel,
+                  duration,
+                  city,
+                  hasDates: datesInput.trim().length > 0,
+                  source: 'car_card_availability',
+                })
+              }
               className="w-full h-10 px-3.5 rounded-2xl bg-[#0088CC] hover:bg-[#0077b5] text-white text-xs font-bold flex items-center justify-center gap-2 transition-transform active:scale-[0.98] shadow-sm group"
             >
               <svg className="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24">
@@ -408,6 +433,19 @@ export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
               href={getBookingLink(car.name, car.priceGel, 'whatsapp', duration, car.prices, datesInput)}
               target="_blank"
               rel="noreferrer"
+              data-ym-tracked="true"
+              onClick={() =>
+                trackCarBooking({
+                  messenger: 'whatsapp',
+                  carName: car.name,
+                  carCategory: car.category,
+                  priceGel: effectivePriceGel,
+                  duration,
+                  city,
+                  hasDates: datesInput.trim().length > 0,
+                  source: 'car_card_whatsapp',
+                })
+              }
               className="h-10 px-3 rounded-2xl bg-[#25D366] hover:bg-[#20ba59] text-white text-xs font-bold flex items-center justify-center gap-1.5 transition-transform active:scale-[0.98] shadow-sm"
               title="Написать в WhatsApp"
             >
@@ -420,6 +458,19 @@ export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
               href={getBookingLink(car.name, car.priceGel, 'telegram', duration, car.prices, datesInput)}
               target="_blank"
               rel="noreferrer"
+              data-ym-tracked="true"
+              onClick={() =>
+                trackCarBooking({
+                  messenger: 'telegram',
+                  carName: car.name,
+                  carCategory: car.category,
+                  priceGel: effectivePriceGel,
+                  duration,
+                  city,
+                  hasDates: datesInput.trim().length > 0,
+                  source: 'car_card_telegram',
+                })
+              }
               className="h-10 px-3 rounded-2xl bg-[#1D1D1F] hover:bg-black text-white text-xs font-bold flex items-center justify-center gap-1.5 transition-transform active:scale-[0.98] shadow-sm"
               title="Написать в Telegram"
             >
@@ -510,7 +561,10 @@ export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
                     <button
                       key={tier.id}
                       type="button"
-                      onClick={() => setDuration(tier.id)}
+                      onClick={() => {
+                        setDuration(tier.id)
+                        trackDurationSelect({ duration: tier.id, source: 'car_modal', carName: car.name })
+                      }}
                       className={`p-2.5 rounded-xl text-center border transition-all ${
                         isSelected
                           ? 'bg-[#1D1D1F] text-white border-[#1D1D1F] shadow-sm'
@@ -705,6 +759,19 @@ export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
                   href={getBookingLink(car.name, car.priceGel, 'telegram', duration, car.prices, datesInput)}
                   target="_blank"
                   rel="noreferrer"
+                  data-ym-tracked="true"
+                  onClick={() =>
+                    trackCarBooking({
+                      messenger: 'telegram',
+                      carName: car.name,
+                      carCategory: car.category,
+                      priceGel: effectivePriceGel,
+                      duration,
+                      city,
+                      hasDates: datesInput.trim().length > 0,
+                      source: 'car_modal_telegram',
+                    })
+                  }
                   className="h-12 px-6 rounded-full bg-[#0088CC] hover:bg-[#0077b5] text-white text-xs font-bold flex items-center justify-center gap-2 transition-transform active:scale-95 shadow-md"
                 >
                   <span>✈️</span>
@@ -714,6 +781,19 @@ export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
                   href={getBookingLink(car.name, car.priceGel, 'whatsapp', duration, car.prices, datesInput)}
                   target="_blank"
                   rel="noreferrer"
+                  data-ym-tracked="true"
+                  onClick={() =>
+                    trackCarBooking({
+                      messenger: 'whatsapp',
+                      carName: car.name,
+                      carCategory: car.category,
+                      priceGel: effectivePriceGel,
+                      duration,
+                      city,
+                      hasDates: datesInput.trim().length > 0,
+                      source: 'car_modal_whatsapp',
+                    })
+                  }
                   className="h-12 px-5 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white text-xs font-bold flex items-center justify-center gap-2 transition-transform active:scale-95 shadow-md"
                 >
                   <span>WhatsApp</span>

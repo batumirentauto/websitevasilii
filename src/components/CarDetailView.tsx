@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import {
@@ -22,6 +22,12 @@ import {
   getCityName,
 } from '@/context/AppContext'
 import { Locale } from '@/i18n/config'
+import {
+  trackCarBooking,
+  trackCarView,
+  trackCitySelect,
+  trackDurationSelect,
+} from '@/utilities/metrika'
 
 function getCategoryLandingSlug(car: CarItem): string {
   if (car.category === 'cabrio') return '/cabrio-rental-georgia'
@@ -45,6 +51,15 @@ export const CarDetailView: React.FC<{
 
   const isRu = locale === 'ru' || locale === 'uk'
   const effectivePriceGel = calculateDailyPrice(car.priceGel, duration, car.prices)
+
+  useEffect(() => {
+    trackCarView({
+      carName: car.name,
+      carCategory: car.category,
+      priceGel: car.priceGel,
+      viewType: 'detail_page',
+    })
+  }, [car.name, car.category, car.priceGel])
   const hasDiscount = effectivePriceGel < car.priceGel
   const activeTier = DURATION_TIERS.find((tier) => tier.id === duration)
   const isAwd =
@@ -264,7 +279,10 @@ export const CarDetailView: React.FC<{
                     <button
                       key={cKey}
                       type="button"
-                      onClick={() => setCity(cKey)}
+                      onClick={() => {
+                        setCity(cKey)
+                        trackCitySelect(cKey, 'car_detail')
+                      }}
                       className={`py-2 rounded-xl text-xs font-bold transition-all ${
                         city === cKey
                           ? 'bg-white text-[#1D1D1F] shadow-xs'
@@ -295,7 +313,10 @@ export const CarDetailView: React.FC<{
                       <button
                         key={tier.id}
                         type="button"
-                        onClick={() => setDuration(tier.id)}
+                        onClick={() => {
+                          setDuration(tier.id)
+                          trackDurationSelect({ duration: tier.id, source: 'car_detail', carName: car.name })
+                        }}
                         className={`p-2 rounded-xl text-center border transition-all ${
                           isSelected
                             ? 'bg-[#1D1D1F] text-white border-[#1D1D1F]'
@@ -374,6 +395,19 @@ export const CarDetailView: React.FC<{
                   href={getBookingLink(car.name, car.priceGel, 'whatsapp', duration, car.prices, datesInput)}
                   target="_blank"
                   rel="noreferrer"
+                  data-ym-tracked="true"
+                  onClick={() =>
+                    trackCarBooking({
+                      messenger: 'whatsapp',
+                      carName: car.name,
+                      carCategory: car.category,
+                      priceGel: effectivePriceGel,
+                      duration,
+                      city,
+                      hasDates: datesInput.trim().length > 0,
+                      source: 'car_detail_whatsapp',
+                    })
+                  }
                   className="w-full h-12 rounded-2xl bg-[#25D366] hover:bg-[#20ba59] text-white text-sm font-bold flex items-center justify-center gap-2 shadow-sm transition-transform active:scale-[0.99]"
                 >
                   <span>WhatsApp — {t.checkAvailabilityDates || 'Check availability'}</span>
@@ -382,6 +416,19 @@ export const CarDetailView: React.FC<{
                   href={getBookingLink(car.name, car.priceGel, 'telegram', duration, car.prices, datesInput)}
                   target="_blank"
                   rel="noreferrer"
+                  data-ym-tracked="true"
+                  onClick={() =>
+                    trackCarBooking({
+                      messenger: 'telegram',
+                      carName: car.name,
+                      carCategory: car.category,
+                      priceGel: effectivePriceGel,
+                      duration,
+                      city,
+                      hasDates: datesInput.trim().length > 0,
+                      source: 'car_detail_telegram',
+                    })
+                  }
                   className="w-full h-12 rounded-2xl bg-[#0088CC] hover:bg-[#0077b5] text-white text-sm font-bold flex items-center justify-center gap-2 shadow-sm transition-transform active:scale-[0.99]"
                 >
                   <span>Telegram — {t.checkAvailabilityDates || 'Check availability'}</span>

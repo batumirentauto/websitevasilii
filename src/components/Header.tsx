@@ -7,6 +7,7 @@ import { usePathname, useRouter } from 'next/navigation'
 import { useApp, City, Currency, Lang, PHONE_NUMBER, getCityName } from '@/context/AppContext'
 import { TRANSLATIONS } from '@/context/translations'
 import { localizePath } from '@/i18n/config'
+import { trackCitySelect } from '@/utilities/metrika'
 
 const LANG_OPTIONS: { code: Lang; label: string; flag: string }[] = [
   { code: 'en', label: 'English', flag: '🇬🇧' },
@@ -93,7 +94,10 @@ export const Header: React.FC = () => {
             <Link
               key={cKey}
               href={lp(`/${cKey}`)}
-              onClick={() => setCity(cKey)}
+              onClick={() => {
+                setCity(cKey)
+                trackCitySelect(cKey, 'header_desktop')
+              }}
               className={`px-3 py-1 rounded-full transition-all duration-200 ${
                 city === cKey
                   ? 'bg-white text-[#1D1D1F] shadow-sm font-bold'
@@ -186,6 +190,7 @@ export const Header: React.FC = () => {
           <div className="hidden sm:flex flex-col items-end justify-center">
             <a
               href={`tel:${PHONE_NUMBER.replace(/\s+/g, '')}`}
+              data-ym-source="header_desktop"
               className="text-xs font-bold text-[#1D1D1F] hover:text-[#0071E3] transition-colors flex items-center gap-1 tracking-tight"
             >
               <span className="text-[11px]">📞</span>
@@ -195,6 +200,7 @@ export const Header: React.FC = () => {
               href={`https://wa.me/995591050752?text=${encodeURIComponent(rawHeaderMsg)}`}
               target="_blank"
               rel="noreferrer"
+              data-ym-source="header_desktop"
               className="inline-flex items-center gap-1 px-2 py-0.5 mt-0.5 rounded-full bg-[#25D366]/15 hover:bg-[#25D366]/25 text-[#1D8338] text-[10px] font-bold transition-all"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-[#25D366] inline-block animate-pulse" />
@@ -205,6 +211,7 @@ export const Header: React.FC = () => {
           {/* Mobile phone quick call icon */}
           <a
             href={`tel:${PHONE_NUMBER.replace(/\s+/g, '')}`}
+            data-ym-source="header_mobile_icon"
             className="sm:hidden w-8 h-8 rounded-full bg-[#F5F5F7] flex items-center justify-center text-xs text-[#1D1D1F] hover:bg-[#E5E5EA] transition-colors"
             title={PHONE_NUMBER}
           >
@@ -235,6 +242,7 @@ export const Header: React.FC = () => {
                   href={lp(`/${cKey}`)}
                   onClick={() => {
                     setCity(cKey)
+                    trackCitySelect(cKey, 'header_mobile')
                     setMobileMenuOpen(false)
                   }}
                   className={`py-1.5 rounded-xl transition-all text-center ${
@@ -298,6 +306,7 @@ export const Header: React.FC = () => {
           <div className="pt-2 flex gap-2">
             <a
               href={`tel:${PHONE_NUMBER.replace(/\s+/g, '')}`}
+              data-ym-source="header_mobile_drawer"
               className="flex-1 h-10 rounded-full bg-[#F5F5F7] text-[#1D1D1F] text-xs font-bold flex items-center justify-center"
             >
               {PHONE_NUMBER}
@@ -306,6 +315,7 @@ export const Header: React.FC = () => {
               href="https://wa.me/995591050752"
               target="_blank"
               rel="noreferrer"
+              data-ym-source="header_mobile_drawer"
               className="flex-1 h-10 rounded-full bg-[#25D366] text-white text-xs font-bold flex items-center justify-center"
             >
               WhatsApp

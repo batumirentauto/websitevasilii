@@ -7,6 +7,7 @@ import { CatalogSection } from '@/components/CatalogSection'
 import ReviewsSection from '@/components/ReviewsSection'
 import { useApp, CITIES_DATA, City, Lang, getCityName, getCityAddress, getCityDeliveryNote } from '@/context/AppContext'
 import { TRANSLATIONS } from '@/context/translations'
+import { trackCitySelect } from '@/utilities/metrika'
 
 const LOCAL_CITY_H1: Record<City, Record<Lang, string>> = {
   batumi: {
@@ -106,7 +107,10 @@ export default function HomePage({
                     <button
                       key={cKey}
                       type="button"
-                      onClick={() => setCity(cKey)}
+                      onClick={() => {
+                        setCity(cKey)
+                        trackCitySelect(cKey, 'hero')
+                      }}
                       className={`py-3 px-2 rounded-2xl text-xs sm:text-sm font-bold transition-all duration-200 text-center ${
                         city === cKey
                           ? 'bg-[#1D1D1F] text-white shadow-md scale-[1.02]'
@@ -471,6 +475,7 @@ export default function HomePage({
               href="https://wa.me/995591050752?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D1%8B%20%D0%BA%D1%83%D0%B4%D0%B0%20%D0%BF%D0%BE%D0%B5%D1%85%D0%B0%D1%82%D1%8C%20%D0%B8%20%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8%20%D0%B7%D0%B0%D0%B9%D0%BC%D1%91%D1%82%20%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0%3F"
               target="_blank"
               rel="noreferrer"
+              data-ym-source="home_route_advice"
               className="flex-1 md:flex-initial h-11 px-6 rounded-full bg-[#1D1D1F] hover:bg-black text-white text-xs font-bold flex items-center justify-center gap-2 transition-transform active:scale-95 shadow-sm"
             >
               <span>{t.routeAdviceBtn || 'Спросить маршрут'}</span>

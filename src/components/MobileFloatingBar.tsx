@@ -47,6 +47,7 @@ export const MobileFloatingBar: React.FC = () => {
             href={`https://wa.me/995591050752?text=${inquiryMsg}`}
             target="_blank"
             rel="noreferrer"
+            data-ym-source="mobile_floating_bar"
             className="h-9 px-3 bg-[#25D366] text-white rounded-xl text-xs font-bold flex items-center justify-center transition-transform active:scale-95 shadow-sm"
           >
             WhatsApp
@@ -55,6 +56,7 @@ export const MobileFloatingBar: React.FC = () => {
             href={`https://t.me/${currentCity.telegram}?text=${inquiryMsg}`}
             target="_blank"
             rel="noreferrer"
+            data-ym-source="mobile_floating_bar"
             className="h-9 px-3 bg-white text-[#1D1D1F] rounded-xl text-xs font-bold flex items-center justify-center transition-transform active:scale-95 shadow-sm"
           >
             Telegram

@@ -19,6 +19,7 @@ import { Footer } from '@/components/Footer'
 import { MobileFloatingBar } from '@/components/MobileFloatingBar'
 import { AppProvider } from '@/context/AppContext'
 import { JsonLd } from '@/components/JsonLd'
+import { YandexMetrika } from '@/components/YandexMetrika'
 
 export const dynamic = 'force-dynamic'
 export const revalidate = 0
@@ -49,6 +50,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <JsonLd locale={locale} />
       </head>
       <body className="bg-[#FFFFFF] text-[#1D1D1F] antialiased selection:bg-black selection:text-white">
+        <YandexMetrika />
         <AppProvider initialLocale={locale}>
           <Providers>
             <AdminBar
