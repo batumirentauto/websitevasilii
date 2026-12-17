@@ -12,7 +12,11 @@ import { getServerSideURL } from '@/utilities/getURL'
 const allCars = carsData as CarItem[]
 
 function getCarBySlug(slug: string): CarItem | undefined {
-  return allCars.find((c) => c.slug === slug)
+  let decoded = slug
+  try {
+    decoded = decodeURIComponent(slug)
+  } catch {}
+  return allCars.find((c) => c.slug === slug || c.slug === decoded)
 }
 
 function buildCarSeoCopy(car: CarItem, locale: Locale) {

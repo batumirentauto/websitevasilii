@@ -18,6 +18,26 @@ const STATIC_FILE_REGEX = /\.[a-zA-Z0-9]+$/
 
 export function middleware(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl
+  const host = request.headers.get('host') || ''
+
+  // Redirect www.vslrentcar.com -> vslrentcar.com (301)
+  if (host.toLowerCase().startsWith('www.')) {
+    const redirectUrl = request.nextUrl.clone()
+    redirectUrl.host = host.replace(/^www\./i, '')
+    redirectUrl.protocol = 'https:'
+    return NextResponse.redirect(redirectUrl, 301)
+  }
+
+  // Redirect legacy Cyrillic car slug /cars/мерседес-с350 -> /cars/mercedes-benz-c350 (301)
+  let decodedPathname = pathname
+  try {
+    decodedPathname = decodeURIComponent(pathname)
+  } catch {}
+  if (decodedPathname.includes('/cars/мерседес-с350')) {
+    const redirectUrl = request.nextUrl.clone()
+    redirectUrl.pathname = decodedPathname.replace('/cars/мерседес-с350', '/cars/mercedes-benz-c350')
+    return NextResponse.redirect(redirectUrl, 301)
+  }
 
   // Skip static assets, sitemaps, robots, favicon, admin, api, etc.
   if (
