@@ -96,14 +96,16 @@ export const CarDetailView: React.FC<{
         ]
     : isRu
     ? [
+        'Тбилиси → Кахетия (Сигнахи, Телави, винодельни)',
         'Тбилиси → Мцхета → Боржоми → Бакуриани',
         'Тбилиси → Гудаури → Казбеги (Военно-Грузинская дорога)',
-        'Батуми → Кутаиси → Тбилиси и Кахетия (Сигнахи, Телави)',
+        'Батуми → Кутаиси → Тбилиси',
       ]
     : [
+        'Tbilisi → Kakheti Wine Region (Sighnaghi, Telavi, wineries)',
         'Tbilisi → Mtskheta → Borjomi → Bakuriani',
         'Tbilisi → Gudauri → Kazbegi (Georgian Military Highway)',
-        'Batumi → Kutaisi → Tbilisi & Kakheti (Sighnaghi, Telavi)',
+        'Batumi → Kutaisi → Tbilisi',
       ]
 
   return (
