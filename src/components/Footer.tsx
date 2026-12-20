@@ -53,6 +53,14 @@ export const Footer: React.FC = () => {
       href: '/economy-hybrid-rental-georgia',
       label: isRu ? 'Экономичные гибриды' : isUa ? 'Економічні гібриди' : 'Economy & Hybrids',
     },
+    {
+      href: '/guides',
+      label: isRu ? '🗺️ Маршруты по Грузии' : isUa ? '🗺️ Маршрути Грузією' : '🗺️ Georgia Road Trip Guides',
+    },
+    {
+      href: '/guides/7-day-georgia-road-trip-kutaisi',
+      label: isRu ? '7 дней из Кутаиси (4 маршрута)' : isUa ? '7 днів із Кутаїсі (4 маршрути)' : '7-Day Kutaisi Road Trip (4 Routes)',
+    },
   ]
 
   return (

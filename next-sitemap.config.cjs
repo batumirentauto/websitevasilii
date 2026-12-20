@@ -35,6 +35,11 @@ const LANDING_ROUTES = [
   '/economy-hybrid-rental-georgia',
 ].map((p) => ({ path: p, priority: 0.9, changefreq: 'weekly' }))
 
+const GUIDE_ROUTES = [
+  { path: '/guides', priority: 0.85, changefreq: 'weekly' },
+  { path: '/guides/7-day-georgia-road-trip-kutaisi', priority: 0.85, changefreq: 'weekly' },
+]
+
 function loadCarRoutes() {
   try {
     const carsPath = path.join(__dirname, 'src/data/cars.json')
@@ -90,7 +95,7 @@ module.exports = {
     '/pages-sitemap.xml',
   ],
   additionalPaths: async () => {
-    const allBaseRoutes = [...CORE_ROUTES, ...LANDING_ROUTES, ...loadCarRoutes()]
+    const allBaseRoutes = [...CORE_ROUTES, ...LANDING_ROUTES, ...GUIDE_ROUTES, ...loadCarRoutes()]
     const now = new Date().toISOString()
     const entries = []
 
