@@ -66,43 +66,44 @@ export const CarDetailView: React.FC<{
     car.drive.toUpperCase().includes('AWD') ||
     car.drive.toUpperCase().includes('4X4') ||
     car.drive.toUpperCase().includes('4WD')
+  const isSuvAwd = car.category === 'suv' && isAwd
 
   const categoryLanding = getCategoryLandingSlug(car)
 
-  const recommendedRoutes = isAwd
+  const recommendedRoutes = isSuvAwd
     ? isRu
       ? [
-          'Тбилиси → Казбеги → Гудаури (Военно-Грузинская дорога)',
+          'Тбилиси → Гудаури → Казбеги (Военно-Грузинская дорога)',
           'Кутаиси → Местиа (Сванетия) → Батуми',
-          'Батуми → перевал Годердзи → Боржоми → Тбилиси',
+          'Батуми → Боржоми → Бакуриани → Тбилиси',
         ]
       : [
-          'Tbilisi → Kazbegi → Gudauri (Georgian Military Highway)',
+          'Tbilisi → Gudauri → Kazbegi (Georgian Military Highway)',
           'Kutaisi Airport → Mestia (Svaneti) → Batumi',
-          'Batumi → Goderdzi Pass → Borjomi → Tbilisi',
+          'Batumi → Borjomi → Bakuriani → Tbilisi',
         ]
     : car.category === 'cabrio'
     ? isRu
       ? [
           'Батуми → набережная → Квариати → Сарпи',
           'Тбилиси → Сигнахи → винодельни Кахетии',
-          'Батуми → Поти → Кутаиси → каньон Мартвили',
+          'Батуми → Кутаиси → Боржоми',
         ]
       : [
           'Batumi → Black Sea Coast → Kvariati → Sarpi',
           'Tbilisi → Sighnaghi → Kakheti Wine Valley',
-          'Batumi → Martvili Canyon → Kutaisi',
+          'Batumi → Kutaisi → Borjomi',
         ]
     : isRu
     ? [
-        'Кутаиси (KUT) → каньон Мартвили → Батуми',
-        'Тбилиси → Мцхета → Кахетия (Сигнахи, Телави)',
-        'Тбилиси → Боржоми → Вардзиа → Кутаиси',
+        'Тбилиси → Мцхета → Боржоми → Бакуриани',
+        'Тбилиси → Гудаури → Казбеги (Военно-Грузинская дорога)',
+        'Батуми → Кутаиси → Тбилиси и Кахетия (Сигнахи, Телави)',
       ]
     : [
-        'Kutaisi Airport (KUT) → Martvili Canyon → Batumi',
-        'Tbilisi → Mtskheta → Kakheti Wine Region (Sighnaghi, Telavi)',
-        'Tbilisi → Borjomi → Vardzia → Kutaisi',
+        'Tbilisi → Mtskheta → Borjomi → Bakuriani',
+        'Tbilisi → Gudauri → Kazbegi (Georgian Military Highway)',
+        'Batumi → Kutaisi → Tbilisi & Kakheti (Sighnaghi, Telavi)',
       ]
 
   return (
@@ -121,9 +122,9 @@ export const CarDetailView: React.FC<{
           <span className="text-[#1D1D1F] font-semibold">{car.name}</span>
         </nav>
 
-        {/* Main 2-column layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
-          {/* Left: Gallery + Routes */}
+        {/* Main 2-column layout (mobile: Gallery -> Booking/Price/CTAs -> Specs & Routes; desktop: Gallery + Specs left, sticky Booking right) */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 lg:items-start gap-6 lg:gap-10">
+          {/* 1. Gallery */}
           <div className="lg:col-span-7">
             <div className="relative w-full aspect-[16/10] rounded-3xl overflow-hidden bg-[#F5F5F7] border border-black/[0.06]">
               <Image
@@ -142,7 +143,7 @@ export const CarDetailView: React.FC<{
             </div>
 
             {car.images.length > 1 && (
-              <div className="flex gap-2.5 overflow-x-auto py-3">
+              <div className="flex gap-2.5 overflow-x-auto pt-3 pb-1">
                 {car.images.map((img, i) => (
                   <button
                     key={i}
@@ -164,9 +165,197 @@ export const CarDetailView: React.FC<{
                 ))}
               </div>
             )}
+          </div>
 
+          {/* 2. Booking & Pricing Card (Right column on desktop, immediately below photo on mobile) */}
+          <div className="lg:col-span-5 lg:row-span-2 lg:sticky lg:top-20">
+            <div className="bg-white rounded-3xl border border-black/[0.08] shadow-[0_12px_36px_-10px_rgba(0,0,0,0.08)] p-5 sm:p-6">
+              <div className="mb-4">
+                <h1 className="text-2xl sm:text-3xl font-extrabold text-[#1D1D1F] tracking-tight">
+                  {car.name}
+                </h1>
+                <p className="text-xs text-[#86868B] mt-1">
+                  {car.year} • {car.engineEn || car.engine || formatFuel(car.fuelType, lang)} •{' '}
+                  {formatTransmission(car.transmission, lang)} • {t.orSimilarCar}
+                </p>
+              </div>
+
+              {/* Pick-up city selector */}
+              <div className="mb-4">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-[#86868B] block mb-2">
+                  {t.citySelectLabel}
+                </span>
+                <div className="grid grid-cols-3 gap-1.5 bg-[#F5F5F7] p-1 rounded-2xl">
+                  {(['kutaisi', 'tbilisi', 'batumi'] as City[]).map((cKey) => (
+                    <button
+                      key={cKey}
+                      type="button"
+                      onClick={() => {
+                        setCity(cKey)
+                        trackCitySelect(cKey, 'car_detail')
+                      }}
+                      className={`py-2 rounded-xl text-xs font-bold transition-all ${
+                        city === cKey
+                          ? 'bg-white text-[#1D1D1F] shadow-xs'
+                          : 'text-[#6E6E73] hover:text-[#1D1D1F]'
+                      }`}
+                    >
+                      {getCityName(cKey, lang)}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              {/* Duration pricing tiers */}
+              <div className="mb-4">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-[#86868B] block mb-2">
+                  {t.rentalPeriodLabel}
+                </span>
+                <div className="grid grid-cols-5 gap-1.5">
+                  {DURATION_TIERS.map((tier) => {
+                    const p = calculateDailyPrice(car.priceGel, tier.id, car.prices)
+                    const isSelected = duration === tier.id
+                    const disc =
+                      car.priceGel > 0 && p < car.priceGel
+                        ? Math.round(((car.priceGel - p) / car.priceGel) * 100)
+                        : tier.discountPercent
+
+                    return (
+                      <button
+                        key={tier.id}
+                        type="button"
+                        onClick={() => {
+                          setDuration(tier.id)
+                          trackDurationSelect({ duration: tier.id, source: 'car_detail', carName: car.name })
+                        }}
+                        className={`p-2 rounded-xl text-center border transition-all ${
+                          isSelected
+                            ? 'bg-[#1D1D1F] text-white border-[#1D1D1F]'
+                            : 'bg-[#F5F5F7] text-[#1D1D1F] border-transparent hover:border-black/15'
+                        }`}
+                      >
+                        <span
+                          className={`text-[10px] block font-semibold ${
+                            isSelected ? 'text-white/80' : 'text-[#6E6E73]'
+                          }`}
+                        >
+                          {getTierLabel(tier, lang, true)}
+                        </span>
+                        <span className="text-xs font-extrabold block mt-0.5 whitespace-nowrap">
+                          {formatPrice(p)}
+                        </span>
+                        <span
+                          className={`text-[9px] font-bold block ${
+                            disc > 0
+                              ? 'text-[#34C759]'
+                              : isSelected
+                              ? 'text-white/50'
+                              : 'text-[#86868B]'
+                          }`}
+                        >
+                          {disc > 0 ? `-${disc}%` : t.baseRateLabel}
+                        </span>
+                      </button>
+                    )
+                  })}
+                </div>
+              </div>
+
+              {/* Active price display */}
+              <div className="bg-[#F5F5F7] rounded-2xl p-4 mb-4 flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
+                <div className="min-w-0">
+                  <span className="text-[11px] text-[#86868B] block">
+                    {t.specCostForPeriod} ({activeTier ? getTierLabel(activeTier, lang) : ''})
+                  </span>
+                  <div className="flex items-baseline gap-2 mt-0.5 flex-wrap">
+                    <span className="text-3xl font-black text-[#1D1D1F] whitespace-nowrap">
+                      {formatPrice(effectivePriceGel)}
+                    </span>
+                    {hasDiscount && (
+                      <span className="text-sm text-[#86868B] line-through whitespace-nowrap">
+                        {formatPrice(car.priceGel)}
+                      </span>
+                    )}
+                    <span className="text-xs text-[#6E6E73] whitespace-nowrap">{t.perDay}</span>
+                  </div>
+                </div>
+                <span className="self-start sm:self-auto text-[11px] font-bold text-[#248A3D] bg-[#E8FAF0] px-3 py-1 rounded-full leading-snug shrink-0">
+                  {t.badgeNoPrepaymentZeroCancel || '0 ₾ Prepayment'}
+                </span>
+              </div>
+
+              {/* Dates input */}
+              <div className="mb-4">
+                <label className="text-xs font-bold text-[#1D1D1F] block mb-1.5">
+                  📅 {isRu ? 'Ваши даты поездки (прилёт — вылет):' : 'Your trip dates (arrival – departure):'}
+                </label>
+                <input
+                  type="text"
+                  value={datesInput}
+                  onChange={(e) => setDatesInput(e.target.value)}
+                  placeholder={
+                    isRu ? 'Например: 12–22 мая, 10 дней...' : 'e.g. 12–22 May, 10 days...'
+                  }
+                  className="w-full bg-[#F5F5F7] px-3.5 py-2.5 rounded-xl border border-black/[0.08] text-xs font-semibold text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:bg-white focus:ring-2 focus:ring-[#0088CC]"
+                />
+              </div>
+
+              {/* Action buttons */}
+              <div className="space-y-2.5">
+                <a
+                  href={getBookingLink(car.name, car.priceGel, 'whatsapp', duration, car.prices, datesInput)}
+                  target="_blank"
+                  rel="noreferrer"
+                  data-ym-tracked="true"
+                  onClick={() =>
+                    trackCarBooking({
+                      messenger: 'whatsapp',
+                      carName: car.name,
+                      carCategory: car.category,
+                      priceGel: effectivePriceGel,
+                      duration,
+                      city,
+                      hasDates: datesInput.trim().length > 0,
+                      source: 'car_detail_whatsapp',
+                    })
+                  }
+                  className="w-full min-h-12 px-4 py-3 rounded-2xl bg-[#25D366] hover:bg-[#20ba59] text-white text-sm font-bold flex items-center justify-center gap-2 text-center leading-snug shadow-sm transition-transform active:scale-[0.99]"
+                >
+                  <span>WhatsApp — {isRu ? 'Узнать доступность' : 'Check availability'}</span>
+                </a>
+                <a
+                  href={getBookingLink(car.name, car.priceGel, 'telegram', duration, car.prices, datesInput)}
+                  target="_blank"
+                  rel="noreferrer"
+                  data-ym-tracked="true"
+                  onClick={() =>
+                    trackCarBooking({
+                      messenger: 'telegram',
+                      carName: car.name,
+                      carCategory: car.category,
+                      priceGel: effectivePriceGel,
+                      duration,
+                      city,
+                      hasDates: datesInput.trim().length > 0,
+                      source: 'car_detail_telegram',
+                    })
+                  }
+                  className="w-full min-h-12 px-4 py-3 rounded-2xl bg-[#0088CC] hover:bg-[#0077b5] text-white text-sm font-bold flex items-center justify-center gap-2 text-center leading-snug shadow-sm transition-transform active:scale-[0.99]"
+                >
+                  <span>Telegram — {isRu ? 'Узнать доступность' : 'Check availability'}</span>
+                </a>
+              </div>
+
+              <p className="text-[11px] text-[#86868B] text-center mt-3">
+                ✓ {isRu ? 'Возврат в другом городе (Тбилиси / Батуми / Кутаиси) — 0 ₾' : 'Free one-way return between Kutaisi, Tbilisi & Batumi (0 ₾)'}
+              </p>
+            </div>
+          </div>
+
+          {/* 3. Specifications & Recommended Routes (Below Booking on mobile, below Gallery on desktop) */}
+          <div className="lg:col-span-7 space-y-6">
             {/* Specifications */}
-            <div className="mt-6 bg-[#F5F5F7] rounded-3xl p-6 border border-black/[0.05]">
+            <div className="bg-[#F5F5F7] rounded-3xl p-6 border border-black/[0.05]">
               <h2 className="text-base font-bold text-[#1D1D1F] mb-4">
                 {isRu ? 'Характеристики и условия' : 'Specifications & Included Benefits'}
               </h2>
@@ -238,7 +427,7 @@ export const CarDetailView: React.FC<{
             </div>
 
             {/* Recommended Routes */}
-            <div className="mt-6 bg-[#FBFBFD] rounded-3xl p-6 border border-black/[0.06]">
+            <div className="bg-[#FBFBFD] rounded-3xl p-6 border border-black/[0.06]">
               <h2 className="text-base font-bold text-[#1D1D1F] mb-3">
                 🗺️{' '}
                 {isRu
@@ -253,191 +442,6 @@ export const CarDetailView: React.FC<{
                   </li>
                 ))}
               </ul>
-            </div>
-          </div>
-
-          {/* Right: Booking & Pricing Card */}
-          <div className="lg:col-span-5">
-            <div className="sticky top-20 bg-white rounded-3xl border border-black/[0.08] shadow-[0_12px_36px_-10px_rgba(0,0,0,0.08)] p-6">
-              <div className="mb-4">
-                <h1 className="text-2xl sm:text-3xl font-extrabold text-[#1D1D1F] tracking-tight">
-                  {car.name}
-                </h1>
-                <p className="text-xs text-[#86868B] mt-1">
-                  {car.year} • {car.engineEn || car.engine || formatFuel(car.fuelType, lang)} •{' '}
-                  {formatTransmission(car.transmission, lang)} • {t.orSimilarCar}
-                </p>
-              </div>
-
-              {/* Pick-up city selector */}
-              <div className="mb-4">
-                <span className="text-[11px] font-bold uppercase tracking-wider text-[#86868B] block mb-2">
-                  {t.citySelectLabel}
-                </span>
-                <div className="grid grid-cols-3 gap-1.5 bg-[#F5F5F7] p-1 rounded-2xl">
-                  {(['kutaisi', 'tbilisi', 'batumi'] as City[]).map((cKey) => (
-                    <button
-                      key={cKey}
-                      type="button"
-                      onClick={() => {
-                        setCity(cKey)
-                        trackCitySelect(cKey, 'car_detail')
-                      }}
-                      className={`py-2 rounded-xl text-xs font-bold transition-all ${
-                        city === cKey
-                          ? 'bg-white text-[#1D1D1F] shadow-xs'
-                          : 'text-[#6E6E73] hover:text-[#1D1D1F]'
-                      }`}
-                    >
-                      {getCityName(cKey, lang)}
-                    </button>
-                  ))}
-                </div>
-              </div>
-
-              {/* Duration pricing tiers */}
-              <div className="mb-5">
-                <span className="text-[11px] font-bold uppercase tracking-wider text-[#86868B] block mb-2">
-                  {t.rentalPeriodLabel}
-                </span>
-                <div className="grid grid-cols-5 gap-1.5">
-                  {DURATION_TIERS.map((tier) => {
-                    const p = calculateDailyPrice(car.priceGel, tier.id, car.prices)
-                    const isSelected = duration === tier.id
-                    const disc =
-                      car.priceGel > 0 && p < car.priceGel
-                        ? Math.round(((car.priceGel - p) / car.priceGel) * 100)
-                        : tier.discountPercent
-
-                    return (
-                      <button
-                        key={tier.id}
-                        type="button"
-                        onClick={() => {
-                          setDuration(tier.id)
-                          trackDurationSelect({ duration: tier.id, source: 'car_detail', carName: car.name })
-                        }}
-                        className={`p-2 rounded-xl text-center border transition-all ${
-                          isSelected
-                            ? 'bg-[#1D1D1F] text-white border-[#1D1D1F]'
-                            : 'bg-[#F5F5F7] text-[#1D1D1F] border-transparent hover:border-black/15'
-                        }`}
-                      >
-                        <span
-                          className={`text-[10px] block font-semibold ${
-                            isSelected ? 'text-white/80' : 'text-[#6E6E73]'
-                          }`}
-                        >
-                          {getTierLabel(tier, lang, true)}
-                        </span>
-                        <span className="text-xs font-extrabold block mt-0.5">
-                          {formatPrice(p)}
-                        </span>
-                        <span
-                          className={`text-[9px] font-bold block ${
-                            disc > 0
-                              ? 'text-[#34C759]'
-                              : isSelected
-                              ? 'text-white/50'
-                              : 'text-[#86868B]'
-                          }`}
-                        >
-                          {disc > 0 ? `-${disc}%` : t.baseRateLabel}
-                        </span>
-                      </button>
-                    )
-                  })}
-                </div>
-              </div>
-
-              {/* Active price display */}
-              <div className="bg-[#F5F5F7] rounded-2xl p-4 mb-4 flex items-center justify-between">
-                <div>
-                  <span className="text-[11px] text-[#86868B] block">
-                    {t.specCostForPeriod} ({activeTier ? getTierLabel(activeTier, lang) : ''})
-                  </span>
-                  <div className="flex items-baseline gap-2 mt-0.5">
-                    <span className="text-3xl font-black text-[#1D1D1F]">
-                      {formatPrice(effectivePriceGel)}
-                    </span>
-                    {hasDiscount && (
-                      <span className="text-sm text-[#86868B] line-through">
-                        {formatPrice(car.priceGel)}
-                      </span>
-                    )}
-                    <span className="text-xs text-[#6E6E73]">{t.perDay}</span>
-                  </div>
-                </div>
-                <span className="text-xs font-bold text-[#248A3D] bg-[#E8FAF0] px-2.5 py-1 rounded-full">
-                  {t.badgeNoPrepaymentZeroCancel || '0 ₾ Prepayment'}
-                </span>
-              </div>
-
-              {/* Dates input */}
-              <div className="mb-4">
-                <label className="text-xs font-bold text-[#1D1D1F] block mb-1.5">
-                  📅 {isRu ? 'Ваши даты поездки (прилёт — вылет):' : 'Your trip dates (arrival – departure):'}
-                </label>
-                <input
-                  type="text"
-                  value={datesInput}
-                  onChange={(e) => setDatesInput(e.target.value)}
-                  placeholder={
-                    isRu ? 'Например: 12–22 мая, 10 дней...' : 'e.g. 12–22 May, 10 days...'
-                  }
-                  className="w-full bg-[#F5F5F7] px-3.5 py-2.5 rounded-xl border border-black/[0.08] text-xs font-semibold text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:bg-white focus:ring-2 focus:ring-[#0088CC]"
-                />
-              </div>
-
-              {/* Action buttons */}
-              <div className="space-y-2.5">
-                <a
-                  href={getBookingLink(car.name, car.priceGel, 'whatsapp', duration, car.prices, datesInput)}
-                  target="_blank"
-                  rel="noreferrer"
-                  data-ym-tracked="true"
-                  onClick={() =>
-                    trackCarBooking({
-                      messenger: 'whatsapp',
-                      carName: car.name,
-                      carCategory: car.category,
-                      priceGel: effectivePriceGel,
-                      duration,
-                      city,
-                      hasDates: datesInput.trim().length > 0,
-                      source: 'car_detail_whatsapp',
-                    })
-                  }
-                  className="w-full h-12 rounded-2xl bg-[#25D366] hover:bg-[#20ba59] text-white text-sm font-bold flex items-center justify-center gap-2 shadow-sm transition-transform active:scale-[0.99]"
-                >
-                  <span>WhatsApp — {t.checkAvailabilityDates || 'Check availability'}</span>
-                </a>
-                <a
-                  href={getBookingLink(car.name, car.priceGel, 'telegram', duration, car.prices, datesInput)}
-                  target="_blank"
-                  rel="noreferrer"
-                  data-ym-tracked="true"
-                  onClick={() =>
-                    trackCarBooking({
-                      messenger: 'telegram',
-                      carName: car.name,
-                      carCategory: car.category,
-                      priceGel: effectivePriceGel,
-                      duration,
-                      city,
-                      hasDates: datesInput.trim().length > 0,
-                      source: 'car_detail_telegram',
-                    })
-                  }
-                  className="w-full h-12 rounded-2xl bg-[#0088CC] hover:bg-[#0077b5] text-white text-sm font-bold flex items-center justify-center gap-2 shadow-sm transition-transform active:scale-[0.99]"
-                >
-                  <span>Telegram — {t.checkAvailabilityDates || 'Check availability'}</span>
-                </a>
-              </div>
-
-              <p className="text-[11px] text-[#86868B] text-center mt-3">
-                ✓ {isRu ? 'Возврат в другом городе (Тбилиси / Батуми / Кутаиси) — 0 ₾' : 'Free one-way return between Kutaisi, Tbilisi & Batumi (0 ₾)'}
-              </p>
             </div>
           </div>
         </div>

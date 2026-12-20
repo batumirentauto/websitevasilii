@@ -372,8 +372,8 @@ export const SEO_LANDINGS: Record<SeoLandingSlug, SeoLandingConfig> = {
             a: 'Yes, pickup at our Batumi base is free and delivery to Batumi International Airport (BUS) or your hotel in Batumi is available free on request.',
           },
           {
-            q: 'Can I drive from Batumi to Mestia (Svaneti) or Goderdzi Pass?',
-            a: 'Yes! We recommend our AWD / 4x4 SUVs for mountain passes like Goderdzi or Svaneti. Unlimited mileage is included.',
+            q: 'Can I drive from Batumi to Borjomi, Bakuriani, or Mestia (Svaneti)?',
+            a: 'Yes! Borjomi, Bakuriani, Kutaisi, and Tbilisi are comfortable in any car, while for Svaneti (Mestia) we recommend choosing one of our AWD / 4x4 SUVs. Unlimited mileage is included.',
           },
         ],
       },
@@ -845,7 +845,7 @@ export const SEO_LANDINGS: Record<SeoLandingSlug, SeoLandingConfig> = {
         badge: '🏔️ AWD / 4x4 Fleet • Mountain & Winter Ready',
         h1: '4x4 & AWD SUV Rental in Georgia for Mountains & Road Trips',
         subtitle:
-          'Heading to Mestia (Svaneti), Kazbegi, Gudauri, Bakuriani, or Goderdzi Pass? Choose an automatic AWD / 4x4 SUV with high ground clearance, winter tires in season, 0 deposit, and unlimited mileage.',
+          'Heading to Mestia (Svaneti), Kazbegi, Gudauri, Borjomi, or Bakuriani? Choose an automatic AWD / 4x4 SUV with high ground clearance, winter tires in season, 0 deposit, and unlimited mileage.',
         breadcrumb: '4x4 & SUV Rental',
         highlights: [
           {

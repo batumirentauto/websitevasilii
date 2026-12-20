@@ -539,7 +539,7 @@ export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
             )}
 
             {/* Duration Pricing Matrix */}
-            <div className="bg-[#F5F5F7] p-4 rounded-2xl mb-5">
+            <div className="bg-[#F5F5F7] p-4 rounded-2xl mb-4">
               <div className="flex items-center justify-between mb-2.5">
                 <span className="text-xs font-bold text-[#1D1D1F] flex items-center gap-1.5">
                   <span>📅</span> {t.pricingTableTitle}
@@ -548,7 +548,7 @@ export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
                   {t.pricingTableSubtitle}
                 </span>
               </div>
-              <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
+              <div className="grid grid-cols-5 gap-1.5">
                 {DURATION_TIERS.map((tier) => {
                   const p = calculateDailyPrice(car.priceGel, tier.id, car.prices)
                   const isSelected = duration === tier.id
@@ -565,16 +565,16 @@ export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
                         setDuration(tier.id)
                         trackDurationSelect({ duration: tier.id, source: 'car_modal', carName: car.name })
                       }}
-                      className={`p-2.5 rounded-xl text-center border transition-all ${
+                      className={`p-2 rounded-xl text-center border transition-all ${
                         isSelected
                           ? 'bg-[#1D1D1F] text-white border-[#1D1D1F] shadow-sm'
                           : 'bg-white text-[#1D1D1F] border-black/[0.06] hover:border-black/[0.15]'
                       }`}
                     >
                       <span className={`text-[10px] block font-medium ${isSelected ? 'text-white/70' : 'text-[#86868B]'}`}>
-                        {getTierLabel(tier, lang)}
+                        {getTierLabel(tier, lang, true)}
                       </span>
-                      <span className="text-xs sm:text-sm font-bold block mt-0.5">
+                      <span className="text-xs sm:text-sm font-bold block mt-0.5 whitespace-nowrap">
                         {formatPrice(p)}
                       </span>
                       <span className={`text-[9px] font-bold block mt-0.5 ${tierDiscount > 0 ? 'text-[#34C759]' : (isSelected ? 'text-white/50' : 'text-[#86868B]')}`}>
@@ -586,8 +586,106 @@ export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
               </div>
             </div>
 
-            {/* Specification Grid */}
-            <div className="grid grid-cols-2 gap-3 text-xs bg-[#F5F5F7] p-4 rounded-2xl mb-6">
+            {/* Price & Booking CTA Block (Immediately below photo & duration) */}
+            <div className="bg-[#F5F5F7] p-4 rounded-2xl border border-black/[0.05] mb-5 space-y-3.5">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <span className="text-[11px] text-[#86868B] block">
+                    {t.specCostForPeriod} ({activeTier ? getTierLabel(activeTier, lang) : ''}):
+                  </span>
+                  <div className="flex items-baseline gap-1.5 flex-wrap mt-0.5">
+                    <span className="text-3xl font-extrabold text-[#1D1D1F] whitespace-nowrap">
+                      {formatPrice(effectivePriceGel)}
+                    </span>
+                    {hasDiscount && (
+                      <span className="text-sm text-[#86868B] line-through font-normal whitespace-nowrap">
+                        {formatPrice(car.priceGel)}
+                      </span>
+                    )}
+                    <span className="text-xs text-[#6E6E73] whitespace-nowrap">{t.perDay}</span>
+                  </div>
+                </div>
+                <span className="self-start sm:self-auto text-[11px] font-bold text-[#248A3D] bg-[#E8FAF0] px-3 py-1 rounded-full leading-snug shrink-0">
+                  {t.badgeNoPrepaymentZeroCancel || '0 ₾ Prepayment'}
+                </span>
+              </div>
+
+              <div>
+                <label className="block text-xs font-bold text-[#1D1D1F] mb-1.5 flex items-center gap-1.5">
+                  <span>📅</span>{' '}
+                  {lang === 'ru'
+                    ? 'Укажите даты поездки:'
+                    : lang === 'ua'
+                    ? 'Вкажіть дати поїздки:'
+                    : lang === 'tr'
+                    ? 'Seyahat tarihlerini belirtin:'
+                    : 'Specify your travel dates:'}
+                </label>
+                <input
+                  type="text"
+                  value={datesInput}
+                  onChange={(e) => setDatesInput(e.target.value)}
+                  placeholder={
+                    lang === 'ru'
+                      ? 'Например: 10-15 октября, 5 дней...'
+                      : lang === 'ua'
+                      ? 'Наприклад: 10-15 жовтня, 5 днів...'
+                      : lang === 'tr'
+                      ? 'Örneğin: 10-15 Ekim, 5 gün...'
+                      : 'e.g. 10-15 October, 5 days...'
+                  }
+                  className="w-full bg-white px-3.5 py-2.5 rounded-xl border border-black/[0.08] text-xs font-semibold text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:ring-2 focus:ring-[#0088CC]"
+                />
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <a
+                  href={getBookingLink(car.name, car.priceGel, 'whatsapp', duration, car.prices, datesInput)}
+                  target="_blank"
+                  rel="noreferrer"
+                  data-ym-tracked="true"
+                  onClick={() =>
+                    trackCarBooking({
+                      messenger: 'whatsapp',
+                      carName: car.name,
+                      carCategory: car.category,
+                      priceGel: effectivePriceGel,
+                      duration,
+                      city,
+                      hasDates: datesInput.trim().length > 0,
+                      source: 'car_modal_whatsapp',
+                    })
+                  }
+                  className="min-h-12 px-4 py-3 rounded-2xl bg-[#25D366] hover:bg-[#20ba59] text-white text-xs sm:text-sm font-bold flex items-center justify-center gap-2 text-center leading-snug transition-transform active:scale-[0.98] shadow-sm"
+                >
+                  <span>WhatsApp — {lang === 'ru' ? 'Узнать доступность' : 'Check availability'}</span>
+                </a>
+                <a
+                  href={getBookingLink(car.name, car.priceGel, 'telegram', duration, car.prices, datesInput)}
+                  target="_blank"
+                  rel="noreferrer"
+                  data-ym-tracked="true"
+                  onClick={() =>
+                    trackCarBooking({
+                      messenger: 'telegram',
+                      carName: car.name,
+                      carCategory: car.category,
+                      priceGel: effectivePriceGel,
+                      duration,
+                      city,
+                      hasDates: datesInput.trim().length > 0,
+                      source: 'car_modal_telegram',
+                    })
+                  }
+                  className="min-h-12 px-4 py-3 rounded-2xl bg-[#0088CC] hover:bg-[#0077b5] text-white text-xs sm:text-sm font-bold flex items-center justify-center gap-2 text-center leading-snug transition-transform active:scale-[0.98] shadow-sm"
+                >
+                  <span>Telegram — {lang === 'ru' ? 'Узнать доступность' : 'Check availability'}</span>
+                </a>
+              </div>
+            </div>
+
+            {/* Specification Grid (Below price & booking buttons) */}
+            <div className="grid grid-cols-2 gap-3 text-xs bg-[#F5F5F7] p-4 rounded-2xl mb-5">
               <div>
                 <span className="text-[#86868B] block">{t.specTransmission}</span>
                 <span className="font-semibold text-[#1D1D1F]">{formatTransmission(car.transmission, lang)}</span>
@@ -684,7 +782,7 @@ export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
             </div>
 
             {/* Mobility Guarantee Notice */}
-            <div className="bg-[#F5F5F7] p-4 rounded-2xl border border-black/[0.05] mb-5">
+            <div className="bg-[#F5F5F7] p-4 rounded-2xl border border-black/[0.05]">
               <div className="flex items-center gap-2 font-bold text-xs text-[#1D1D1F] mb-1.5">
                 <span className="text-sm">🛡️</span>
                 <span>{t.guaranteeTitle || 'Гарантия подмены: вы не останетесь без машины'}</span>
@@ -702,101 +800,6 @@ export const CarCard: React.FC<{ car: CarItem }> = ({ car }) => {
                   className="font-bold text-[#1D1D1F] hover:text-[#FF3B30] transition-colors"
                 >
                   +995 591 181 430
-                </a>
-              </div>
-            </div>
-
-            {/* Modal Dates Input */}
-            <div className="bg-[#F5F5F7] p-3.5 rounded-2xl border border-black/[0.05] mb-4">
-              <label className="block text-xs font-bold text-[#1D1D1F] mb-1.5 flex items-center gap-1.5">
-                <span>📅</span>{' '}
-                {lang === 'ru'
-                  ? 'Укажите даты поездки:'
-                  : lang === 'ua'
-                  ? 'Вкажіть дати поїздки:'
-                  : lang === 'tr'
-                  ? 'Seyahat tarihlerini belirtin:'
-                  : 'Specify your travel dates:'}
-              </label>
-              <input
-                type="text"
-                value={datesInput}
-                onChange={(e) => setDatesInput(e.target.value)}
-                placeholder={
-                  lang === 'ru'
-                    ? 'Например: 10-15 октября, 5 дней...'
-                    : lang === 'ua'
-                    ? 'Наприклад: 10-15 жовтня, 5 днів...'
-                    : lang === 'tr'
-                    ? 'Örneğin: 10-15 Ekim, 5 gün...'
-                    : 'e.g. 10-15 October, 5 days...'
-                }
-                className="w-full bg-white px-3.5 py-2.5 rounded-xl border border-black/[0.08] text-xs font-semibold text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:ring-2 focus:ring-[#0088CC]"
-              />
-            </div>
-
-            {/* Booking CTA row */}
-            <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
-              <div>
-                <span className="text-xs text-[#86868B] block">
-                  {t.specCostForPeriod} ({activeTier ? getTierLabel(activeTier, lang) : ''}):
-                </span>
-                <div className="flex items-baseline gap-1.5">
-                  <span className="text-3xl font-extrabold text-[#1D1D1F]">
-                    {formatPrice(effectivePriceGel)}
-                  </span>
-                  {hasDiscount && (
-                    <span className="text-sm text-[#86868B] line-through font-normal">
-                      {formatPrice(car.priceGel)}
-                    </span>
-                  )}
-                  <span className="text-sm text-[#86868B]">{t.perDay}</span>
-                </div>
-              </div>
-
-              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 w-full sm:w-auto">
-                <a
-                  href={getBookingLink(car.name, car.priceGel, 'telegram', duration, car.prices, datesInput)}
-                  target="_blank"
-                  rel="noreferrer"
-                  data-ym-tracked="true"
-                  onClick={() =>
-                    trackCarBooking({
-                      messenger: 'telegram',
-                      carName: car.name,
-                      carCategory: car.category,
-                      priceGel: effectivePriceGel,
-                      duration,
-                      city,
-                      hasDates: datesInput.trim().length > 0,
-                      source: 'car_modal_telegram',
-                    })
-                  }
-                  className="h-12 px-6 rounded-full bg-[#0088CC] hover:bg-[#0077b5] text-white text-xs font-bold flex items-center justify-center gap-2 transition-transform active:scale-95 shadow-md"
-                >
-                  <span>✈️</span>
-                  <span>{t.checkAvailabilityDates || 'Узнать доступность на мои даты'}</span>
-                </a>
-                <a
-                  href={getBookingLink(car.name, car.priceGel, 'whatsapp', duration, car.prices, datesInput)}
-                  target="_blank"
-                  rel="noreferrer"
-                  data-ym-tracked="true"
-                  onClick={() =>
-                    trackCarBooking({
-                      messenger: 'whatsapp',
-                      carName: car.name,
-                      carCategory: car.category,
-                      priceGel: effectivePriceGel,
-                      duration,
-                      city,
-                      hasDates: datesInput.trim().length > 0,
-                      source: 'car_modal_whatsapp',
-                    })
-                  }
-                  className="h-12 px-5 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white text-xs font-bold flex items-center justify-center gap-2 transition-transform active:scale-95 shadow-md"
-                >
-                  <span>WhatsApp</span>
                 </a>
               </div>
             </div>
