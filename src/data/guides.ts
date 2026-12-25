@@ -3,6 +3,7 @@ import type { Locale } from '@/i18n/config'
 export const GUIDE_SLUGS = [
   '7-day-georgia-road-trip-kutaisi',
   'rent-car-georgia-without-credit-card',
+  'best-natural-qvevri-wineries-georgia',
 ] as const
 export type GuideSlug = (typeof GUIDE_SLUGS)[number]
 
@@ -829,6 +830,344 @@ export const GUIDE_ARTICLES: Record<GuideSlug, GuideArticle> = {
           'لا تريد حجز 500–1500 يورو على بطاقتك؟ إليك كيفية حجز سيارة مسبقاً في جورجيا بدون وديعة (0 لاري)، بدون دفع مسبق، ومع تأمين شامل.',
         readTime: '6 دقائق قراءة',
         breadcrumb: 'بدون بطاقة ائتمان وتأمين',
+      },
+    },
+  },
+
+  'best-natural-qvevri-wineries-georgia': {
+    slug: 'best-natural-qvevri-wineries-georgia',
+    publishedAt: '2026-12-25',
+    updatedAt: '2026-12-25',
+    heroImage: '/images/hero-georgia.jpg',
+    recommendedCarSlugs: [
+      'toyota-prius',
+      'toyota-camry',
+      'ford-escape-2010',
+      'subaru-forester-2016',
+    ],
+    relatedLandingSlugs: [
+      'tbilisi-airport-car-rental',
+      'kutaisi-airport-car-rental',
+      'batumi-airport-car-rental',
+      'one-way-car-rental-georgia',
+    ],
+    copy: {
+      ru: {
+        title: 'Натуральные квеври-винодельни и винные бары Грузии: гид на авто (Кахетия, Имеретия, Тбилиси, Батуми)',
+        description:
+          'Честный гид по винодельням Грузии с настоящим натуральным вином в квеври без химии (Archil Guniava, Pheasant’s Tears, Okro’s, Nika, Iago’s), видовым шато и лучшим винным барам Батуми и Тбилиси (MIDI, DADI, 8000 Vintages).',
+        badge: '🍷 Винный гид • Натуральные квеври-марани + бары Батуми и Тбилиси',
+        h1: 'Лучшие натуральные квеври-винодельни и винные бары Грузии: маршрут на авто',
+        subtitle:
+          'Забудьте о туристических заводах и «домашнем вине в пластиковых канистрах». Собрали проверенный список виноделен, где делают настоящее натуральное вино в квеври без химии, отдельно — красивые видовые шато, а также лучшие винные бары Батуми и Тбилиси.',
+        readTime: '8 мин чтения',
+        breadcrumb: 'Натуральные винодельни и бары',
+        intro:
+          'В Грузии слово «домашнее вино» часто путают с настоящим натуральным виноделием. Натуральное квеври-вино (уровня Ассоциации натурального вина Грузии — NWA) — это органический виноградник без пестицидов, ферментация на диких дрожжах в закопанных глиняных квеври, строгое соблюдение технологии и ноль химии. Лучшие такие марани разбросаны по деревням Имеретии, Картли и Кахетии, куда не ходит общественный транспорт — поэтому поездка на арендованной машине (особенно с бесплатным вторым водителем 0 ₾) превращает обычный отпуск в настоящее гастро-путешествие.',
+        comparisonHeading: 'Какой формат винного отдыха выбрать?',
+        comparisonTable: {
+          headers: ['Формат', 'Для кого и какая атмосфера', 'Запись и логистика'],
+          rows: [
+            [
+              'Натуральные квеври-марани',
+              'Для ценителей: живые вина без химии, личное общение с виноделом, редкие автохтонные сорта',
+              'Нужна запись за 2–3 дня; добираться удобно только на авто',
+            ],
+            [
+              'Видовые шато и поместья',
+              'Для красивых фото, парков, ресторанов, SPA и спокойного знакомства с грузинским вином',
+              'Многие принимают без строгой записи; отличные дороги по всей Кахетии',
+            ],
+            [
+              'Винные бары (Тбилиси и Батуми)',
+              'Когда не хочется ехать за город: дегустация 10–15 редких виноделен за один вечер',
+              'В центре города — машину оставляете у отеля и гуляете пешком',
+            ],
+          ],
+        },
+        sections: [
+          {
+            id: 'imereti-kartli-natural',
+            badge: 'Регион 1 • По пути из Кутаиси в Тбилиси',
+            heading: 'Натуральные квеври-винодельни Имеретии и Картли',
+            paragraphs: [
+              'Если вы прилетаете в аэропорт Кутаиси (KUT) и едете в сторону Тбилиси, не ждите Кахетии — в Имеретии и Картли находятся культовые винодельни с более лёгким, свежим и минеральным стилем квеври-вин:',
+            ],
+            bullets: [
+              'Archil Guniava Wine Cellar (село Квалити, Зестафони — ~45 мин от аэропорта Кутаиси): легендарный 100-летний семейный марани, член NWA. Чистейшие имеретинские автохтоны (Цицка, Цоликоури, Крахуна, Оцханури Сапере, Мгалоблишвили) без химии и добавок.',
+              'Baia’s Wine (село Обча, Багдати — ~40 мин от Кутаиси): знаменитая органическая семейная винодельня сестёр Абуладзе (Forbes 30 Under 30). Яркие, чистые квеври-вина Имеретии и очень гостеприимные дегустации.',
+              'Nikoladzeebis Marani / Рамаз Николадзе (Нахширгеле — ~20 мин от Кутаиси): один из пионеров натурального движения Грузии, эталонная работа с Цицкой и Цоликоури.',
+              'Iago’s Wine / Яго Битаришвили (Чардахи, Картли — 30 мин от Тбилиси): абсолютная легенда №1 грузинского натурального вина и первый сертифицированный органик в стране. Знаменитый янтарный Чинури в квеври.',
+            ],
+            callout:
+              'Все эти винодельни — действующие семейные хозяйства, а не массовые залы. Обязательно напишите или позвоните им за 2–3 дня до визита.',
+          },
+          {
+            id: 'kakheti-natural',
+            badge: 'Регион 2 • Сердце виноделия (Кахетия)',
+            heading: 'Топ натуральных квеври-виноделен Кахетии',
+            paragraphs: [
+              'Кахетия славится более насыщенными, глубокими янтарными (оранжевыми) винами с длительной выдержкой на мезге в квеври и мощным Саперави:',
+            ],
+            bullets: [
+              'Pheasant’s Tears («Слёзы фазана», Сигнахи): пионеры возрождения натурального квеври-вина (Джон Вурдеман и Гела Паталишвили). Редчайшие автохтонные сорта на диких дрожжах без добавок + один из лучших ресторанов локальной кухни в Сигнахи.',
+              'Okro’s Wines (Сигнахи): биодинамика и бескомпромиссные сухие квеври-вина (отличные Ркацители, Мцване и натуральные петнаты) + видовая терраса над Алазанской долиной.',
+              'Nika Winery / Ника Бахия (Напареули): культовый независимый винодел. Минимальное вмешательство, без фильтрации и добавления серы — очень камерная и честная дегустация.',
+              'Dakishvili Family Vineyards / Vita Vinea (Шалаури, рядом с Телави): знаменитая династия виноделов Дакишвили. Чистейшие терруарные квеври-вина, которые стоят в винных картах лучших ресторанов Европы.',
+              'Shalauri Wine Cellar (Шалаури, Телави): эталонный семейный погреб с классическими кахетинскими янтарными винами в квеври строго без химии.',
+              'Alapiani Winery (Кахетия) и TEMI Community Winery (Греми, рядом с Кварели): уважаемые органические хозяйства с чистой квеври-технологией и душевной атмосферой.',
+            ],
+          },
+          {
+            id: 'scenic-chateaus',
+            badge: 'Альтернатива • Красивые видовые шато',
+            heading: 'Более «попсовые», красивые и видовые винодельни Кахетии',
+            paragraphs: [
+              'Если хочется красивой архитектуры, ухоженных парков, SPA, панорамных ресторанов и понятных дегустаций (часто без предварительной записи за неделю), обратите внимание на эти шато и поместья:',
+            ],
+            bullets: [
+              'Tsinandali Estate (Поместье Цинандали): исторический парк князей Чавчавадзе, старейшая энотека Грузии и дизайнерский отель Radisson Collection прямо на территории.',
+              'Shumi Winery (Цинандали): красивая территория, музей лозы с 400+ сортами, ресторан и удобные дегустации для гостей без записи.',
+              'Winery Khareba — Тоннель Кварели: знаменитый 7,7-километровый тоннель в скале — крупный производитель, но впечатляющая туристическая точка.',
+              'Vazisubani Estate (Вазисубани) и Mosmieri (Кисисхеви): стильные современные винные поместья с сильной кухней и видом на виноградники.',
+              'Schuchmann Wines Chateau & SPA (Кисисхеви) и Chateau Mere (Вардисубани): популярный формат «винодельня + красивый отель + винный SPA + вид на Кавказский хребет».',
+            ],
+          },
+          {
+            id: 'wine-bars-batumi-tbilisi',
+            badge: 'Вечер в городе • Батуми и Тбилиси',
+            heading: 'Лучшие винные бары Батуми и Тбилиси: натуралка vs красивый интерьер',
+            paragraphs: [
+              'Не успеваете объехать все деревни или хотите провести вечер без руля? В Батуми и Тбилиси есть отличные бары с разной философией:',
+            ],
+            bullets: [
+              'MIDI Wine Bar & Shop (Батуми, ул. Константина Гамсахурдиа, 19) — главный адрес в Батуми для тех, кто ищет именно натуральные, ремесленные и квеври-вина от малых грузинских хозяйств, уютную атмосферу и авторские закуски.',
+              'DADI Wine Bar & Shop (Тбилиси, ул. Шалва Дадиани, 4, у Площади Свободы) — культовый бар натуральных и биодинамических вин в центре Тбилиси, основанный Александром Новиковым: идеальная подборка малых квеври-виноделен.',
+              'Vino Underground (Тбилиси, ул. Галактиона Табидзе, 15) — самый первый натуральный винный бар Грузии (открыт в 2012 году самими виноделами-натуралистами). Настоящая классика без пафоса.',
+              'g.Vino (Тбилиси, ул. Ираклия II) — стильный уютный бар натуральных вин в Старом городе с продуманными винными сетами и современной грузинской кухней.',
+              '8000 Vintages (Тбилиси и Батуми, ул. Гогебашвили) — лучший выбор, если хочется красиво посидеть в современном интерьере и попробовать популярные, отобранные сомелье грузинские вина (сотни позиций от классики до квеври).',
+            ],
+            callout:
+              'Совет по безопасности: в Грузии строгое отношение к алкоголю за рулём (допустимый порог 0.3 промилле, лишение прав и крупные штрафы). На винный день в Кахетии лучше остаться с ночёвкой в одном из винных отелей или воспользоваться бесплатным вторым водителем (0 ₾ в договоре VASILII RENT).',
+          },
+        ],
+        tipsHeading: 'Как спланировать винный маршрут по Грузии на машине',
+        tips: [
+          {
+            icon: '👥',
+            title: 'Второй водитель — бесплатно (0 ₾)',
+            text: 'В VASILII RENT второй водитель вписывается в договор и страховку без доплаты — удобно распределять дегустации в поездке.',
+          },
+          {
+            icon: '📅',
+            title: 'Пишите натуральным виноделам заранее',
+            text: 'В Archil Guniava, Nika, Shalauri, Dakishvili и Iago’s лучше записываться за 2–3 дня через WhatsApp, Instagram или Facebook.',
+          },
+          {
+            icon: '🚗',
+            title: 'Асфальт везде — подойдёт гибрид или седан',
+            text: 'К большинству виноделен Кахетии, Картли и Имеретии ведут хорошие асфальтированные дороги — экономичный гибрид сэкономит бюджет на бензин.',
+          },
+          {
+            icon: '⇄',
+            title: 'Свобода маршрута между городами',
+            text: 'Заберите машину в аэропорту Кутаиси, заедьте в Имеретию (Archil Guniava / Baia’s), затем в Тбилиси и Кахетию, и верните авто в Тбилиси за 0 ₾.',
+          },
+        ],
+        carsHeading: 'Комфортные авто для винного маршрута по Грузии',
+        carsSubtitle:
+          'Цены указаны за сутки при аренде на 6–13 дней (-20%). Залог 0 ₾, второй водитель бесплатно, безлимитный пробег.',
+        faqs: [
+          {
+            q: 'Чем настоящее натуральное вино в квеври отличается от обычного домашнего вина?',
+            a: 'Настоящее натуральное вино делается из органического винограда на диких дрожжах в закопанных глиняных квеври без химии, сахара и консервантов, с соблюдением санитарии и температуры. Ищите производителей из Natural Wine Association (NWA).',
+          },
+          {
+            q: 'Нужен ли внедорожник 4x4 для поездки по винодельням Кахетии и Имеретии?',
+            a: 'Нет, к основным винодельням Кахетии (Сигнахи, Цинандали, Телави, Кварели, Напареули) и Имеретии (Квалити, Обча) ведут асфальтированные дороги. Подойдёт комфортный седан, гибрид или кроссовер.',
+          },
+          {
+            q: 'Где в Батуми и Тбилиси попробовать натуральные вина, если нет времени ехать на винодельни?',
+            a: 'В Батуми — MIDI Wine Bar & Shop (ул. Гамсахурдиа, 19); в Тбилиси — DADI Wine Bar (ул. Дадиани, 4), Vino Underground и g.Vino. А если хочется красивого современного интерьера и широкого выбора более популярных грузинских вин — 8000 Vintages (есть и в Тбилиси, и в Батуми).',
+          },
+        ],
+      },
+
+      en: {
+        title: 'Best Natural Qvevri Wineries & Wine Bars in Georgia: Self-Drive Guide (Kakheti, Imereti, Tbilisi & Batumi)',
+        description:
+          'Curated guide to authentic chemical-free natural qvevri wineries in Georgia (Archil Guniava, Pheasant’s Tears, Okro’s, Nika, Iago’s), scenic chateaus, and the best wine bars in Tbilisi & Batumi (MIDI, DADI, 8000 Vintages).',
+        badge: '🍷 Wine Road Trip • Natural Qvevri Cellars + Tbilisi & Batumi Bars',
+        h1: 'Best Natural Qvevri Wineries & Wine Bars in Georgia: Self-Drive Guide',
+        subtitle:
+          'Skip the tourist bus factories and plastic-jug "homemade" wine. Here is our insider list of respected low-intervention qvevri winemakers across Imereti, Kartli & Kakheti, scenic wine chateaus, and the top wine bars in Batumi and Tbilisi.',
+        readTime: '8 min read',
+        breadcrumb: 'Natural Wineries & Wine Bars',
+        intro:
+          'Authentic Georgian natural wine is worlds apart from roadside plastic-bottle wine or mass-market factories. Top artisans (many members of Georgia’s Natural Wine Association — NWA) farm organic vineyards, ferment with wild yeasts in buried clay qvevri with zero chemical additives, and craft amber and red wines poured in the world’s best restaurants. Because these family cellars (maranis) sit in rural villages across Imereti, Kartli, and Kakheti, having your own rental car — plus a free 2nd driver (0 ₾) — is the best way to explore them.',
+        comparisonHeading: 'Which Georgian Wine Experience Fits Your Trip?',
+        comparisonTable: {
+          headers: ['Format', 'Vibe & Wine Style', 'Booking & Logistics'],
+          rows: [
+            [
+              'Natural Qvevri Cellars (Maranis)',
+              'For wine lovers: zero-chemical, unfiltered qvevri wines, rare indigenous grapes, meeting the winemaker',
+              'Book 2–3 days ahead; rural villages require a car',
+            ],
+            [
+              'Scenic Wine Chateaus & Estates',
+              'Historic parks, wine SPA, vineyard restaurants, polished tastings & photography',
+              'Walk-ins often welcome; smooth paved roads across Kakheti',
+            ],
+            [
+              'Wine Bars (Tbilisi & Batumi)',
+              'Taste 10–15 hard-to-find micro-producers in one evening without driving',
+              'Central locations — park at your hotel and explore on foot',
+            ],
+          ],
+        },
+        sections: [
+          {
+            id: 'imereti-kartli-natural',
+            badge: 'Region 1 • On the Way from Kutaisi Airport to Tbilisi',
+            heading: 'Natural Qvevri Wineries in Imereti & Kartli',
+            paragraphs: [
+              'Landing at Kutaisi International Airport (KUT) and driving toward Tbilisi? Don’t wait for Kakheti — Imereti and Kartli are home to iconic natural winemakers crafting fresher, lighter-bodied qvevri wines:',
+            ],
+            bullets: [
+              'Archil Guniava Wine Cellar (Kvaliti village, Zestaponi — ~45 min from Kutaisi Airport): legendary 100-year-old family cellar and NWA member producing pure Imeretian varieties (Tsitska, Tsolikouri, Krakhuna, Otskhanuri Sapere, Mgaloblishvili) with zero chemicals.',
+              'Baia’s Wine (Obcha village, Baghdati — ~40 min from Kutaisi): celebrated organic family winery run by the Abuladze sisters (Forbes 30 Under 30), offering vibrant Imeretian qvevri wines and warm hospitality.',
+              'Nikoladzeebis Marani / Ramaz Nikoladze (Nakhshirgele — ~20 min from Kutaisi): one of the founding fathers of Georgia’s natural wine revival.',
+              'Iago’s Wine / Iago Bitarishvili (Chardakhi, Kartli — 30 min from Tbilisi): Georgia’s first certified organic winery, famous worldwide for bone-dry qvevri Chinuri.',
+            ],
+            callout:
+              'These are working family cellars, not drop-in tasting halls. Always message or call 2–3 days ahead to reserve a tasting.',
+          },
+          {
+            id: 'kakheti-natural',
+            badge: 'Region 2 • Kakheti Wine Country',
+            heading: 'Top Natural Qvevri Wineries in Kakheti',
+            paragraphs: [
+              'Kakheti is the heartland of deep, structured skin-contact amber (orange) wines and bold Saperavi reds aged in underground clay qvevri:',
+            ],
+            bullets: [
+              'Pheasant’s Tears (Sighnaghi): pioneers of Georgia’s natural qvevri renaissance (John Wurdeman & Gela Patalishvili), working with rare indigenous grapes and zero additives, plus a standout farm-to-table restaurant in Sighnaghi.',
+              'Okro’s Wines (Sighnaghi): biodynamic, uncompromising dry natural qvevri wines (Rkatsiteli, Mtsvane, natural pet-nats) with a panoramic terrace overlooking the Alazani Valley.',
+              'Nika Winery / Nika Bakhia (Napareuli): fiercely independent artisan crafting unfined, unfiltered, zero-sulfite qvevri wines in an intimate village cellar.',
+              'Dakishvili Family Vineyards / Vita Vinea (Shalauri, near Telavi): revered winemaking dynasty producing clean, age-worthy qvevri wines prized by European sommeliers.',
+              'Shalauri Wine Cellar (Shalauri, Telavi): benchmark small family marani dedicated to pure, additive-free Kakhetian amber wines.',
+              'Alapiani Winery (Kakheti) & TEMI Community Winery (Gremi, near Kvareli): respected organic producers delivering honest qvevri craft and memorable visits.',
+            ],
+          },
+          {
+            id: 'scenic-chateaus',
+            badge: 'Alternative • Scenic Estates & Chateaus',
+            heading: 'Popular Scenic Wineries & Chateaus in Kakheti',
+            paragraphs: [
+              'Looking for grand architecture, manicured gardens, wine SPAs, and easy walk-in tastings alongside great views?',
+            ],
+            bullets: [
+              'Tsinandali Estate: historic 19th-century Chavchavadze palace park, Georgia’s oldest wine library, and the design-forward Radisson Collection hotel on site.',
+              'Shumi Winery (Tsinandali): landscaped grounds, a 400+ grape variety museum, restaurant, and effortless walk-in tastings.',
+              'Winery Khareba (Kvareli Tunnel): a dramatic 7.7 km tunnel carved into the Caucasus rock — commercial in scale, but an unforgettable stop.',
+              'Vazisubani Estate & Mosmieri (Kisiskevi): stylish modern wine estates with panoramic vineyard dining.',
+              'Schuchmann Wines Chateau & SPA & Chateau Mere (near Telavi): classic "winery + boutique hotel + wine SPA + Caucasus views" combo.',
+            ],
+          },
+          {
+            id: 'wine-bars-batumi-tbilisi',
+            badge: 'Evenings in Town • Batumi & Tbilisi',
+            heading: 'Best Wine Bars in Batumi & Tbilisi: Pure Natural vs. Stylish Classics',
+            paragraphs: [
+              'Want to sample rare natural bottles without driving, or spend a stylish evening in town?',
+            ],
+            bullets: [
+              'MIDI Wine Bar & Shop (Batumi, 19 Konstantine Gamsakhurdia St) — Batumi’s go-to spot for authentic Georgian natural, craft, and qvevri wines from small independent producers, paired with cozy bites.',
+              'DADI Wine Bar & Shop (Tbilisi, 4 Shalva Dadiani St, near Freedom Square) — iconic Tbilisi natural & biodynamic wine bar founded by Alexander Novikov, featuring a razor-sharp list of small qvevri artisans.',
+              'Vino Underground (Tbilisi, 15 Galaktion Tabidze St) — Georgia’s very first dedicated natural wine bar (opened in 2012 by pioneering winemakers).',
+              'g.Vino (Tbilisi, Erekle II St) — romantic Old Town natural wine bar with curated amber wine flights and modern Georgian tapas.',
+              '8000 Vintages (Tbilisi & Batumi, Gogebashvili St) — ideal if you want a sleek, beautiful interior and a huge sommelier-curated selection of popular and boutique Georgian wines.',
+            ],
+            callout:
+              'Driving tip: Georgia has strict drink-driving laws (0.3‰ limit, heavy fines/license suspension). Stay overnight at a Kakheti wine hotel or take advantage of VASILII RENT’s free 2nd driver (0 ₾ in the contract).',
+          },
+        ],
+        tipsHeading: 'Tips for Planning a Georgia Wine Road Trip',
+        tips: [
+          {
+            icon: '👥',
+            title: 'Free Second Driver (0 ₾)',
+            text: 'Add a second driver to your VASILII RENT contract for 0 ₾ so you can safely split driving between tastings.',
+          },
+          {
+            icon: '📅',
+            title: 'Reserve Family Cellars 2–3 Days Ahead',
+            text: 'Archil Guniava, Nika, Shalauri, Dakishvili, and Iago’s welcome visitors by appointment via WhatsApp or social media.',
+          },
+          {
+            icon: '🚗',
+            title: 'Paved Roads — Hybrid or Sedan Is Ideal',
+            text: 'All major wine hubs in Kakheti, Kartli, and Imereti are connected by paved roads — a fuel-efficient hybrid keeps trip costs low.',
+          },
+          {
+            icon: '⇄',
+            title: 'Seamless One-Way Wine Route (0 ₾)',
+            text: 'Pick up at Kutaisi Airport, visit Imereti (Archil Guniava / Baia’s), continue to Tbilisi & Kakheti, and drop off in Tbilisi for 0 ₾.',
+          },
+        ],
+        carsHeading: 'Comfortable Cars for a Georgia Wine Road Trip',
+        carsSubtitle:
+          'Shown with the 6–13 day discount (-20%). 0 ₾ deposit, free 2nd driver, unlimited mileage.',
+        faqs: [
+          {
+            q: 'What makes authentic Georgian natural qvevri wine different from roadside homemade wine?',
+            a: 'True natural qvevri wine uses organic grapes, wild yeasts, and strict cellar hygiene inside buried clay qvevri with zero chemical additives or added sugar. Look for producers in the Natural Wine Association (NWA).',
+          },
+          {
+            q: 'Do I need a 4x4 SUV to visit wineries in Kakheti or Imereti?',
+            a: 'No — main routes to Sighnaghi, Tsinandali, Telavi, Kvareli, Napareuli, Kvaliti, and Obcha are paved. A comfortable sedan, hybrid, or crossover is ideal.',
+          },
+          {
+            q: 'Where can I drink natural Georgian wine in Batumi and Tbilisi without driving out of town?',
+            a: 'In Batumi, head to MIDI Wine Bar & Shop (19 Gamsakhurdia St). In Tbilisi, visit DADI Wine Bar (4 Dadiani St), Vino Underground, or g.Vino. For a sleek interior with a broad selection of popular Georgian wines, visit 8000 Vintages (both Tbilisi and Batumi).',
+          },
+        ],
+      },
+
+      pl: {
+        title: 'Najlepsze naturalne winnice qvevri i wine bary w Gruzji: przewodnik autem',
+        description:
+          'Sprawdzony przewodnik po naturalnych winnicach qvevri bez chemii w Gruzji (Archil Guniava, Pheasant’s Tears, Okro’s, Nika, Iago’s), pięknych chateau oraz wine barach w Batumi i Tbilisi (MIDI, DADI, 8000 Vintages).',
+        badge: '🍷 Przewodnik winiarski • Naturalne qvevri + bary Batumi i Tbilisi',
+        h1: 'Najlepsze naturalne winnice qvevri i wine bary w Gruzji',
+        subtitle:
+          'Zapomnij o masowych fabrykach. Oto lista cenionych gruzińskich winiarzy naturalnych (Imeretia, Kartlia, Kachetia), widokowych chateau oraz najlepszych wine barów w Batumi i Tbilisi.',
+        readTime: '8 min czytania',
+        breadcrumb: 'Naturalne winnice i bary',
+      },
+
+      de: {
+        title: 'Die besten Naturwein-Qvevri-Weingüter & Weinbars in Georgien (Roadtrip-Guide)',
+        description:
+          'Insider-Guide zu echten Naturwein-Qvevri-Winzern in Georgien (Archil Guniava, Pheasant’s Tears, Okro’s, Nika, Iago’s), schönen Châteaus und Top-Weinbars in Tiflis & Batumi (MIDI, DADI, 8000 Vintages).',
+        badge: '🍷 Wein-Guide • Naturwein-Qvevri + Weinbars in Tiflis & Batumi',
+        h1: 'Die besten Naturwein-Qvevri-Weingüter & Weinbars in Georgien',
+        subtitle:
+          'Echte Naturweine aus dem Qvevri ohne Chemie (Imeretien, Kartlien, Kachetien), malerische Weingüter und die besten Weinbars in Batumi und Tiflis.',
+        readTime: '8 Min. Lesezeit',
+        breadcrumb: 'Naturwein & Weinbars',
+      },
+
+      ar: {
+        title: 'أفضل مزارع العنب التقليدية والمطاعم الريفية في جورجيا بالسيارة (كاخيتي وإيميريتي)',
+        description:
+          'دليل مزارع كاخيتي وإيميريتي وكارتلي بالسيارة مع أجمل المنتجعات الريفية والمطاعم في تبليسي وباتومي.',
+        badge: '🍇 دليل كاخيتي وإيميريتي • جولة بالسيارة',
+        h1: 'أجمل المزارع والمنتجعات الريفية في كاخيتي وإيميريتي بالسيارة',
+        subtitle:
+          'اكتشف أجمل المزارع التاريخية والمنتجعات الريفية الفاخرة في وادي ألازاني وإيميريتي بسيارة بدون تأمين مع سائق ثانٍ مجاني.',
+        readTime: '8 دقائق قراءة',
+        breadcrumb: 'دليل كاخيتي والمزارع',
       },
     },
   },

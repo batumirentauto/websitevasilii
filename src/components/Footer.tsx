@@ -65,6 +65,10 @@ export const Footer: React.FC = () => {
       href: '/guides/rent-car-georgia-without-credit-card',
       label: isRu ? 'Аренда без кредитки и залога' : isUa ? 'Оренда без кредитки і застави' : 'Rent Without Credit Card (Guide)',
     },
+    {
+      href: '/guides/best-natural-qvevri-wineries-georgia',
+      label: isRu ? '🍷 Натуральные винодельни и бары' : isUa ? '🍷 Натуральні виноробні та бари' : '🍷 Natural Qvevri Wineries & Bars',
+    },
   ]
 
   return (

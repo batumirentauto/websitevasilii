@@ -39,6 +39,7 @@ const GUIDE_ROUTES = [
   { path: '/guides', priority: 0.85, changefreq: 'weekly' },
   { path: '/guides/7-day-georgia-road-trip-kutaisi', priority: 0.85, changefreq: 'weekly' },
   { path: '/guides/rent-car-georgia-without-credit-card', priority: 0.85, changefreq: 'weekly' },
+  { path: '/guides/best-natural-qvevri-wineries-georgia', priority: 0.85, changefreq: 'weekly' },
 ]
 
 function loadCarRoutes() {
