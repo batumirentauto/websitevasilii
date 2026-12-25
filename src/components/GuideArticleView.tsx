@@ -58,17 +58,28 @@ export const GuideArticleView: React.FC<{
             {copy.subtitle}
           </p>
 
-          {/* Quick Jump Pills to the 4 Route Variants */}
+          {/* Quick Jump Pills */}
           <div className="flex flex-wrap gap-2">
-            {copy.variants.map((v, idx) => (
-              <a
-                key={v.id}
-                href={`#route-${v.id}`}
-                className="px-3.5 py-1.5 rounded-full bg-white border border-black/[0.09] hover:border-black/25 text-xs font-semibold text-[#1D1D1F] transition-colors"
-              >
-                {idx + 1}. {v.name.split(',')[0]}
-              </a>
-            ))}
+            {copy.variants &&
+              copy.variants.map((v, idx) => (
+                <a
+                  key={v.id}
+                  href={`#route-${v.id}`}
+                  className="px-3.5 py-1.5 rounded-full bg-white border border-black/[0.09] hover:border-black/25 text-xs font-semibold text-[#1D1D1F] transition-colors"
+                >
+                  {idx + 1}. {v.name.split(',')[0]}
+                </a>
+              ))}
+            {copy.sections &&
+              copy.sections.map((s, idx) => (
+                <a
+                  key={s.id}
+                  href={`#section-${s.id}`}
+                  className="px-3.5 py-1.5 rounded-full bg-white border border-black/[0.09] hover:border-black/25 text-xs font-semibold text-[#1D1D1F] transition-colors"
+                >
+                  {idx + 1}. {s.badge || s.heading}
+                </a>
+              ))}
             <a
               href="#recommended-cars"
               className="px-3.5 py-1.5 rounded-full bg-[#1D1D1F] text-white text-xs font-bold hover:bg-black transition-colors"
@@ -86,97 +97,178 @@ export const GuideArticleView: React.FC<{
           {copy.intro}
         </p>
 
-        {/* Quick Comparison Table */}
-        <section className="mb-12">
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1D1D1F] tracking-tight mb-5">
-            {copy.comparisonHeading}
-          </h2>
-          <div className="overflow-x-auto rounded-2xl border border-black/[0.07]">
-            <table className="w-full text-left border-collapse text-xs sm:text-sm">
-              <thead>
-                <tr className="bg-[#F5F5F7] text-[#1D1D1F]">
-                  <th className="p-3.5 font-bold">{isRu ? 'Маршрут' : 'Route'}</th>
-                  <th className="p-3.5 font-bold">{isRu ? 'Кому подходит' : 'Best for'}</th>
-                  <th className="p-3.5 font-bold">{isRu ? 'Пробег' : 'Distance'}</th>
-                  <th className="p-3.5 font-bold">{isRu ? 'Рекомендуемое авто' : 'Recommended car'}</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-black/[0.06] bg-white">
-                {copy.variants.map((v, i) => (
-                  <tr key={v.id} className="hover:bg-[#FBFBFD]">
-                    <td className="p-3.5 font-bold text-[#1D1D1F]">
-                      <a href={`#route-${v.id}`} className="hover:text-[#0071E3] underline decoration-black/20">
-                        #{i + 1}: {v.name}
-                      </a>
-                    </td>
-                    <td className="p-3.5 text-[#6E6E73]">{v.bestFor}</td>
-                    <td className="p-3.5 font-semibold whitespace-nowrap">{v.approxKm}</td>
-                    <td className="p-3.5 font-semibold text-[#1D1D1F]">{v.recommendedCar}</td>
+        {/* Quick Comparison Table (for itinerary variants) */}
+        {copy.variants && copy.variants.length > 0 && copy.comparisonHeading && (
+          <section className="mb-12">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1D1D1F] tracking-tight mb-5">
+              {copy.comparisonHeading}
+            </h2>
+            <div className="overflow-x-auto rounded-2xl border border-black/[0.07]">
+              <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr className="bg-[#F5F5F7] text-[#1D1D1F]">
+                    <th className="p-3.5 font-bold">{isRu ? 'Маршрут' : 'Route'}</th>
+                    <th className="p-3.5 font-bold">{isRu ? 'Кому подходит' : 'Best for'}</th>
+                    <th className="p-3.5 font-bold">{isRu ? 'Пробег' : 'Distance'}</th>
+                    <th className="p-3.5 font-bold">{isRu ? 'Рекомендуемое авто' : 'Recommended car'}</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
+                </thead>
+                <tbody className="divide-y divide-black/[0.06] bg-white">
+                  {copy.variants.map((v, i) => (
+                    <tr key={v.id} className="hover:bg-[#FBFBFD]">
+                      <td className="p-3.5 font-bold text-[#1D1D1F]">
+                        <a href={`#route-${v.id}`} className="hover:text-[#0071E3] underline decoration-black/20">
+                          #{i + 1}: {v.name}
+                        </a>
+                      </td>
+                      <td className="p-3.5 text-[#6E6E73]">{v.bestFor}</td>
+                      <td className="p-3.5 font-semibold whitespace-nowrap">{v.approxKm}</td>
+                      <td className="p-3.5 font-semibold text-[#1D1D1F]">{v.recommendedCar}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )}
 
-        {/* 4 Detailed Route Cards */}
-        <section className="mb-14">
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1D1D1F] tracking-tight mb-6">
-            {copy.variantsHeading}
-          </h2>
+        {/* Generic Comparison Table (for how-to / comparison guides) */}
+        {copy.comparisonTable && copy.comparisonHeading && (
+          <section className="mb-12">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1D1D1F] tracking-tight mb-5">
+              {copy.comparisonHeading}
+            </h2>
+            <div className="overflow-x-auto rounded-2xl border border-black/[0.07]">
+              <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr className="bg-[#F5F5F7] text-[#1D1D1F]">
+                    <th className="p-3.5 font-bold">{copy.comparisonTable.headers[0]}</th>
+                    <th className="p-3.5 font-bold">{copy.comparisonTable.headers[1]}</th>
+                    <th className="p-3.5 font-bold text-[#248A3D]">{copy.comparisonTable.headers[2]}</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-black/[0.06] bg-white">
+                  {copy.comparisonTable.rows.map((row, idx) => (
+                    <tr key={idx} className="hover:bg-[#FBFBFD]">
+                      <td className="p-3.5 font-bold text-[#1D1D1F]">{row[0]}</td>
+                      <td className="p-3.5 text-[#6E6E73]">{row[1]}</td>
+                      <td className="p-3.5 font-semibold text-[#1D1D1F] bg-[#E8FAF0]/40">{row[2]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )}
 
-          <div className="space-y-8">
-            {copy.variants.map((variant) => (
+        {/* Structured Guide Sections (for how-to articles) */}
+        {copy.sections && copy.sections.length > 0 && (
+          <section className="mb-14 space-y-6">
+            {copy.sections.map((sec) => (
               <div
-                key={variant.id}
-                id={`route-${variant.id}`}
+                key={sec.id}
+                id={`section-${sec.id}`}
                 className="scroll-mt-24 bg-white rounded-3xl border border-black/[0.08] shadow-[0_8px_28px_-10px_rgba(0,0,0,0.06)] p-6 sm:p-8"
               >
-                <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                  <span className="inline-flex items-center px-3 py-1 rounded-full bg-[#1D1D1F] text-white text-[11px] font-bold">
-                    {variant.badge}
+                {sec.badge && (
+                  <span className="inline-flex items-center px-3 py-1 rounded-full bg-[#1D1D1F] text-white text-[11px] font-bold mb-3">
+                    {sec.badge}
                   </span>
-                  <div className="flex flex-wrap items-center gap-2 text-xs text-[#6E6E73] font-semibold">
-                    <span className="bg-[#F5F5F7] px-2.5 py-1 rounded-full">🛣 {variant.approxKm}</span>
-                    <span className="bg-[#F5F5F7] px-2.5 py-1 rounded-full">🚗 {variant.recommendedCar}</span>
-                  </div>
-                </div>
-
-                <h3 className="text-xl sm:text-2xl font-extrabold text-[#1D1D1F] tracking-tight mb-2">
-                  {variant.name}
-                </h3>
-                <p className="text-xs sm:text-sm text-[#6E6E73] mb-5">{variant.bestFor}</p>
-
-                {variant.seasonNote && (
-                  <div className="mb-5 p-3.5 rounded-2xl bg-[#FFF9E6] border border-[#F59E0B]/30 text-xs text-[#78350F] leading-relaxed">
-                    ⚠️ {variant.seasonNote}
+                )}
+                <h2 className="text-xl sm:text-2xl font-extrabold text-[#1D1D1F] tracking-tight mb-3">
+                  {sec.heading}
+                </h2>
+                {sec.paragraphs &&
+                  sec.paragraphs.map((p, i) => (
+                    <p key={i} className="text-xs sm:text-sm text-[#6E6E73] leading-relaxed mb-3">
+                      {p}
+                    </p>
+                  ))}
+                {sec.bullets && sec.bullets.length > 0 && (
+                  <ul className="space-y-2.5 mt-3">
+                    {sec.bullets.map((b, i) => (
+                      <li
+                        key={i}
+                        className="flex items-start gap-2.5 text-xs sm:text-sm text-[#1D1D1F] bg-[#FBFBFD] p-3 rounded-xl border border-black/[0.04]"
+                      >
+                        <span className="text-[#248A3D] font-extrabold shrink-0">✓</span>
+                        <span className="leading-relaxed">{b}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                {sec.callout && (
+                  <div className="mt-4 p-4 rounded-2xl bg-[#FFF9E6] border border-[#F59E0B]/30 text-xs sm:text-sm text-[#78350F] leading-relaxed">
+                    💡 {sec.callout}
                   </div>
                 )}
-
-                <div className="space-y-4">
-                  {variant.days.map((d, idx) => (
-                    <div
-                      key={idx}
-                      className="flex flex-col sm:flex-row sm:items-start gap-2 sm:gap-4 p-4 rounded-2xl bg-[#FBFBFD] border border-black/[0.04]"
-                    >
-                      <span className="inline-flex shrink-0 px-3 py-1 rounded-full bg-white border border-black/[0.08] text-xs font-extrabold text-[#1D1D1F] w-fit">
-                        {d.days}
-                      </span>
-                      <div>
-                        <h4 className="text-sm sm:text-base font-bold text-[#1D1D1F] mb-1">
-                          {d.title}
-                        </h4>
-                        <p className="text-xs sm:text-sm text-[#6E6E73] leading-relaxed">
-                          {d.details}
-                        </p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
               </div>
             ))}
-          </div>
-        </section>
+          </section>
+        )}
+
+        {/* Detailed Route Cards (for itinerary guides) */}
+        {copy.variants && copy.variants.length > 0 && (
+          <section className="mb-14">
+            {copy.variantsHeading && (
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1D1D1F] tracking-tight mb-6">
+                {copy.variantsHeading}
+              </h2>
+            )}
+
+            <div className="space-y-8">
+              {copy.variants.map((variant) => (
+                <div
+                  key={variant.id}
+                  id={`route-${variant.id}`}
+                  className="scroll-mt-24 bg-white rounded-3xl border border-black/[0.08] shadow-[0_8px_28px_-10px_rgba(0,0,0,0.06)] p-6 sm:p-8"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span className="inline-flex items-center px-3 py-1 rounded-full bg-[#1D1D1F] text-white text-[11px] font-bold">
+                      {variant.badge}
+                    </span>
+                    <div className="flex flex-wrap items-center gap-2 text-xs text-[#6E6E73] font-semibold">
+                      <span className="bg-[#F5F5F7] px-2.5 py-1 rounded-full">🛣 {variant.approxKm}</span>
+                      <span className="bg-[#F5F5F7] px-2.5 py-1 rounded-full">🚗 {variant.recommendedCar}</span>
+                    </div>
+                  </div>
+
+                  <h3 className="text-xl sm:text-2xl font-extrabold text-[#1D1D1F] tracking-tight mb-2">
+                    {variant.name}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-[#6E6E73] mb-5">{variant.bestFor}</p>
+
+                  {variant.seasonNote && (
+                    <div className="mb-5 p-3.5 rounded-2xl bg-[#FFF9E6] border border-[#F59E0B]/30 text-xs text-[#78350F] leading-relaxed">
+                      ⚠️ {variant.seasonNote}
+                    </div>
+                  )}
+
+                  <div className="space-y-4">
+                    {variant.days.map((d, idx) => (
+                      <div
+                        key={idx}
+                        className="flex flex-col sm:flex-row sm:items-start gap-2 sm:gap-4 p-4 rounded-2xl bg-[#FBFBFD] border border-black/[0.04]"
+                      >
+                        <span className="inline-flex shrink-0 px-3 py-1 rounded-full bg-white border border-black/[0.08] text-xs font-extrabold text-[#1D1D1F] w-fit">
+                          {d.days}
+                        </span>
+                        <div>
+                          <h4 className="text-sm sm:text-base font-bold text-[#1D1D1F] mb-1">
+                            {d.title}
+                          </h4>
+                          <p className="text-xs sm:text-sm text-[#6E6E73] leading-relaxed">
+                            {d.details}
+                          </p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Recommended Cars from Live Fleet */}
         {recommendedCars.length > 0 && (
@@ -295,7 +387,7 @@ export const GuideArticleView: React.FC<{
         {copy.faqs.length > 0 && (
           <section className="mb-14 pt-8 border-t border-black/[0.06]">
             <h2 className="text-2xl font-extrabold text-[#1D1D1F] tracking-tight mb-5">
-              {isRu ? 'Частые вопросы по маршрутам из Кутаиси' : 'FAQ: 7-Day Road Trip from Kutaisi'}
+              {isRu ? 'Частые вопросы' : 'Frequently Asked Questions'}
             </h2>
             <div className="space-y-3">
               {copy.faqs.map((faq, idx) => (

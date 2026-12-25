@@ -61,6 +61,10 @@ export const Footer: React.FC = () => {
       href: '/guides/7-day-georgia-road-trip-kutaisi',
       label: isRu ? '7 дней из Кутаиси (4 маршрута)' : isUa ? '7 днів із Кутаїсі (4 маршрути)' : '7-Day Kutaisi Road Trip (4 Routes)',
     },
+    {
+      href: '/guides/rent-car-georgia-without-credit-card',
+      label: isRu ? 'Аренда без кредитки и залога' : isUa ? 'Оренда без кредитки і застави' : 'Rent Without Credit Card (Guide)',
+    },
   ]
 
   return (

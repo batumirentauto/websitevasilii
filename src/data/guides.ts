@@ -1,6 +1,9 @@
 import type { Locale } from '@/i18n/config'
 
-export const GUIDE_SLUGS = ['7-day-georgia-road-trip-kutaisi'] as const
+export const GUIDE_SLUGS = [
+  '7-day-georgia-road-trip-kutaisi',
+  'rent-car-georgia-without-credit-card',
+] as const
 export type GuideSlug = (typeof GUIDE_SLUGS)[number]
 
 export interface RouteDayItem {
@@ -20,6 +23,20 @@ export interface RouteVariant {
   days: RouteDayItem[]
 }
 
+export interface GuideSection {
+  id: string
+  badge?: string
+  heading: string
+  paragraphs?: string[]
+  bullets?: string[]
+  callout?: string
+}
+
+export interface ComparisonTableData {
+  headers: [string, string, string]
+  rows: [string, string, string][]
+}
+
 export interface GuideCopy {
   title: string
   description: string
@@ -28,9 +45,11 @@ export interface GuideCopy {
   subtitle: string
   readTime: string
   intro: string
-  variantsHeading: string
-  variants: RouteVariant[]
-  comparisonHeading: string
+  variantsHeading?: string
+  variants?: RouteVariant[]
+  sections?: GuideSection[]
+  comparisonHeading?: string
+  comparisonTable?: ComparisonTableData
   tipsHeading: string
   tips: { icon: string; title: string; text: string }[]
   carsHeading: string
@@ -515,6 +534,304 @@ export const GUIDE_ARTICLES: Record<GuideSlug, GuideArticle> = {
       },
     },
   },
+
+  'rent-car-georgia-without-credit-card': {
+    slug: 'rent-car-georgia-without-credit-card',
+    publishedAt: '2026-12-25',
+    updatedAt: '2026-12-25',
+    heroImage: '/images/hero-georgia.jpg',
+    recommendedCarSlugs: [
+      'toyota-prius',
+      'ford-escape-2010',
+      'subaru-forester-2016',
+      'toyota-camry',
+    ],
+    relatedLandingSlugs: [
+      'no-deposit-car-rental-georgia',
+      'kutaisi-airport-car-rental',
+      'tbilisi-airport-car-rental',
+      'one-way-car-rental-georgia',
+    ],
+    copy: {
+      en: {
+        title: 'How to Rent a Car in Georgia Without a Credit Card or Deposit (2026 Guide)',
+        description:
+          'Complete guide to renting a car in Georgia with 0 ₾ deposit and no credit card. Pay in cash, debit card, or bank transfer on pickup in Kutaisi Airport, Tbilisi & Batumi.',
+        badge: '💳 Zero Deposit Guide • No Credit Card Required',
+        h1: 'How to Rent a Car in Georgia Without a Credit Card or Deposit',
+        subtitle:
+          'Don’t have a credit card — or don’t want €500–€1,500 frozen on your account for weeks? Here is how to safely book a car in Georgia in advance with 0 ₾ deposit, zero prepayment, and full CDW + TPL insurance.',
+        readTime: '6 min read',
+        breadcrumb: 'Rent Without Credit Card',
+        intro:
+          'Many travelers arriving in Tbilisi, Kutaisi Airport (KUT), or Batumi are surprised when international rental desks reject their debit cards or try to freeze €800–€1,500 as a security deposit. The good news: in Georgia, you do not need a credit card to rent a reliable, fully insured car. Trusted local fleets like VASILII RENT offer 0 ₾ deposit, free advance reservation with 0 prepayment, and flexible payment in cash (GEL, USD, EUR), debit card, or bank transfer when you pick up the keys.',
+        comparisonHeading: 'International Chains vs. Local Zero-Deposit Rental in Georgia',
+        comparisonTable: {
+          headers: ['Rental Condition', 'International Chains (Airports)', 'VASILII RENT (Local Georgia Fleet)'],
+          rows: [
+            ['Security deposit', '€500–€1,500 blocked on credit card', '0 ₾ on most cars (no card hold)'],
+            ['Credit card required?', 'Mandatory (debit cards often refused)', 'No — pay by cash, debit card, or transfer'],
+            ['Prepayment & cancellation', 'Upfront payment or cancellation fees', '0 ₾ prepayment • Free cancellation'],
+            ['Insurance (CDW + TPL)', 'Basic with high excess; +€25–40/day upsell', 'Full CDW + TPL included (0 ₾ deductible for 2+ yrs exp.)'],
+            ['Second driver', '€5–€10 per day extra', 'Free in contract (0 ₾)'],
+            ['One-way return (KUT / TBS / BUS)', '$80–$150 surcharge', 'Free (0 ₾) when arranged in advance'],
+          ],
+        },
+        sections: [
+          {
+            id: 'why-chains-require-credit-card',
+            badge: 'Step 1 • Know the Catch',
+            heading: 'Why Airport Chains Demand a Credit Card (and Reject Debit Cards)',
+            paragraphs: [
+              'Global franchises (Hertz, Sixt, Avis, Enterprise, Europcar) rely on automated credit-card pre-authorizations to freeze €500–€1,500 for potential scratches, traffic fines, or fuel differences. Even if your debit card has plenty of money, many counters refuse it on arrival — leaving travelers stuck at 3:00 AM after a Wizz Air flight.',
+              'Worse, after you return the car in perfect condition, banks often take 14 to 30 days to release the blocked deposit.',
+            ],
+            callout:
+              'If you book through a global aggregator, always read the fine print under "Payment & Deposit": a cheap headline rate of €18/day often hides a €1,000 credit-card hold or mandatory €30/day counter insurance.',
+          },
+          {
+            id: 'how-to-book-step-by-step',
+            badge: 'Step 2 • 4 Easy Steps',
+            heading: 'How to Book a Zero-Deposit Car in Georgia Before Your Trip',
+            paragraphs: [
+              'Booking directly with a transparent local rental takes 2 minutes and requires zero upfront payment:',
+            ],
+            bullets: [
+              '1. Choose your car class & trip length: pick an economy hybrid for Tbilisi/Kakheti, a 4x4 SUV for Svaneti/Kazbegi, or a 7-seater minivan for families. Rentals of 6–13 days automatically save ~20%, and 14–29 days save ~30%.',
+              '2. Reserve for free via WhatsApp or Telegram: send your arrival/departure dates, pickup location (Kutaisi Airport KUT, Tbilisi TBS, or Batumi BUS), and flight number. No credit card details or prepayment are needed.',
+              '3. Meet & inspect on arrival (24/7 at Kutaisi Airport): inspect the car together with our manager, verify the full CDW + TPL insurance, and sign a clear contract.',
+              '4. Pay on pickup in your preferred way: cash (GEL, USD, or EUR), debit card, credit card, or bank transfer — with 0 ₾ deposit.',
+            ],
+          },
+          {
+            id: 'documents-and-requirements',
+            badge: 'Step 3 • Documents',
+            heading: 'What Documents Do You Need Instead of a Credit Card?',
+            paragraphs: [
+              'Without a credit card hold, the paperwork is simple and fast (about 10 minutes at handover):',
+            ],
+            bullets: [
+              'Original physical driver’s license (mandatory in Georgia for foreign drivers — digital/phone copies or photos are not accepted by Georgian police).',
+              'Valid passport.',
+              'Minimum driver age: 21 years old. Driving experience from 0 years (drivers with 2+ years of experience get 0 ₾ insurance deductible; under 2 years have a transparent 3–5% deductible).',
+            ],
+            callout:
+              'Licenses written in Latin script (EU, UK, US, Canada, Australia, UAE, Israel, CIS with Latin transliteration) are valid in Georgia without an International Driving Permit. If your license has no Latin characters, bring an IDP alongside the original.',
+          },
+          {
+            id: 'red-flags',
+            badge: 'Step 4 • Stay Safe',
+            heading: '4 Things to Check Before Booking Any "No Deposit" Car in Georgia',
+            bullets: [
+              'Is full CDW + TPL insurance actually included? Some private owners offer "no deposit" but have zero comprehensive insurance — meaning you pay out of pocket for any damage.',
+              'Is mileage truly unlimited? A 7-day Georgia road trip easily covers 1,000–1,300 km.',
+              'Is there a 24/7 replacement guarantee? If a technical issue happens in Kazbegi or Batumi, a real fleet provides a replacement car so your trip continues.',
+              'Are airport handover fees transparent? At Kutaisi Airport (KUT), handover is directly at the terminal 24/7; in Tbilisi, base pickup is free and TBS airport delivery is a fixed 30 ₾ day / 50 ₾ night.',
+            ],
+          },
+        ],
+        tipsHeading: 'Why Foreign Travelers Book Directly With VASILII RENT',
+        tips: [
+          {
+            icon: '🚫',
+            title: '0 ₾ Deposit & 0 ₾ Prepayment',
+            text: 'Lock in your car 1–3 months before your trip without entering a credit card. Free cancellation if your flight changes.',
+          },
+          {
+            icon: '🛡️',
+            title: 'Full CDW + TPL Insurance Included',
+            text: 'Transparent coverage with 0 ₾ deductible for drivers with 2+ years of experience — no aggressive counter upsells.',
+          },
+          {
+            icon: '⇄',
+            title: 'Free One-Way Between Cities (0 ₾)',
+            text: 'Pick up at Kutaisi Airport (KUT) and return in Tbilisi or Batumi (or vice versa) with zero intercity surcharge when pre-arranged.',
+          },
+          {
+            icon: '⏱️',
+            title: 'Free +1 Hour Extension & 2nd Driver',
+            text: 'First extra hour is free if you notify your manager, and adding a second driver to the contract costs 0 ₾.',
+          },
+        ],
+        carsHeading: 'Popular Zero-Deposit Cars Available for Advance Booking',
+        carsSubtitle:
+          'Shown with the 6–13 day trip rate (-20%). 0 ₾ deposit, no credit card required, pay only on pickup.',
+        faqs: [
+          {
+            q: 'Can I rent a car in Georgia with a debit card or cash only?',
+            a: 'Yes! With VASILII RENT you do not need a credit card. You can pay on pickup with cash (GEL, USD, or EUR), a debit card, or a bank transfer.',
+          },
+          {
+            q: 'How can a car rental in Georgia offer 0 ₾ deposit without hidden fees?',
+            a: 'All our vehicles carry comprehensive CDW + TPL insurance and we inspect every car transparently with you at pickup and drop-off. Because we operate our own local fleet in Batumi, Tbilisi, and Kutaisi Airport without middleman commissions, we don’t need to freeze €1,000 on your card.',
+          },
+          {
+            q: 'Do I have to pay anything online to reserve my car in advance?',
+            a: 'No — advance booking is 100% free with 0 ₾ prepayment and 0 ₾ cancellation fee. You pay only when you meet our manager and inspect the vehicle.',
+          },
+          {
+            q: 'Can I pick up a no-deposit car at Kutaisi or Tbilisi Airport at night?',
+            a: 'Yes, we operate 24/7 for all flights, including late-night Wizz Air arrivals at Kutaisi International Airport (KUT) and Tbilisi International Airport (TBS).',
+          },
+        ],
+      },
+
+      ru: {
+        title: 'Как арендовать авто в Грузии без кредитной карты и без залога (0 ₾)',
+        description:
+          'Пошаговая инструкция, как забронировать машину в Грузии заранее без депозита (0 ₾) и без кредитной карты. Оплата наличными, дебетовой картой или переводом в Кутаиси, Тбилиси и Батуми.',
+        badge: '💳 Гид: Залог 0 ₾ • Без кредитной карты и предоплаты',
+        h1: 'Как арендовать машину в Грузии без залога и кредитной карты',
+        subtitle:
+          'Не хотите замораживать €500–€1 500 на карте или путешествуете без кредитки? Рассказываем, как заранее забронировать проверенный автомобиль в Тбилиси, Батуми или аэропорту Кутаиси с залогом 0 ₾, без предоплаты и с полной страховкой КАСКО + ОСАГО.',
+        readTime: '6 мин чтения',
+        breadcrumb: 'Без кредитной карты и залога',
+        intro:
+          'Многие туристы в аэропортах Тбилиси, Кутаиси (KUT) и Батуми сталкиваются с неприятным сюрпризом у международных прокатов: дебетовую карту не принимают, а на кредитной требуют заблокировать €800–€1 500 залога (который потом возвращается банком 2–4 недели). В Грузии этого легко избежать: в локальном автопарке VASILII RENT большинство машин выдаются с залогом 0 ₾, бесплатной бронью без предоплаты и оплатой наличными (GEL, USD, EUR), дебетовой картой или переводом при получении.',
+        comparisonHeading: 'Международные сети vs локальный прокат без залога (VASILII RENT)',
+        comparisonTable: {
+          headers: ['Условие аренды', 'Международные сети в аэропорту', 'VASILII RENT (свой автопарк в Грузии)'],
+          rows: [
+            ['Залог (депозит)', '€500–€1 500 блокировка на кредитке', '0 ₾ на большинство авто (без блокировок)'],
+            ['Нужна ли кредитная карта?', 'Обязательна (дебетовые часто не берут)', 'Нет — наличные, дебетовая карта или перевод'],
+            ['Предоплата и отмена', 'Часто нужна предоплата / штрафы', 'Предоплата 0 ₾ • Отмена бесплатно'],
+            ['Страховка КАСКО + ОСАГО', 'Базовая с высокой франшизой (+€25–40/день)', 'Полное КАСКО + ОСАГО включено (франшиза 0 ₾ от 2 лет стажа)'],
+            ['Второй водитель', '€5–€10 в сутки доплата', 'Бесплатно в договоре (0 ₾)'],
+            ['Возврат в другом городе', '$80–$150 за перегон', 'Бесплатно (0 ₾) между KUT, TBS и BUS'],
+          ],
+        },
+        sections: [
+          {
+            id: 'why-chains-require-credit-card',
+            badge: 'Шаг 1 • В чём подвох',
+            heading: 'Почему крупные сети требуют кредитку и отказывают по дебетовым картам',
+            paragraphs: [
+              'Международные франшизы (Hertz, Sixt, Avis, Europcar) используют преавторизацию на кредитной карте, чтобы заморозить €500–€1 500 на случай царапин или штрафов. Даже если на вашей дебетовой карте достаточно денег, на стойке в выдаче часто отказывают — особенно неприятно получить такой отказ в 3 ночи после прилёта в Кутаиси.',
+              'Кроме того, даже после идеального возврата авто банки часто размораживают депозит от 14 до 30 дней.',
+            ],
+            callout:
+              'Если смотрите низкую цену на агрегаторе (€18–20/сутки), обязательно откройте раздел «Условия и депозит»: почти всегда там спрятана блокировка €1 000 на кредитке или навязанная страховка за €30/день на месте.',
+          },
+          {
+            id: 'how-to-book-step-by-step',
+            badge: 'Шаг 2 • 4 простых шага',
+            heading: 'Как заранее забронировать авто без залога и кредитной карты',
+            paragraphs: ['Прямое бронирование занимает 2 минуты и не требует ввода данных банковской карты:'],
+            bullets: [
+              '1. Выберите класс авто и срок поездки: экономичный гибрид для Тбилиси/Кахетии, 4x4 кроссовер для Сванетии и Казбеги или 7-местный минивэн для семьи. При аренде на 6–13 дней автоматически действует скидка -20%, на 14–29 дней — -30%.',
+              '2. Забронируйте бесплатно в WhatsApp или Telegram: укажите даты, город/аэропорт (Кутаиси KUT, Тбилиси TBS или Батуми BUS) и номер рейса. Предоплата 0 ₾.',
+              '3. Осмотрите машину при встрече (в аэропорту Кутаиси — 24/7): вместе с менеджером проверяете состояние авто, страховку КАСКО + ОСАГО и подписываете понятный договор.',
+              '4. Оплатите при получении удобным способом: наличными (GEL, USD, EUR), дебетовой/кредитной картой или банковским переводом — залог 0 ₾.',
+            ],
+          },
+          {
+            id: 'documents-and-requirements',
+            badge: 'Шаг 3 • Документы',
+            heading: 'Какие документы нужны вместо кредитной карты',
+            paragraphs: ['Оформление при получении автомобиля занимает около 10 минут:'],
+            bullets: [
+              'Оригинал водительского удостоверения (строго пластик/бумага — электронные права в приложении для иностранцев в Грузии полиция не принимает).',
+              'Действующий загранпаспорт.',
+              'Возраст водителя от 21 года, стаж — от 0 лет (при стаже от 2 лет КАСКО действует с франшизой 0 ₾; до 2 лет — прозрачная франшиза 3–5%).',
+            ],
+            callout:
+              'Национальные права с дублированием имени латиницей (РФ, Украина, Беларусь, Казахстан, ЕС, США, Израиль, ОАЭ) действуют в Грузии без международного удостоверения (МВУ).',
+          },
+          {
+            id: 'red-flags',
+            badge: 'Шаг 4 • На что смотреть',
+            heading: '4 пункта, которые важно проверить у любого проката «без залога»',
+            bullets: [
+              'Включено ли реальное КАСКО + ОСАГО? Некоторые частники обещают «0 залога», но у машины нет страховки от ущерба — при любом ДТП всё ложится на туриста.',
+              'Действительно ли безлимитный пробег? За 7 дней по Грузии легко набегает 1 000–1 300 км.',
+              'Есть ли гарантия подмены авто 24/7? Собственный автопарк при любой технической ситуации оперативно выдаёт подменный автомобиль.',
+              'Понятные условия подачи в аэропорт: в Кутаиси (KUT) встречаем прямо у терминала 24/7, в Тбилиси выдача с базы бесплатная (подача в аэропорт TBS — 30 ₾ днём / 50 ₾ ночью), в Батуми — бесплатная подача по запросу.',
+            ],
+          },
+        ],
+        tipsHeading: 'Почему туристы бронируют заранее в VASILII RENT',
+        tips: [
+          {
+            icon: '🚫',
+            title: 'Залог 0 ₾ и предоплата 0 ₾',
+            text: 'Фиксируете машину за 1–3 месяца до вылета без предоплаты и без привязки карты. Бесплатная отмена, если поменяются планы.',
+          },
+          {
+            icon: '🛡️',
+            title: 'Полное КАСКО + ОСАГО в цене',
+            text: 'Никаких скрытых страховок на месте — при стаже от 2 лет франшиза составляет 0 ₾.',
+          },
+          {
+            icon: '⇄',
+            title: 'Бесплатный возврат в другом городе (0 ₾)',
+            text: 'Возьмите авто в Кутаиси и сдайте в Тбилиси или Батуми (или наоборот) без доплаты за перегон.',
+          },
+          {
+            icon: '⏱️',
+            title: '+1 час продления и 2-й водитель — 0 ₾',
+            text: 'Первый час задержки бесплатно (по уведомлению), а второго водителя вписываем в договор без доплат.',
+          },
+        ],
+        carsHeading: 'Популярные авто без залога (0 ₾) для раннего бронирования',
+        carsSubtitle:
+          'Цены указаны с учётом скидки на 6–13 дней (-20%). Залог 0 ₾, кредитная карта не нужна, оплата при получении.',
+        faqs: [
+          {
+            q: 'Можно ли оплатить аренду в Грузии только наличными или дебетовой картой?',
+            a: 'Да! В VASILII RENT кредитная карта не требуется. Вы можете оплатить аренду при получении наличными (GEL, USD, EUR), дебетовой картой или переводом.',
+          },
+          {
+            q: 'Почему у вас залог 0 ₾ — нет ли скрытых доплат вместо депозита?',
+            a: 'Скрытых доплат нет. Все машины застрахованы по КАСКО + ОСАГО, мы работаем на собственном автопарке без комиссий агрегаторов и проводим честный совместный осмотр при выдаче.',
+          },
+          {
+            q: 'Нужно ли что-то платить онлайн, чтобы забронировать авто за 1–2 месяца?',
+            a: 'Нет, раннее бронирование полностью бесплатно (0 ₾ предоплаты и 0 ₾ за отмену). Оплата происходит только в момент получения автомобиля.',
+          },
+          {
+            q: 'Можно ли забрать машину без залога в аэропорту Кутаиси или Тбилиси ночью?',
+            a: 'Да, мы выдаём авто 24/7 к любому рейсу, включая ночные прилёты Wizz Air в аэропорт Кутаиси (KUT) и аэропорт Тбилиси (TBS).',
+          },
+        ],
+      },
+
+      pl: {
+        title: 'Wynajem samochodu w Gruzji bez karty kredytowej i kaucji (Poradnik 2026)',
+        description:
+          'Jak wynająć auto w Gruzji bez karty kredytowej i bez depozytu (0 ₾)? Płatność gotówką lub kartą debetową przy odbiorze na lotnisku Kutaisi (KUT), w Tbilisi i Batumi.',
+        badge: '💳 Poradnik • 0 ₾ Kaucji i bez karty kredytowej',
+        h1: 'Jak wynająć samochód w Gruzji bez karty kredytowej i bez kaucji',
+        subtitle:
+          'Nie masz karty kredytowej lub nie chcesz blokady 500–1500 € na koncie? Sprawdź, jak bezpiecznie zarezerwować auto w Gruzji z wyprzedzeniem: 0 ₾ kaucji, brak przedpłaty i pełne ubezpieczenie.',
+        readTime: '6 min czytania',
+        breadcrumb: 'Bez karty kredytowej i kaucji',
+      },
+
+      de: {
+        title: 'Mietwagen in Georgien ohne Kreditkarte & ohne Kaution (Guide 2026)',
+        description:
+          'So mieten Sie ein Auto in Georgien ohne Kreditkarte und mit 0 ₾ Kaution. Zahlung per Bargeld, Debitkarte oder Überweisung bei Übergabe in Kutaissi, Tiflis & Batumi.',
+        badge: '💳 Ratgeber • 0 ₾ Kaution & ohne Kreditkarte',
+        h1: 'Mietwagen in Georgien ohne Kreditkarte und ohne Kaution buchen',
+        subtitle:
+          'Keine Kreditkarte oder keine Lust auf 500–1.500 € Kautionssperre? So buchen Sie Ihren Mietwagen in Georgien stressfrei im Voraus — 0 ₾ Kaution, keine Vorauszahlung und Vollkasko inklusive.',
+        readTime: '6 Min. Lesezeit',
+        breadcrumb: 'Ohne Kreditkarte & Kaution',
+      },
+
+      ar: {
+        title: 'كيف تستأجر سيارة في جورجيا بدون بطاقة ائتمان وبدون تأمين (دليل 2026)',
+        description:
+          'دليل شامل لاستئجار سيارة في جورجيا بدون وديعة (0 لاري) وبدون بطاقة ائتمان. ادفع نقداً أو ببطاقة الخصم عند الاستلام في مطار كوتايسي وتبليسي وباتومي.',
+        badge: '💳 دليل الإيجار • بدون تأمين (0 لاري) وبدون بطاقة ائتمان',
+        h1: 'كيف تستأجر سيارة في جورجيا بدون بطاقة ائتمان أو وديعة',
+        subtitle:
+          'لا تريد حجز 500–1500 يورو على بطاقتك؟ إليك كيفية حجز سيارة مسبقاً في جورجيا بدون وديعة (0 لاري)، بدون دفع مسبق، ومع تأمين شامل.',
+        readTime: '6 دقائق قراءة',
+        breadcrumb: 'بدون بطاقة ائتمان وتأمين',
+      },
+    },
+  },
 }
 
 export function isValidGuideSlug(slug: string): slug is GuideSlug {
@@ -530,6 +847,8 @@ export function getGuideCopy(slug: GuideSlug, locale: Locale): GuideCopy {
     ...base,
     ...override,
     variants: override.variants || base.variants,
+    sections: override.sections || base.sections,
+    comparisonTable: override.comparisonTable || base.comparisonTable,
     tips: override.tips || base.tips,
     faqs: override.faqs || base.faqs,
   }
