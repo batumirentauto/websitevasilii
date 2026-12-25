@@ -896,7 +896,8 @@ export const GUIDE_ARTICLES: Record<GuideSlug, GuideArticle> = {
             bullets: [
               'Archil Guniava Wine Cellar (село Квалити, Зестафони — ~45 мин от аэропорта Кутаиси): легендарный 100-летний семейный марани, член NWA. Чистейшие имеретинские автохтоны (Цицка, Цоликоури, Крахуна, Оцханури Сапере, Мгалоблишвили) без химии и добавок.',
               'Baia’s Wine (село Обча, Багдати — ~40 мин от Кутаиси): знаменитая органическая семейная винодельня сестёр Абуладзе (Forbes 30 Under 30). Яркие, чистые квеври-вина Имеретии и очень гостеприимные дегустации.',
-              'Nikoladzeebis Marani / Рамаз Николадзе (Нахширгеле — ~20 мин от Кутаиси): один из пионеров натурального движения Грузии, эталонная работа с Цицкой и Цоликоури.',
+              'Freya’s Marani / Ének Peterson (Персати, Багдати — ~40 мин от Кутаиси): культовая микро-винодельня американки Энек Петерсон (переехала в Грузию из Массачусетса, раньше управляла Vino Underground в Тбилиси). Лимитированные тиражи квеври-вин из имеретинских сортов (Цоликоури, Крахуна, Цицка, Аладастури) — полностью ручной органический уход без серы, без фильтрации и даже в переработанных бутылках.',
+              'Nikoladze Winery / Nikoladzeebis Marani — Рамаз Николадзе (Нахширгеле — ~20 мин от Кутаиси): один из отцов-основателей натурального виноделия Грузии, эталонная работа с Цицкой и Цоликоури.',
               'Iago’s Wine / Яго Битаришвили (Чардахи, Картли — 30 мин от Тбилиси): абсолютная легенда №1 грузинского натурального вина и первый сертифицированный органик в стране. Знаменитый янтарный Чинури в квеври.',
             ],
             callout:
@@ -1037,7 +1038,8 @@ export const GUIDE_ARTICLES: Record<GuideSlug, GuideArticle> = {
             bullets: [
               'Archil Guniava Wine Cellar (Kvaliti village, Zestaponi — ~45 min from Kutaisi Airport): legendary 100-year-old family cellar and NWA member producing pure Imeretian varieties (Tsitska, Tsolikouri, Krakhuna, Otskhanuri Sapere, Mgaloblishvili) with zero chemicals.',
               'Baia’s Wine (Obcha village, Baghdati — ~40 min from Kutaisi): celebrated organic family winery run by the Abuladze sisters (Forbes 30 Under 30), offering vibrant Imeretian qvevri wines and warm hospitality.',
-              'Nikoladzeebis Marani / Ramaz Nikoladze (Nakhshirgele — ~20 min from Kutaisi): one of the founding fathers of Georgia’s natural wine revival.',
+              'Freya’s Marani / Ének Peterson (Persati, Baghdati — ~40 min from Kutaisi): cult micro-winery founded by American winemaker Ének Peterson (originally from Massachusetts, former manager of Tbilisi’s Vino Underground). Ultra-limited qvevri releases of Tsolikouri, Krakhuna, Tsitska & Aladasturi — zero chemicals, zero sulfites, unfiltered, and bottled in rescued glass.',
+              'Nikoladze Winery / Nikoladzeebis Marani — Ramaz Nikoladze (Nakhshirgele — ~20 min from Kutaisi): one of the founding fathers of Georgia’s natural wine revival, celebrated for pure qvevri Tsitska and Tsolikouri.',
               'Iago’s Wine / Iago Bitarishvili (Chardakhi, Kartli — 30 min from Tbilisi): Georgia’s first certified organic winery, famous worldwide for bone-dry qvevri Chinuri.',
             ],
             callout:
