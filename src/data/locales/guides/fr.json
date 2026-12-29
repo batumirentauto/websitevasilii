@@ -1,0 +1,616 @@
+{
+  "7-day-georgia-road-trip-kutaisi": {
+    "title": "Road trip de 7 jours en Géorgie depuis l'aéroport de Koutaïssi (KUT) — 4 itinéraires prêts",
+    "description": "4 itinéraires de road trip de 7 jours en Géorgie testés sur place au départ de l'aéroport de Koutaïssi (KUT) : Tbilissi, vignobles de Kakhétie, Goudaouri & Kazbegui, Svanétie, Batoumi, Goderdzi, Vardzia, Bordjomi & canyons.",
+    "badge": "🗺️ Guide road trip • Au départ de l'aéroport de Koutaïssi (KUT)",
+    "h1": "Road trip de 7 jours en Géorgie depuis l'aéroport de Koutaïssi (KUT) : 4 itinéraires éprouvés",
+    "subtitle": "Vous atterrissez à l'aéroport international de Koutaïssi (KUT) avec Wizz Air ou un autre vol international ? Voici 4 itinéraires réalistes de 7 jours en voiture, jour par jour — de Tbilissi, des vignobles de Kakhétie et de Kazbegui jusqu'à la Svanétie sauvage, Batoumi sur la mer Noire et la cité troglodytique de Vardzia.",
+    "readTime": "7 min de lecture",
+    "breadcrumb": "Road trip 7 jours depuis Koutaïssi",
+    "intro": "L'aéroport international de Koutaïssi (KUT) bénéficie d'une position centrale idéale dans l'ouest de la Géorgie : vous pouvez facilement rejoindre la mer Noire à Batoumi, les hauts sommets du Caucase en Svanétie, ou partir vers l'est en direction de Tbilissi, Kazbegui et de la région viticole de Kakhétie. En récupérant votre voiture de location directement devant le terminal KUT (nous assurons un accueil 24/7 pour tous les vols de jour comme de nuit avec 0 ₾ de caution et sans blocage de carte de crédit), vous découvrirez les incontournables de la Géorgie en 7 jours à votre rythme.",
+    "variantsHeading": "Les 4 meilleurs itinéraires de 7 jours en Géorgie depuis l'aéroport de Koutaïssi",
+    "variants": [
+      {
+        "id": "classic",
+        "badge": "Itinéraire 1 • Idéal pour une première visite",
+        "name": "Tbilissi, vignobles de Kakhétie, montagnes de Goudaouri/Kazbegui & canyons",
+        "bestFor": "Premier voyage en Géorgie : vie urbaine, vallée viticole, haute montagne et canyons en une semaine",
+        "recommendedCar": "Hybride / Berline ou SUV",
+        "approxKm": "~1 050 km",
+        "days": [
+          {
+            "days": "Jours 1–2",
+            "title": "Aéroport de Koutaïssi (KUT) → Tbilissi (2 jours)",
+            "details": "Récupérez votre voiture devant le terminal KUT et prenez l'autoroute vers Tbilissi (~3–3 h 30). Passez deux jours à explorer la vieille ville, les bains de soufre, les restaurants géorgiens, les bars à vin et la vie nocturne."
+          },
+          {
+            "days": "Jour 3",
+            "title": "Région viticole de Kakhétie (1 jour)",
+            "details": "Traversez la vallée d'Alazani : Signakhi, Telavi, domaines familiaux et boutiques, vignobles panoramiques et hôtels viticoles. Astuce : ajoutez un 2e conducteur à votre contrat gratuitement (0 ₾)."
+          },
+          {
+            "days": "Jours 4–5",
+            "title": "Goudaouri & Kazbegui / Stepantsminda (2 jours)",
+            "details": "Empruntez la mythique route militaire géorgienne : forteresse d'Ananouri, réservoir de Jinvali, Monument de l'Amitié, station de ski de Goudaouri (en hiver) et église de la Trinité de Guerguéti au pied du mont Kazbek."
+          },
+          {
+            "days": "Jour 6",
+            "title": "Canyon de Martvili, canyon d'Okatsé, grotte de Prométhée & Tskhaltoubo (1 jour)",
+            "details": "Mettez le cap à l'ouest vers les eaux turquoise du canyon de Martvili (balade en barque), la spectaculaire passerelle du canyon d'Okatsé, la grotte de Prométhée et les célèbres sanatoriums soviétiques abandonnés de Tskhaltoubo."
+          },
+          {
+            "days": "Jour 7",
+            "title": "Retour détendu à l'aéroport de Koutaïssi (KUT)",
+            "details": "À seulement 20–30 minutes de route depuis Tskhaltoubo/Koutaïssi jusqu'au terminal des départs KUT — zéro stress avant votre vol."
+          }
+        ]
+      },
+      {
+        "id": "svaneti",
+        "badge": "Itinéraire 2 • Aventure dans le Haut Caucase",
+        "name": "Svanétie (Mestia), canyons & Tbilissi",
+        "bestFor": "Amoureux de montagne, randonneurs et photographes en quête de paysages alpins spectaculaires",
+        "recommendedCar": "SUV 4x4 / AWD",
+        "approxKm": "~1 150 km",
+        "days": [
+          {
+            "days": "Jours 1–3",
+            "title": "Aéroport de Koutaïssi (KUT) → Svanétie / Mestia (3 jours)",
+            "details": "Superbe route de montagne longeant le barrage d'Engouri jusqu'en Haute-Svanétie (~4 h 30). Trois jours pour découvrir les tours médiévales svanes en pierre, les téléphériques d'Hatsvali et Tetnouldi, le glacier de Tchalaadi et Ouchgouli."
+          },
+          {
+            "days": "Jour 4",
+            "title": "Canyon de Martvili, canyon d'Okatsé & grotte de Prométhée (1 jour)",
+            "details": "Redescendez des montagnes directement vers les plus beaux canyons et grottes de l'ouest géorgien — tous regroupés sur votre chemin."
+          },
+          {
+            "days": "Jours 5–7",
+            "title": "Tbilissi (2–3 jours) → Vol retour depuis Koutaïssi ou Tbilissi",
+            "details": "Terminez par 2 à 3 jours à Tbilissi (gastronomie, vieille ville, Mtskheta). Vous repartez de Tbilissi ? Profitez du retour en aller simple gratuit (0 ₾ sur accord préalable)."
+          }
+        ]
+      },
+      {
+        "id": "batumi-goderdzi",
+        "badge": "Itinéraire 3 • Mer + Col alpin + Capitale",
+        "name": "Batoumi, col de Goderdzi, Akhaltsikhe & Tbilissi",
+        "bestFor": "Voyageurs souhaitant combiner plages de la mer Noire, montagnes d'Adjarie et forteresses historiques",
+        "recommendedCar": "SUV 4x4 / AWD",
+        "approxKm": "~1 000 km",
+        "seasonNote": "Note saisonnière : la route du col de Goderdzi vers Akhaltsikhe se parcourt idéalement en 4x4 de mai à novembre. En hiver, d'importantes chutes de neige peuvent fermer la traversée du col (la station de ski de Goderdzi reste toutefois accessible côté Batoumi).",
+        "days": [
+          {
+            "days": "Jours 1–2",
+            "title": "Aéroport de Koutaïssi (KUT) → Batoumi (2 jours)",
+            "details": "Seulement 2 à 2 h 30 jusqu'à la mer Noire. Boulevard de Batoumi, jardin botanique, cascade de Makhountseti et véritable khatchapouri adjarien."
+          },
+          {
+            "days": "Jours 3–4",
+            "title": "Montagnes d'Adjarie & station de Goderdzi (2 jours)",
+            "details": "Montez dans l'Adjarie alpine : forêts de pins, crêtes panoramiques, lac Vert (en été) ou ski/snowboard au calme sans file d'attente (en hiver)."
+          },
+          {
+            "days": "Jour 5",
+            "title": "Akhaltsikhe & forteresse de Rabati (1 jour)",
+            "details": "Passez dans la région historique du Samtskhe-Djavakhétie pour explorer l'immense château médiéval de Rabati (avec détour possible vers le monastère troglodytique de Vardzia)."
+          },
+          {
+            "days": "Jours 6–7",
+            "title": "Tbilissi (1–2 jours) → Retour à l'aéroport de Koutaïssi (KUT)",
+            "details": "Profitez de vos 1 à 2 derniers jours à Tbilissi avant un trajet facile par l'autoroute jusqu'à l'aéroport de Koutaïssi."
+          }
+        ]
+      },
+      {
+        "id": "grand-ring",
+        "badge": "Itinéraire 4 • Grande boucle culturelle",
+        "name": "Kazbegui, Goudaouri, Tbilissi, Vardzia, Akhaltsikhe & Bordjomi",
+        "bestFor": "Passionnés d'histoire, de vallées pittoresques et de sources thermales",
+        "recommendedCar": "SUV ou Hybride économique",
+        "approxKm": "~1 100 km",
+        "days": [
+          {
+            "days": "Jours 1–2",
+            "title": "Aéroport de Koutaïssi (KUT) → Goudaouri & Kazbegui (2 jours)",
+            "details": "Mettez le cap directement sur le Grand Caucase par la route militaire géorgienne : forteresse d'Ananouri, col de la Croix, Goudaouri et vues sur le mont Kazbek."
+          },
+          {
+            "days": "Jours 3–4",
+            "title": "Tbilissi & Mtskheta (2 jours)",
+            "details": "Arrêtez-vous au monastère de Djvari (classé UNESCO) et dans l'ancienne Mtskheta avant deux journées complètes à Tbilissi."
+          },
+          {
+            "days": "Jour 5",
+            "title": "Monastère troglodytique de Vardzia & Akhaltsikhe (1 jour)",
+            "details": "Descendez vers le sud le long des gorges spectaculaires du fleuve Koura jusqu'à la cité troglodytique de Vardzia (XIIe siècle), puis passez la nuit près de la forteresse de Rabati à Akhaltsikhe."
+          },
+          {
+            "days": "Jour 6",
+            "title": "Parc minéral de Bordjomi (1 jour)",
+            "details": "Détendez-vous au cœur des forêts de pins de Bordjomi : goûtez l'eau minérale naturelle à la source et profitez des bassins de soufre en plein air."
+          },
+          {
+            "days": "Jour 7",
+            "title": "Bordjomi → Aéroport de Koutaïssi (KUT)",
+            "details": "Un trajet fluide de 2 h 30 jusqu'au terminal de l'aéroport de Koutaïssi pour une restitution rapide en 10 minutes."
+          }
+        ]
+      }
+    ],
+    "comparisonHeading": "Quel itinéraire de 7 jours choisir ?",
+    "tipsHeading": "Conseils pratiques pour démarrer votre road trip à l'aéroport de Koutaïssi (KUT)",
+    "tips": [
+      {
+        "icon": "✈️",
+        "title": "Arrivées de nuit Wizz Air assurées 24/7",
+        "text": "De nombreux vols depuis la Pologne, l'Allemagne, l'Italie, la France, l'Autriche et Abou Dabi atterrissent à KUT entre 2 h et 4 h du matin. Nous suivons votre vol et remettons la voiture juste devant le terminal 24/7."
+      },
+      {
+        "icon": "💳",
+        "title": "0 ₾ de caution & remise hebdomadaire automatique de -20 %",
+        "text": "Les locations de 6 à 13 jours bénéficient automatiquement d'environ 20 % de réduction. La réservation anticipée est gratuite, sans prépaiement et sans empreinte de carte."
+      },
+      {
+        "icon": "⇄",
+        "title": "Vous repartez de Tbilissi ou Batoumi ?",
+        "text": "Inutile de revenir à Koutaïssi — le retour en aller simple à Tbilissi ou Batoumi coûte 0 ₾ s'il est convenu lors de la réservation."
+      },
+      {
+        "icon": "⛽",
+        "title": "Économisez sur le carburant + 2e conducteur gratuit",
+        "text": "Pour les itinéraires asphaltés (itinéraires 1 et 4), une hybride ne consomme que 4,5–6 L/100 km. L'ajout d'un deuxième conducteur est entièrement gratuit (0 ₾)."
+      }
+    ],
+    "carsHeading": "Voitures recommandées pour un voyage de 7 jours depuis l'aéroport de Koutaïssi",
+    "carsSubtitle": "Les tarifs ci-dessous incluent déjà la remise de 6 à 13 jours. 0 ₾ de caution, assurance complète CDW + TPL et kilométrage illimité inclus.",
+    "faqs": [
+      {
+        "q": "Combien de temps dure le trajet depuis l'aéroport de Koutaïssi (KUT) vers Tbilissi, Batoumi et la Svanétie ?",
+        "a": "Batoumi est à environ 2–2 h 30, Tbilissi à 3–3 h 30 par l'autoroute et Mestia (Svanétie) à 4 h 30–5 h. Le canyon de Martvili, le canyon d'Okatsé et la grotte de Prométhée ne sont qu'à 30–50 minutes de l'aéroport de Koutaïssi."
+      },
+      {
+        "q": "Faut-il un SUV 4x4 pour un road trip de 7 jours en Géorgie depuis Koutaïssi ?",
+        "a": "Pour l'itinéraire 1 (Tbilissi, Kakhétie, Kazbegui, canyons) et l'itinéraire 4 en été, une berline ou une hybride convient parfaitement. Pour la Svanétie (itinéraire 2), le col de Goderdzi (itinéraire 3) ou l'hiver à Goudaouri, nous recommandons un SUV AWD / 4x4."
+      },
+      {
+        "q": "Puis-je récupérer ma voiture à l'aéroport de Koutaïssi et la rendre à Tbilissi ou Batoumi ?",
+        "a": "Oui ! La location en aller simple entre l'aéroport de Koutaïssi (KUT), Tbilissi et Batoumi coûte 0 ₾ sur accord préalable lors de la réservation."
+      }
+    ]
+  },
+  "rent-car-georgia-without-credit-card": {
+    "title": "Comment louer une voiture en Géorgie sans carte de crédit ni caution (Guide 2026)",
+    "description": "Guide complet pour louer une voiture en Géorgie avec 0 ₾ de caution et sans carte de crédit. Payez en espèces, par carte de débit ou virement au retrait à l'aéroport de Koutaïssi, Tbilissi et Batoumi.",
+    "badge": "💳 Guide Zéro Caution • Sans carte de crédit",
+    "h1": "Comment louer une voiture en Géorgie sans carte de crédit ni caution",
+    "subtitle": "Vous n'avez pas de carte de crédit — ou vous ne voulez pas immobiliser 500 € à 1 500 € pendant des semaines ? Voici comment réserver une voiture en Géorgie à l'avance en toute sécurité, avec 0 ₾ de caution, zéro prépaiement et une assurance complète CDW + TPL.",
+    "readTime": "6 min de lecture",
+    "breadcrumb": "Louer sans carte de crédit",
+    "intro": "De nombreux voyageurs arrivant à Tbilissi, à l'aéroport de Koutaïssi (KUT) ou à Batoumi sont surpris lorsque les comptoirs des loueurs internationaux refusent leur carte de débit ou exigent de bloquer 800 € à 1 500 € de caution. Bonne nouvelle : en Géorgie, vous n'avez pas besoin de carte de crédit pour louer un véhicule fiable et pleinement assuré. Des loueurs locaux de confiance comme VASILII RENT proposent 0 ₾ de caution, une réservation anticipée gratuite sans prépaiement et un règlement souple en espèces (GEL, USD, EUR), par carte de débit ou par virement lors de la remise des clés.",
+    "comparisonHeading": "Loueurs internationaux vs location locale sans caution en Géorgie",
+    "comparisonTable": {
+      "headers": [
+        "Condition de location",
+        "Chaînes internationales (aéroports)",
+        "VASILII RENT (flotte locale en Géorgie)"
+      ],
+      "rows": [
+        [
+          "Dépôt de garantie",
+          "500 €–1 500 € bloqués sur carte de crédit",
+          "0 ₾ sur la majorité des voitures (aucun blocage)"
+        ],
+        [
+          "Carte de crédit obligatoire ?",
+          "Oui (cartes de débit souvent refusées)",
+          "Non — paiement en espèces, carte de débit ou virement"
+        ],
+        [
+          "Prépaiement & annulation",
+          "Paiement d'avance ou frais d'annulation",
+          "0 ₾ de prépaiement • Annulation gratuite"
+        ],
+        [
+          "Assurance (CDW + TPL)",
+          "Basique avec franchise élevée ; +25–40 €/jour au comptoir",
+          "CDW + TPL complète incluse (franchise 0 ₾ dès 2 ans de permis)"
+        ],
+        [
+          "Deuxième conducteur",
+          "5 €–10 € par jour en supplément",
+          "Gratuit au contrat (0 ₾)"
+        ],
+        [
+          "Aller simple (KUT / TBS / BUS)",
+          "Supplément de 80 $–150 $",
+          "Gratuit (0 ₾) si convenu à l'avance"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "why-chains-require-credit-card",
+        "badge": "Étape 1 • Comprendre le piège",
+        "heading": "Pourquoi les loueurs d'aéroport exigent une carte de crédit (et refusent les cartes de débit)",
+        "paragraphs": [
+          "Les franchises mondiales (Hertz, Sixt, Avis, Enterprise, Europcar) s'appuient sur une préautorisation automatique par carte de crédit pour bloquer 500 € à 1 500 € en prévision d'éventuelles rayures, amendes ou différences de carburant. Même si votre carte de débit dispose d'un solde suffisant, de nombreux comptoirs la refusent à l'arrivée — laissant les voyageurs bloqués à 3 h du matin après un vol Wizz Air.",
+          "Pire encore, une fois la voiture rendue en parfait état, les banques mettent souvent 14 à 30 jours pour libérer la caution bloquée."
+        ],
+        "callout": "Si vous passez par un comparateur international, lisez toujours les petits caractères sous « Paiement et caution » : un tarif d'appel à 18 €/jour cache souvent un blocage de 1 000 € sur carte de crédit ou une assurance obligatoire au comptoir à 30 €/jour."
+      },
+      {
+        "id": "how-to-book-step-by-step",
+        "badge": "Étape 2 • 4 étapes simples",
+        "heading": "Comment réserver une voiture sans caution en Géorgie avant votre départ",
+        "paragraphs": [
+          "Réserver directement auprès d'un loueur local transparent prend 2 minutes et ne demande aucun paiement d'avance :"
+        ],
+        "bullets": [
+          "1. Choisissez la catégorie et la durée : une hybride économique pour Tbilissi/Kakhétie, un SUV 4x4 pour la Svanétie/Kazbegui ou un monospace 7 places en famille. Les locations de 6 à 13 jours économisent automatiquement ~20 %, et 14 à 29 jours ~30 %.",
+          "2. Réservez gratuitement via WhatsApp ou Telegram : envoyez vos dates d'arrivée et de départ, le lieu de retrait (aéroport de Koutaïssi KUT, Tbilissi TBS ou Batoumi BUS) et votre numéro de vol. Aucune coordonnée bancaire ni prépaiement requis.",
+          "3. Accueil et état des lieux à l'arrivée (24/7 à l'aéroport de Koutaïssi) : inspectez le véhicule avec notre responsable, vérifiez l'assurance complète CDW + TPL et signez un contrat clair.",
+          "4. Payez au retrait selon votre préférence : espèces (GEL, USD ou EUR), carte de débit, carte de crédit ou virement bancaire — avec 0 ₾ de caution."
+        ]
+      },
+      {
+        "id": "documents-and-requirements",
+        "badge": "Étape 3 • Documents",
+        "heading": "Quels documents faut-il à la place d'une carte de crédit ?",
+        "paragraphs": [
+          "Sans blocage sur carte de crédit, les formalités sont simples et rapides (environ 10 minutes à la remise) :"
+        ],
+        "bullets": [
+          "Permis de conduire physique original (obligatoire en Géorgie pour les conducteurs étrangers — les copies numériques ou photos sur téléphone ne sont pas acceptées par la police géorgienne).",
+          "Passeport en cours de validité.",
+          "Âge minimum du conducteur : 21 ans. Expérience de conduite dès 0 an (les conducteurs ayant 2+ ans de permis bénéficient d'une franchise de 0 ₾ ; moins de 2 ans ont une franchise transparente de 3–5 %)."
+        ],
+        "callout": "Les permis rédigés en alphabet latin (UE, Royaume-Uni, États-Unis, Canada, Australie, Émirats, Israël, CEI avec translittération latine) sont valables en Géorgie sans permis international. Si votre permis ne comporte pas de caractères latins, apportez un permis international avec l'original."
+      },
+      {
+        "id": "red-flags",
+        "badge": "Étape 4 • Restez vigilant",
+        "heading": "4 points à vérifier avant de réserver une voiture « sans caution » en Géorgie",
+        "bullets": [
+          "L'assurance complète CDW + TPL est-elle vraiment incluse ? Certains particuliers proposent du « sans caution » mais sans assurance tous risques — ce qui signifie que vous payez de votre poche en cas de dommage.",
+          "Le kilométrage est-il réellement illimité ? Un road trip de 7 jours en Géorgie parcourt facilement 1 000 à 1 300 km.",
+          "Existe-t-il une garantie de remplacement 24/7 ? En cas d'imprévu technique à Kazbegui ou Batoumi, une véritable flotte fournit un véhicule de remplacement pour poursuivre votre voyage.",
+          "Les frais de remise à l'aéroport sont-ils transparents ? À l'aéroport de Koutaïssi (KUT), la remise se fait directement au terminal 24/7 ; à Tbilissi, le retrait à notre base est gratuit et la livraison à l'aéroport TBS est fixée à 30 ₾ le jour / 50 ₾ la nuit."
+        ]
+      }
+    ],
+    "tipsHeading": "Pourquoi les voyageurs étrangers réservent directement chez VASILII RENT",
+    "tips": [
+      {
+        "icon": "🚫",
+        "title": "0 ₾ de caution & 0 ₾ de prépaiement",
+        "text": "Bloquez votre voiture 1 à 3 mois avant votre voyage sans saisir de carte bancaire. Annulation gratuite si votre vol change."
+      },
+      {
+        "icon": "🛡️",
+        "title": "Assurance complète CDW + TPL incluse",
+        "text": "Couverture transparente avec franchise 0 ₾ pour les conducteurs ayant 2+ ans d'expérience — sans vente forcée au comptoir."
+      },
+      {
+        "icon": "⇄",
+        "title": "Aller simple gratuit entre villes (0 ₾)",
+        "text": "Prenez le véhicule à l'aéroport de Koutaïssi (KUT) et rendez-le à Tbilissi ou Batoumi (ou inversement) sans supplément inter-villes sur accord préalable."
+      },
+      {
+        "icon": "⏱️",
+        "title": "Prolongation +1 h offerte & 2e conducteur gratuit",
+        "text": "La première heure supplémentaire est offerte si vous prévenez votre responsable, et l'ajout d'un deuxième conducteur au contrat coûte 0 ₾."
+      }
+    ],
+    "carsHeading": "Voitures sans caution populaires disponibles en réservation anticipée",
+    "carsSubtitle": "Affichées avec le tarif de 6 à 13 jours (-20 %). 0 ₾ de caution, sans carte de crédit, paiement uniquement au retrait.",
+    "faqs": [
+      {
+        "q": "Puis-je louer une voiture en Géorgie uniquement avec une carte de débit ou des espèces ?",
+        "a": "Oui ! Avec VASILII RENT, vous n'avez pas besoin de carte de crédit. Vous pouvez payer au retrait en espèces (GEL, USD ou EUR), par carte de débit ou par virement bancaire."
+      },
+      {
+        "q": "Comment un loueur en Géorgie peut-il proposer 0 ₾ de caution sans frais cachés ?",
+        "a": "Tous nos véhicules disposent d'une assurance complète CDW + TPL et nous inspectons chaque voiture en toute transparence avec vous au départ et au retour. Comme nous gérons notre propre flotte locale à Batoumi, Tbilissi et à l'aéroport de Koutaïssi sans commissions d'intermédiaires, nous n'avons pas besoin de bloquer 1 000 € sur votre carte."
+      },
+      {
+        "q": "Dois-je payer quelque chose en ligne pour réserver ma voiture à l'avance ?",
+        "a": "Non — la réservation anticipée est 100 % gratuite, avec 0 ₾ de prépaiement et 0 ₾ de frais d'annulation. Vous payez uniquement lorsque vous rencontrez notre responsable et inspectez le véhicule."
+      },
+      {
+        "q": "Puis-je récupérer une voiture sans caution la nuit à l'aéroport de Koutaïssi ou de Tbilissi ?",
+        "a": "Oui, nous travaillons 24/7 pour tous les vols, y compris les arrivées nocturnes Wizz Air à l'aéroport international de Koutaïssi (KUT) et à l'aéroport international de Tbilissi (TBS)."
+      }
+    ]
+  },
+  "best-natural-qvevri-wineries-georgia": {
+    "title": "Meilleurs domaines naturels en qvevri & bars à vin en Géorgie : guide road trip (Kakhétie, Iméréthie, Tbilissi & Batoumi)",
+    "description": "Guide sélectionné des authentiques domaines naturels en qvevri sans intrants chimiques en Géorgie (Archil Guniava, Pheasant’s Tears, Okro’s, Nika, Iago’s), châteaux panoramiques et meilleurs bars à vin de Tbilissi et Batoumi (MIDI, DADI, 8000 Vintages).",
+    "badge": "🍷 Road trip œnologique • Chais naturels en qvevri + bars de Tbilissi & Batoumi",
+    "h1": "Meilleurs domaines naturels en qvevri et bars à vin en Géorgie : guide en voiture",
+    "subtitle": "Évitez les usines à bus touristiques et le vin « maison » en bidon plastique. Voici notre liste d'initiés des meilleurs vignerons nature en qvevri d'Iméréthie, Kartlie et Kakhétie, des domaines-châteaux panoramiques et des meilleures adresses à Batoumi et Tbilissi.",
+    "readTime": "8 min de lecture",
+    "breadcrumb": "Domaines naturels & bars à vin",
+    "intro": "Le véritable vin naturel géorgien n'a rien à voir avec les bouteilles en plastique vendues au bord des routes ou les grandes caves industrielles. Les meilleurs artisans (souvent membres de la Natural Wine Association de Géorgie — NWA) cultivent des vignes biologiques, vinifient sur levures indigènes dans des amphores d'argile enterrées (qvevri) sans aucun additif chimique, et produisent des vins ambrés et rouges servis dans les meilleures tables du monde. Comme ces chais familiaux (maranis) se nichent dans des villages ruraux d'Iméréthie, de Kartlie et de Kakhétie, disposer de votre propre voiture de location — avec un 2e conducteur gratuit (0 ₾) — est le meilleur moyen de les découvrir.",
+    "comparisonHeading": "Quelle expérience viticole géorgienne convient à votre voyage ?",
+    "comparisonTable": {
+      "headers": [
+        "Format",
+        "Ambiance & style de vin",
+        "Réservation & logistique"
+      ],
+      "rows": [
+        [
+          "Chais naturels en qvevri (Maranis)",
+          "Pour les amateurs de vin : cuvées en qvevri sans chimie ni filtration, cépages autochtones rares, rencontre avec le vigneron",
+          "Réservez 2–3 jours à l'avance ; voiture indispensable pour les villages"
+        ],
+        [
+          "Châteaux & domaines panoramiques",
+          "Parcs historiques, spa viticole, restaurants au milieu des vignes, dégustations soignées et photos",
+          "Visite souvent possible sans rendez-vous ; routes asphaltées en Kakhétie"
+        ],
+        [
+          "Bars à vin (Tbilissi & Batoumi)",
+          "Dégustez 10 à 15 micro-producteurs introuvables en une soirée sans avoir à conduire",
+          "Adresses centrales — garez-vous à l'hôtel et sortez à pied"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "imereti-kartli-natural",
+        "badge": "Région 1 • Sur la route de l'aéroport de Koutaïssi à Tbilissi",
+        "heading": "Domaines naturels en qvevri en Iméréthie et Kartlie",
+        "paragraphs": [
+          "Vous atterrissez à l'aéroport international de Koutaïssi (KUT) et roulez vers Tbilissi ? N'attendez pas la Kakhétie — l'Iméréthie et la Kartlie abritent des vignerons nature emblématiques qui élaborent des vins de qvevri plus frais et plus légers :"
+        ],
+        "bullets": [
+          "Archil Guniava Wine Cellar (village de Kvaliti, Zestaponi — ~45 min de l'aéroport de Koutaïssi) : chai familial centenaire légendaire et membre de la NWA, produisant de purs cépages imérétiens (Tsitska, Tsolikouri, Krakhuna, Otskhanuri Sapere, Mgaloblishvili) sans aucun produit chimique.",
+          "Baia’s Wine (village d'Obcha, Baghdati — ~40 min de Koutaïssi) : célèbre domaine familial bio dirigé par les sœurs Abuladze (Forbes 30 Under 30), offrant des vins imérétiens en qvevri vibrants et un accueil chaleureux.",
+          "Freya’s Marani / Ének Peterson (Persati, Baghdati — ~40 min de Koutaïssi) : micro-domaine culte fondé par la vigneronne américaine Ének Peterson (originaire du Massachusetts, ancienne gérante de Vino Underground à Tbilissi). Cuvées ultra-limitées en qvevri de Tsolikouri, Krakhuna, Tsitska et Aladasturi — zéro chimie, zéro sulfites, non filtrées et mises en bouteilles réemployées.",
+          "Nikoladze Winery / Nikoladzeebis Marani — Ramaz Nikoladze (Nakhshirgele — ~20 min de Koutaïssi) : l'un des pères fondateurs du renouveau du vin naturel géorgien, réputé pour ses purs qvevris de Tsitska et Tsolikouri.",
+          "Iago’s Wine / Iago Bitarishvili (Chardakhi, Kartlie — 30 min de Tbilissi) : premier domaine certifié bio de Géorgie, mondialement connu pour son Chinuri sec élevé en qvevri."
+        ],
+        "callout": "Ce sont de véritables chais familiaux en activité, pas des caves touristiques en libre accès. Envoyez toujours un message ou appelez 2 à 3 jours à l'avance pour réserver une dégustation."
+      },
+      {
+        "id": "kakheti-natural",
+        "badge": "Région 2 • Vignobles de Kakhétie",
+        "heading": "Meilleurs domaines naturels en qvevri de Kakhétie",
+        "paragraphs": [
+          "La Kakhétie est le berceau des vins ambrés (orange) profonds et structurés par macération pelliculaire ainsi que des puissants Saperavi rouges élevés en qvevri souterrains :"
+        ],
+        "bullets": [
+          "Pheasant’s Tears (Signakhi) : pionniers de la renaissance naturelle du qvevri en Géorgie (John Wurdeman & Gela Patalishvili), travaillant des cépages autochtones rares sans additifs, avec un remarquable restaurant de la ferme à la table à Signakhi.",
+          "Okro’s Wines (Signakhi) : vins naturels secs en qvevri en biodynamie (Rkatsiteli, Mtsvane, pét-nats naturels), avec une terrasse panoramique dominant la vallée d'Alazani.",
+          "Nika Winery / Nika Bakhia (Napareouli) : artisan farouchement indépendant produisant des vins en qvevri non collés, non filtrés et sans sulfites dans un chai villageois intimiste.",
+          "Dakishvili Family Vineyards / Vita Vinea (Chalaouri, près de Telavi) : dynastie vigneronne respectée élaborant des vins en qvevri précis et aptes au vieillissement, prisés des sommeliers européens.",
+          "Shalauri Wine Cellar (Chalaouri, Telavi) : petit marani familial de référence dédié aux vins ambrés kakhétiens purs et sans additifs.",
+          "Alapiani Winery (Kakhétie) & TEMI Community Winery (Gremi, près de Kvareli) : producteurs bio estimés offrant un authentique savoir-faire en qvevri et des visites mémorables."
+        ]
+      },
+      {
+        "id": "scenic-chateaus",
+        "badge": "Alternative • Domaines & châteaux panoramiques",
+        "heading": "Châteaux et domaines panoramiques populaires en Kakhétie",
+        "paragraphs": [
+          "Vous recherchez une architecture majestueuse, des jardins soignés, des spas viticoles et des dégustations faciles sans rendez-vous dans un cadre spectaculaire ?"
+        ],
+        "bullets": [
+          "Tsinandali Estate : parc historique du palais Chavchavadze (XIXe siècle), plus ancienne œnothèque de Géorgie et hôtel design Radisson Collection sur place.",
+          "Shumi Winery (Tsinandali) : jardins paysagers, musée regroupant plus de 400 cépages, restaurant et dégustations sans rendez-vous.",
+          "Winery Khareba (tunnel de Kvareli) : impressionnant tunnel de 7,7 km creusé dans la roche du Caucase — d'échelle commerciale, mais une étape marquante.",
+          "Vazisubani Estate & Mosmieri (Kisiskevi) : domaines modernes élégants dotés de restaurants panoramiques au milieu des vignes.",
+          "Schuchmann Wines Chateau & SPA & Chateau Mere (près de Telavi) : le combo classique « domaine + hôtel-boutique + spa au vin + vue sur le Caucase »."
+        ]
+      },
+      {
+        "id": "wine-bars-batumi-tbilisi",
+        "badge": "Soirées en ville • Batoumi & Tbilissi",
+        "heading": "Meilleurs bars à vin à Batoumi et Tbilissi : pur nature ou grands classiques stylés",
+        "paragraphs": [
+          "Envie de goûter des bouteilles naturelles rares sans prendre le volant, ou de passer une soirée élégante en ville ?"
+        ],
+        "bullets": [
+          "MIDI Wine Bar & Shop (Batoumi, 19 rue Konstantine Gamsakhourdia) — l'adresse incontournable de Batoumi pour découvrir d'authentiques vins géorgiens naturels, artisanaux et en qvevri de petits producteurs indépendants, accompagnés de mets conviviaux.",
+          "DADI Wine Bar & Shop (Tbilissi, 4 rue Chalva Dadiani, près de la place de la Liberté) — bar emblématique dédié aux vins naturels et biodynamiques à Tbilissi, fondé par Alexander Novikov, avec une carte pointue de petits artisans du qvevri.",
+          "Vino Underground (Tbilissi, 15 rue Galaktion Tabidzé) — le tout premier bar à vin naturel de Géorgie (ouvert en 2012 par des vignerons pionniers).",
+          "g.Vino (Tbilissi, rue Erekle II) — bar à vin naturel romantique dans la vieille ville avec dégustations de vins ambrés et tapas géorgiennes modernes.",
+          "8000 Vintages (Tbilissi & Batoumi, rue Gogebashvili) — idéal si vous cherchez un cadre élégant et une immense sélection de vins géorgiens populaires et confidentiels choisie par des sommeliers."
+        ],
+        "callout": "Conseil conduite : la Géorgie applique des règles très strictes sur l'alcool au volant (limite 0,3 ‰, lourdes amendes et retrait de permis). Dormez dans un hôtel viticole en Kakhétie ou profitez du 2e conducteur gratuit VASILII RENT (0 ₾ au contrat)."
+      }
+    ],
+    "tipsHeading": "Conseils pour organiser un road trip œnologique en Géorgie",
+    "tips": [
+      {
+        "icon": "👥",
+        "title": "Deuxième conducteur gratuit (0 ₾)",
+        "text": "Ajoutez un deuxième conducteur à votre contrat VASILII RENT pour 0 ₾ afin de vous relayer en toute sécurité entre les dégustations."
+      },
+      {
+        "icon": "📅",
+        "title": "Réservez les chais familiaux 2–3 jours avant",
+        "text": "Archil Guniava, Nika, Shalauri, Dakishvili et Iago’s accueillent les visiteurs sur rendez-vous via WhatsApp ou les réseaux sociaux."
+      },
+      {
+        "icon": "🚗",
+        "title": "Routes asphaltées — hybride ou berline idéale",
+        "text": "Tous les grands pôles viticoles de Kakhétie, Kartlie et Iméréthie sont reliés par des routes goudronnées — une hybride économique réduit vos frais de trajet."
+      },
+      {
+        "icon": "⇄",
+        "title": "Itinéraire viticole en aller simple fluide (0 ₾)",
+        "text": "Prenez la voiture à l'aéroport de Koutaïssi, visitez l'Iméréthie (Archil Guniava / Baia’s), continuez vers Tbilissi et la Kakhétie, puis rendez-la à Tbilissi pour 0 ₾."
+      }
+    ],
+    "carsHeading": "Voitures confortables pour une route des vins en Géorgie",
+    "carsSubtitle": "Affichées avec la remise de 6 à 13 jours (-20 %). 0 ₾ de caution, 2e conducteur gratuit, kilométrage illimité.",
+    "faqs": [
+      {
+        "q": "Qu'est-ce qui distingue un vrai vin naturel géorgien en qvevri du vin maison vendu au bord de la route ?",
+        "a": "Le vrai vin naturel en qvevri utilise des raisins biologiques, des levures indigènes et une hygiène stricte en amphore d'argile enterrée, sans aucun additif chimique ni sucre ajouté. Recherchez les domaines membres de la Natural Wine Association (NWA)."
+      },
+      {
+        "q": "Faut-il un SUV 4x4 pour visiter les domaines viticoles de Kakhétie ou d'Iméréthie ?",
+        "a": "Non — les axes principaux vers Signakhi, Tsinandali, Telavi, Kvareli, Napareouli, Kvaliti et Obcha sont asphaltés. Une berline confortable, une hybride ou un crossover est idéal."
+      },
+      {
+        "q": "Où boire du vin naturel géorgien à Batoumi et Tbilissi sans sortir de la ville en voiture ?",
+        "a": "À Batoumi, rendez-vous au MIDI Wine Bar & Shop (19 rue Gamsakhourdia). À Tbilissi, visitez DADI Wine Bar (4 rue Dadiani), Vino Underground ou g.Vino. Pour un cadre raffiné avec un vaste choix de vins géorgiens populaires, direction 8000 Vintages (présent à Tbilissi et Batoumi)."
+      }
+    ]
+  },
+  "things-to-do-batumi-winter": {
+    "title": "Que faire à Batoumi en hiver : station de ski de Goderdzi, Paragraph SPA, Mtirala, banya en montagne & bars à vin",
+    "description": "Meilleures expériences hivernales à Batoumi et en Adjarie en voiture : ski et motoneige à Goderdzi (2–2 h 30), Ambassadori Goderdzi, Paragraph Chekvétili, parc national de Mtirala, jardin botanique, banya avec bain nordique face au coucher de soleil sur la mer, 360 Sky Bar, Panorama & bar à vin MIDI.",
+    "badge": "❄️ Guide d'hiver • Batoumi & Adjarie montagneuse en voiture",
+    "h1": "Que faire à Batoumi en hiver : de la neige de Goderdzi et des bains en montagne aux vues mer & SPA",
+    "subtitle": "L'hiver à Batoumi marie la douceur ensoleillée de la mer Noire (+10 à +15 °C par beau temps) à une neige alpine abondante à seulement 2–2 h 30 dans les montagnes. Voici notre guide local des meilleures escapades hivernales à Batoumi et alentour en voiture.",
+    "readTime": "7 min de lecture",
+    "breadcrumb": "Batoumi en hiver",
+    "intro": "La plupart des voyageurs voient Batoumi uniquement comme une destination balnéaire d'été — faisant de l'hiver le secret le mieux gardé de Géorgie. En un seul week-end, vous pouvez skier et faire de la motoneige sous la neige à Goderdzi, vous plonger dans un bain nordique chauffé au bois face à un coucher de soleil sur la mer Noire, randonner dans le parc national verdoyant de Mtirala et au jardin botanique, puis savourer un vin naturel en qvevri ou des cocktails panoramiques. Louer une voiture vous donne accès à tous ces lieux en 20 minutes à 2 h 30 depuis la ville.",
+    "comparisonHeading": "Meilleures excursions et activités d'hiver depuis Batoumi",
+    "comparisonTable": {
+      "headers": [
+        "Activité / Destination",
+        "Trajet depuis Batoumi",
+        "Voiture recommandée"
+      ],
+      "rows": [
+        [
+          "Station de ski de Goderdzi (neige, ski, motoneige, après-ski)",
+          "2–2 h 30",
+          "SUV 4x4 / AWD avec pneus hiver"
+        ],
+        [
+          "Paragraph Resort & Spa (Chekvétili)",
+          "45–50 minutes",
+          "Toute berline, hybride ou SUV"
+        ],
+        [
+          "Parc national de Mtirala & Jardin botanique de Batoumi",
+          "20–45 minutes",
+          "Toute voiture ou crossover"
+        ],
+        [
+          "Banya en montagne avec bain chaud au feu de bois, bain glacé & BBQ",
+          "20–40 minutes",
+          "Crossover / SUV AWD"
+        ],
+        [
+          "Motos tout-terrain (enduro), buggies & sorties 4x4 guidées",
+          "25–45 min jusqu'à la base",
+          "Rejoignez la base avec n'importe quelle voiture ; roulez avec les véhicules du guide"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "goderdzi-ski-snow",
+        "badge": "Neige & ski • 2–2 h 30 de Batoumi",
+        "heading": "Station de ski de Goderdzi : vraie poudreuse, ski, motoneiges & après-ski",
+        "paragraphs": [
+          "Envie de vraie neige alpine sans traverser tout le pays jusqu'à Goudaouri ? À seulement 2–2 h 30 dans les terres depuis Batoumi se trouve la station de ski de Goderdzi (plus de 2 000 m d'altitude), célèbre pour offrir l'une des neiges les plus profondes de Géorgie."
+        ],
+        "bullets": [
+          "Ski et snowboard sur de larges pistes peu fréquentées avec un minimum d'attente aux remontées.",
+          "Balades en motoneige sur les crêtes panoramiques et promenades paisibles dans les forêts de pins enneigées.",
+          "Bars après-ski chaleureux au pied des pistes servant vin chaud, cuisine réconfortante géorgienne et musique.",
+          "Où dormir sur place : offrez-vous le confort moderne et haut de gamme de l'Ambassadori Goderdzi Hotel (avec SPA), ou choisissez de charmants chalets en bois et maisons d'hôtes plus abordables à proximité."
+        ],
+        "callout": "Pour monter à Goderdzi en hiver, optez pour un SUV AWD / 4x4 équipé de pneus hiver — notre base principale de Batoumi dispose d'un large choix de 4x4 prêts pour la montagne."
+      },
+      {
+        "id": "batumi-boulevard-dining-views",
+        "badge": "À Batoumi • Front de mer, gastronomie & panoramas",
+        "heading": "Journées d'hiver ensoleillées à Batoumi : boulevard, tables locales, sky bars & vin naturel",
+        "paragraphs": [
+          "Par belles journées d'hiver, Batoumi reste calme, verdoyante et loin des foules estivales :"
+        ],
+        "bullets": [
+          "Boulevard de Batoumi : promenez-vous le long de kilomètres de promenade bordée de palmiers avec un café face à la mer d'hiver.",
+          "Cuisine géorgienne : réchauffez-vous avec un khatchapouri adjarien tout juste sorti du four, des khinkali, une soupe kharcho et du poisson frais de la mer Noire.",
+          "Vues en altitude le soir : montez au 360 Sky Bar au sommet du Sheraton Batumi ou au restaurant Panorama pour un cocktail au coucher du soleil, un dîner et une vue imprenable sur la ville illuminée et la mer.",
+          "Vin naturel au MIDI Wine Bar & Shop (19 rue Konstantine Gamsakhourdia) : le bar intimiste de référence à Batoumi dédié exclusivement aux véritables vins géorgiens naturels et en qvevri de petits vignerons indépendants."
+        ]
+      },
+      {
+        "id": "paragraph-banya-spa",
+        "badge": "Chaleur & bien-être • SPA d'hiver",
+        "heading": "Paragraph Resort à Chekvétili & banya en montagne avec bain chaud",
+        "paragraphs": [
+          "L'hiver sur la côte de la mer Noire est la meilleure saison pour les bains chauds contrastés et les séjours SPA haut de gamme :"
+        ],
+        "bullets": [
+          "Paragraph Resort & Spa Chekvétili (45–50 min au nord de Batoumi) : complexe 5 étoiles iconique doté d'un immense aquarium traversant dans le hall, d'un espace SPA complet et d'une piscine extérieure chauffée à l'eau de mer face à la mer Noire — ouverte même en hiver.",
+          "Banya en montagne avec bain chaud chauffé au bois (chan) : bains nichés sur les hauteurs d'Adjarie offrant cuves fumantes en plein air, bains froids revigorants, terrasses barbecue et vues spectaculaires sur le coucher de soleil marin depuis les pentes montagneuses."
+        ]
+      },
+      {
+        "id": "mtirala-botanical-nature",
+        "badge": "Nature toujours verte • 20–45 minutes",
+        "heading": "Parc national de Mtirala & Jardin botanique de Batoumi en hiver",
+        "paragraphs": [
+          "Grâce au climat subtropical humide de l'Adjarie, les collines restent verdoyantes toute l'année :"
+        ],
+        "bullets": [
+          "Parc national de Mtirala : sentiers de randonnée superbes au cœur de la forêt pluviale colchique ancienne, entre canyons moussus, ruisseaux de montagne et cascades — merveilleusement paisibles en hiver.",
+          "Jardin botanique de Batoumi : immense parc verdoyant à flanc de falaise surplombant la mer Noire, où camélias et agrumes fleurissent en hiver le long des sentiers panoramiques."
+        ]
+      },
+      {
+        "id": "enduro-buggy-jeeping",
+        "badge": "Adrénaline • Aventures tout-terrain",
+        "heading": "Motos enduro, buggies & sorties 4x4 en Adjarie",
+        "paragraphs": [
+          "Envie d'adrénaline ? Des organisateurs spécialisés autour de Batoumi proposent toute l'année des excursions dans les reliefs sauvages :"
+        ],
+        "bullets": [
+          "Sorties guidées en moto enduro et tours en buggy sur des pistes forestières jusqu'aux points de vue en montagne (parcours adaptés aux débutants comme aux pilotes confirmés).",
+          "Excursions en 4x4 rehaussés vers les cascades reculées et les hauts plateaux d'Adjarie."
+        ],
+        "callout": "Bon à savoir : le hors-piste extrême hors routes publiques est exclu de l'assurance standard des voitures de location — conduisez votre voiture de location confortablement jusqu'à la base d'activités, puis montez à bord de leurs buggies, motos enduro ou 4x4 dédiés."
+      }
+    ],
+    "tipsHeading": "Pourquoi louer une voiture à Batoumi facilite vos escapades d'hiver",
+    "tips": [
+      {
+        "icon": "🏔️",
+        "title": "Flotte principale basée directement à Batoumi",
+        "text": "Notre plus grand choix de voitures — dont des SUV 4x4 avec pneus hiver pour Goderdzi — se trouve directement à Batoumi."
+      },
+      {
+        "icon": "💳",
+        "title": "0 ₾ de caution & -20 % pour 6–13 jours",
+        "text": "Réservez à l'avance sans prépaiement, sans blocage sur carte de crédit et avec assurance complète CDW + TPL incluse."
+      },
+      {
+        "icon": "✈️",
+        "title": "Livraison gratuite à l'aéroport de Batoumi (BUS)",
+        "text": "Retrait gratuit à notre base de Batoumi ou livraison offerte à l'aéroport de Batoumi / à votre hôtel sur demande."
+      },
+      {
+        "icon": "⇄",
+        "title": "Aller simple gratuit vers Koutaïssi ou Tbilissi (0 ₾)",
+        "text": "Arrivez à l'aéroport de Koutaïssi, profitez de Batoumi et Goderdzi en hiver, puis rendez la voiture à Tbilissi ou Koutaïssi pour 0 ₾."
+      }
+    ],
+    "carsHeading": "Meilleures voitures pour l'hiver à Batoumi et Goderdzi",
+    "carsSubtitle": "Tarifs affichés avec la remise de 6 à 13 jours (-20 %). 0 ₾ de caution, assurance complète, kilométrage illimité.",
+    "faqs": [
+      {
+        "q": "À quelle distance de Batoumi se trouve la station de ski de Goderdzi en voiture ?",
+        "a": "Goderdzi est à environ 2 à 2 h 30 de route de Batoumi à travers l'Adjarie montagneuse. En hiver, nous recommandons vivement un SUV AWD / 4x4 équipé de pneus hiver."
+      },
+      {
+        "q": "Batoumi vaut-elle le coup en hiver si je ne skie pas ?",
+        "a": "Absolument ! Les belles journées d'hiver atteignent souvent 10–15 °C — parfait pour marcher sur le boulevard de Batoumi, explorer le parc national de Mtirala et le jardin botanique, profiter du Paragraph Resort & Spa à Chekvétili, vous détendre dans un banya en montagne avec bain chaud et savourer un verre au bar à vin MIDI ou au 360 Sky Bar."
+      },
+      {
+        "q": "Le Paragraph Resort & Spa de Chekvétili est-il ouvert en hiver ?",
+        "a": "Oui, le Paragraph Resort & Spa est ouvert toute l'année, y compris son aquarium intérieur, son SPA et sa piscine extérieure chauffée à l'eau de mer."
+      }
+    ]
+  }
+}

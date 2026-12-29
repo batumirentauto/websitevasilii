@@ -5,75 +5,17 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { useApp, CITIES_DATA, PHONE_NUMBER, getCityName, getCityAddress, getCityLandmarks } from '@/context/AppContext'
 import { TRANSLATIONS } from '@/context/translations'
+import { getSeoUi } from '@/i18n/seoUi'
 
 export const Footer: React.FC = () => {
-  const { lang, city, t, lp } = useApp()
+  const { lang, locale, city, t, lp } = useApp()
   const currentCityData = CITIES_DATA[city]
-  const isRu = lang === 'ru'
-  const isUa = lang === 'ua'
+  const ui = getSeoUi(locale)
 
-  const popularLinks = [
-    {
-      href: '/kutaisi-airport-car-rental',
-      label: isRu ? 'Аэропорт Кутаиси (KUT)' : isUa ? 'Аеропорт Кутаїсі (KUT)' : 'Kutaisi Airport (KUT)',
-    },
-    {
-      href: '/tbilisi-airport-car-rental',
-      label: isRu ? 'Аэропорт Тбилиси (TBS)' : isUa ? 'Аеропорт Тбілісі (TBS)' : 'Tbilisi Airport (TBS)',
-    },
-    {
-      href: '/batumi-airport-car-rental',
-      label: isRu ? 'Аэропорт Батуми (BUS)' : isUa ? 'Аеропорт Батумі (BUS)' : 'Batumi Airport (BUS)',
-    },
-    {
-      href: '/no-deposit-car-rental-georgia',
-      label: isRu ? 'Аренда без залога (0 ₾)' : isUa ? 'Оренда без застави (0 ₾)' : 'No Deposit Car Rental',
-    },
-    {
-      href: '/one-way-car-rental-georgia',
-      label: isRu ? 'Возврат в другом городе (0 ₾)' : isUa ? 'Повернення в іншому місті' : 'One-Way Rental (0 ₾)',
-    },
-    {
-      href: '/long-term-car-rental-georgia',
-      label: isRu ? 'Аренда на 7–30+ дней' : isUa ? 'Оренда на 7–30+ днів' : 'Long-Term Rental (-40%)',
-    },
-    {
-      href: '/4x4-suv-rental-georgia',
-      label: isRu ? 'Аренда 4x4 и внедорожников' : isUa ? 'Оренда 4x4 та позашляховиків' : '4x4 & SUV Rental',
-    },
-    {
-      href: '/minivan-rental-georgia',
-      label: isRu ? 'Минивэны 7 мест' : isUa ? 'Мінівени 7 місць' : '7-Seater Minivans',
-    },
-    {
-      href: '/cabrio-rental-georgia',
-      label: isRu ? 'Аренда кабриолетов' : isUa ? 'Оренда кабріолетів' : 'Convertible / Cabrio',
-    },
-    {
-      href: '/economy-hybrid-rental-georgia',
-      label: isRu ? 'Экономичные гибриды' : isUa ? 'Економічні гібриди' : 'Economy & Hybrids',
-    },
-    {
-      href: '/guides',
-      label: isRu ? '🗺️ Маршруты по Грузии' : isUa ? '🗺️ Маршрути Грузією' : '🗺️ Georgia Road Trip Guides',
-    },
-    {
-      href: '/guides/7-day-georgia-road-trip-kutaisi',
-      label: isRu ? '7 дней из Кутаиси (4 маршрута)' : isUa ? '7 днів із Кутаїсі (4 маршрути)' : '7-Day Kutaisi Road Trip (4 Routes)',
-    },
-    {
-      href: '/guides/rent-car-georgia-without-credit-card',
-      label: isRu ? 'Аренда без кредитки и залога' : isUa ? 'Оренда без кредитки і застави' : 'Rent Without Credit Card (Guide)',
-    },
-    {
-      href: '/guides/best-natural-qvevri-wineries-georgia',
-      label: isRu ? '🍷 Натуральные винодельни и бары' : isUa ? '🍷 Натуральні виноробні та бари' : '🍷 Natural Qvevri Wineries & Bars',
-    },
-    {
-      href: '/guides/things-to-do-batumi-winter',
-      label: isRu ? '❄️ Батуми зимой (Годердзи, SPA)' : isUa ? '❄️ Батумі взимку (Годердзі, SPA)' : '❄️ Batumi in Winter (Goderdzi, SPA)',
-    },
-  ]
+  const popularLinks = Object.entries(ui.footerLinks).map(([href, label]) => ({
+    href,
+    label,
+  }))
 
   return (
     <footer className="bg-[#F5F5F7] text-[#1D1D1F] border-t border-black/[0.06] pt-16 pb-24 md:pb-16">
@@ -254,11 +196,7 @@ export const Footer: React.FC = () => {
         {/* Popular Rental Categories & Airport SEO Links */}
         <div className="pt-8 pb-8 border-t border-black/[0.06]">
           <h4 className="text-[11px] font-bold uppercase tracking-wider text-[#86868B] mb-3">
-            {isRu
-              ? 'Популярные направления и классы авто'
-              : isUa
-              ? 'Популярні напрямки та класи авто'
-              : 'Popular Rental Destinations & Car Classes'}
+            {ui.footerPopularHeading}
           </h4>
           <div className="flex flex-wrap gap-2">
             {popularLinks.map((item) => (

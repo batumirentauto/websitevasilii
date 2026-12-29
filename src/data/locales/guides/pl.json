@@ -1,0 +1,616 @@
+{
+  "7-day-georgia-road-trip-kutaisi": {
+    "title": "7-dniowy road trip po Gruzji z lotniska Kutaisi (KUT) — 4 gotowe trasy",
+    "description": "4 sprawdzone przez lokalnych kierowców 7-dniowe trasy samochodowe po Gruzji ze startem na lotnisku Kutaisi (KUT): Tbilisi, winnice Kachetii, Gudauri i Kazbegi, Swanetia, Batumi, Goderdzi, Wardzia, Bordżomi i kaniony.",
+    "badge": "🗺️ Przewodnik Road Trip • Start z lotniska Kutaisi (KUT)",
+    "h1": "7-dniowy road trip po Gruzji z lotniska Kutaisi (KUT): 4 sprawdzone trasy",
+    "subtitle": "Przylatujesz na Międzynarodowe Lotnisko Kutaisi (KUT) liniami Wizz Air lub innym lotem międzynarodowym? Oto 4 realistyczne, rozpisane dzień po dniu 7-dniowe trasy objazdowe — od Tbilisi, winnic Kachetii i Kazbegi po dziką Swanetię, czarnomorskie Batumi oraz skalne miasto Wardzia.",
+    "readTime": "7 min czytania",
+    "breadcrumb": "7-dniowa trasa z Kutaisi",
+    "intro": "Międzynarodowe Lotnisko Kutaisi (KUT) leży w samym sercu zachodniej Gruzji: stąd bez trudu dotrzesz nad Morze Czarne do Batumi, w wysokie szczyty Swanetii albo na wschód do Tbilisi, Kazbegi i winiarskiej Kachetii. Odbierając wynajęte auto bezpośrednio przed terminalem KUT (zapewniamy odbiór 24/7 dla wszystkich lotów dziennych i nocnych z 0 ₾ kaucji i bez blokady karty kredytowej), zobaczysz największe atrakcje Gruzji w 7 dni we własnym tempie.",
+    "variantsHeading": "4 najlepsze 7-dniowe trasy samochodowe po Gruzji z lotniska Kutaisi",
+    "variants": [
+      {
+        "id": "classic",
+        "badge": "Trasa 1 • Najlepsza na pierwszy raz",
+        "name": "Tbilisi, winnice Kachetii, góry Gudauri/Kazbegi i kaniony",
+        "bestFor": "Pierwsza podróż do Gruzji: życie miejskie, dolina wina, wysokie góry i kaniony w jeden tydzień",
+        "recommendedCar": "Hybryda / Sedan lub SUV",
+        "approxKm": "~1 050 km",
+        "days": [
+          {
+            "days": "Dni 1–2",
+            "title": "Lotnisko Kutaisi (KUT) → Tbilisi (2 dni)",
+            "details": "Odbierz samochód przed terminalem KUT i rusz autostradą do Tbilisi (~3–3,5 godz.). Spędź dwa dni na zwiedzaniu Starego Miasta, łaźni siarkowych, gruzińskich restauracji, winiarni i nocnego życia."
+          },
+          {
+            "days": "Dzień 3",
+            "title": "Region winiarski Kachetia (1 dzień)",
+            "details": "Przejedź przez Dolinę Alazani: Sighnaghi, Telawi, rodzinne i butikowe winiarnie, malownicze winnice oraz obiekty winne. Wskazówka: dopisz drugiego kierowcę do umowy najmu za darmo (0 ₾)."
+          },
+          {
+            "days": "Dni 4–5",
+            "title": "Gudauri i Kazbegi / Stepancminda (2 dni)",
+            "details": "Przejedź słynną Gruzińską Drogą Wojenną: twierdza Ananuri, zbiornik Żinwali, Pomnik Przyjaźni, ośrodek narciarski Gudauri (zimą) oraz klasztor Cminda Sameba u stóp góry Kazbek."
+          },
+          {
+            "days": "Dzień 6",
+            "title": "Kanion Martwili, Kanion Okatse, Jaskinia Prometeusza i Ckaltubo (1 dzień)",
+            "details": "Kieruj się na zachód do turkusowego Kanionu Martwili (rejs łodzią), spektakularnej kładki w Kanionie Okatse, Jaskini Prometeusza oraz słynnych opuszczonych radzieckich sanatoriów w Ckaltubo."
+          },
+          {
+            "days": "Dzień 7",
+            "title": "Spokojny zwrot na lotnisku Kutaisi (KUT)",
+            "details": "Zaledwie 20–30 minut jazdy z Ckaltubo/Kutaisi prosto pod halę odlotów KUT — zero stresu przed lotem."
+          }
+        ]
+      },
+      {
+        "id": "svaneti",
+        "badge": "Trasa 2 • Przygoda w Wysokim Kaukazie",
+        "name": "Swanetia (Mestia), kaniony i Tbilisi",
+        "bestFor": "Miłośnicy gór, trekkingu i fotografowie szukający spektakularnych alpejskich krajobrazów",
+        "recommendedCar": "SUV 4x4 / AWD",
+        "approxKm": "~1 150 km",
+        "days": [
+          {
+            "days": "Dni 1–3",
+            "title": "Lotnisko Kutaisi (KUT) → Swanetia / Mestia (3 dni)",
+            "details": "Malownicza górska trasa obok zapory na rzece Inguri do Górnej Swanetii (~4,5 godz.). Trzy dni na średniowieczne swańskie wieże obronne, kolejki linowe Hacwali i Tetnuldi, lodowiec Czalaadi oraz Uszguli."
+          },
+          {
+            "days": "Dzień 4",
+            "title": "Kanion Martwili, Kanion Okatse i Jaskinia Prometeusza (1 dzień)",
+            "details": "Zjedź z gór prosto do najsłynniejszych kanionów i jaskiń zachodniej Gruzji — wszystkie są wygodnie skupione po drodze."
+          },
+          {
+            "days": "Dni 5–7",
+            "title": "Tbilisi (2–3 dni) → Wylot z Kutaisi lub Tbilisi",
+            "details": "Zakończ wyjazd 2–3 dniami w Tbilisi (kuchnia, Stare Miasto, Mccheta). Wracasz samolotem z Tbilisi? Skorzystaj z darmowego zwrotu w innym mieście (0 ₾ przy wcześniejszym ustaleniu)."
+          }
+        ]
+      },
+      {
+        "id": "batumi-goderdzi",
+        "badge": "Trasa 3 • Morze + przełęcz górska + stolica",
+        "name": "Batumi, Przełęcz Goderdzi, Achalciche i Tbilisi",
+        "bestFor": "Podróżnicy łączący plaże Morza Czarnego, góry Adżarii i zabytkowe twierdze",
+        "recommendedCar": "SUV 4x4 / AWD",
+        "approxKm": "~1 000 km",
+        "seasonNote": "Uwaga sezonowa: drogę przez Przełęcz Goderdzi w stronę Achalciche najlepiej pokonywać autem 4x4 od maja do listopada. Zimą obfite opady śniegu mogą zamknąć przejazd przez przełęcz (choć sam ośrodek narciarski Goderdzi pozostaje dostępny od strony Batumi).",
+        "days": [
+          {
+            "days": "Dni 1–2",
+            "title": "Lotnisko Kutaisi (KUT) → Batumi (2 dni)",
+            "details": "Tylko 2–2,5 godziny drogi nad Morze Czarne. Bulwar w Batumi, Ogród Botaniczny, wodospad Machunceti i autentyczne adżarskie chaczapuri."
+          },
+          {
+            "days": "Dni 3–4",
+            "title": "Góry Adżarii i ośrodek Goderdzi (2 dni)",
+            "details": "Wjazd w wysokie partie Adżarii: lasy sosnowe, panoramiczne granie, Zielone Jezioro (latem) lub kameralne narty i snowboard (zimą)."
+          },
+          {
+            "days": "Dzień 5",
+            "title": "Achalciche i Twierdza Rabati (1 dzień)",
+            "details": "Przejazd do historycznej Samcche-Dżawachetii, aby zwiedzić rozległy średniowieczny zamek Rabati (opcjonalnie z wypadem do skalnego monastyru Wardzia)."
+          },
+          {
+            "days": "Dni 6–7",
+            "title": "Tbilisi (1–2 dni) → Powrót na lotnisko Kutaisi (KUT)",
+            "details": "Spędź ostatnie 1–2 dni w Tbilisi przed wygodnym powrotem autostradą na lotnisko w Kutaisi."
+          }
+        ]
+      },
+      {
+        "id": "grand-ring",
+        "badge": "Trasa 4 • Wielka pętla kulturowa",
+        "name": "Kazbegi, Gudauri, Tbilisi, Wardzia, Achalciche i Bordżomi",
+        "bestFor": "Pasjonaci historii, malowniczych dolin i źródeł termalnych",
+        "recommendedCar": "SUV lub oszczędna hybryda",
+        "approxKm": "~1 100 km",
+        "days": [
+          {
+            "days": "Dni 1–2",
+            "title": "Lotnisko Kutaisi (KUT) → Gudauri i Kazbegi (2 dni)",
+            "details": "Rusz prosto w Wielki Kaukaz Gruzińską Drogą Wojenną: twierdza Ananuri, Przełęcz Krzyżowa, Gudauri i widoki na szczyt Kazbek."
+          },
+          {
+            "days": "Dni 3–4",
+            "title": "Tbilisi i Mccheta (2 dni)",
+            "details": "Przystanek w wpisanym na listę UNESCO Monastyrze Dżwari oraz dawnej stolicy Mcchecie przed dwoma pełnymi dniami w Tbilisi."
+          },
+          {
+            "days": "Dzień 5",
+            "title": "Skalny monastyr Wardzia i Achalciche (1 dzień)",
+            "details": "Przejazd na południe malowniczym wąwozem rzeki Kury do XII-wiecznego skalnego miasta Wardzia i nocleg w pobliżu Twierdzy Rabati w Achalciche."
+          },
+          {
+            "days": "Dzień 6",
+            "title": "Park Zdrojowy w Bordżomi (1 dzień)",
+            "details": "Odpoczynek w sosnowym Bordżomi: degustacja naturalnej wody mineralnej u źródła i kąpiel w leśnych basenach siarkowych pod gołym niebem."
+          },
+          {
+            "days": "Dzień 7",
+            "title": "Bordżomi → Lotnisko Kutaisi (KUT)",
+            "details": "Spokojny 2,5-godzinny przejazd na lotnisko w Kutaisi i szybki, 10-minutowy zwrot auta."
+          }
+        ]
+      }
+    ],
+    "comparisonHeading": "Którą 7-dniową trasę wybrać?",
+    "tipsHeading": "Praktyczne wskazówki przed startem z lotniska Kutaisi (KUT)",
+    "tips": [
+      {
+        "icon": "✈️",
+        "title": "Obsługa nocnych przylotów Wizz Air 24/7",
+        "text": "Wiele lotów z Polski, Niemiec, Włoch, Francji, Austrii i Abu Zabi ląduje w KUT między 2:00 a 4:00 w nocy. Śledzimy Twój lot i przekazujemy auto prosto przed terminalem 24/7."
+      },
+      {
+        "icon": "💳",
+        "title": "0 ₾ kaucji i automatyczne -20% na tydzień",
+        "text": "Wynajem na 6–13 dni automatycznie daje ~20% zniżki. Wczesna rezerwacja jest darmowa — bez przedpłaty i bez blokady karty kredytowej."
+      },
+      {
+        "icon": "⇄",
+        "title": "Wylatujesz z Tbilisi lub Batumi?",
+        "text": "Nie musisz wracać do Kutaisi — zwrot w jednym kierunku w Tbilisi lub Batumi kosztuje 0 ₾ po uzgodnieniu przy rezerwacji."
+      },
+      {
+        "icon": "⛽",
+        "title": "Oszczędność paliwa + darmowy drugi kierowca",
+        "text": "Na trasach asfaltowych (Trasy 1 i 4) hybryda spala tylko 4,5–6 l/100 km. Dopisanie drugiego kierowcy jest całkowicie bezpłatne (0 ₾)."
+      }
+    ],
+    "carsHeading": "Polecane auta na 7-dniową podróż z lotniska Kutaisi",
+    "carsSubtitle": "Poniższe ceny uwzględniają już rabat za 6–13 dni. 0 ₾ kaucji, pełne ubezpieczenie CDW + TPL i nielimitowany przebieg w cenie.",
+    "faqs": [
+      {
+        "q": "Ile trwa przejazd z lotniska Kutaisi (KUT) do Tbilisi, Batumi i Swanetii?",
+        "a": "Do Batumi jedzie się ~2–2,5 godziny, do Tbilisi autostradą ~3–3,5 godziny, a do Mestii (Swanetia) ~4,5–5 godzin. Kanion Martwili, Kanion Okatse i Jaskinia Prometeusza znajdują się zaledwie 30–50 minut od lotniska Kutaisi."
+      },
+      {
+        "q": "Czy na 7-dniowy objazd Gruzji z Kutaisi potrzebuję SUV-a 4x4?",
+        "a": "Na Trasę 1 (Tbilisi, Kachetia, Kazbegi, kaniony) oraz Trasę 4 latem w zupełności wystarczy zwykły sedan lub hybryda. Do Swanetii (Trasa 2), na Przełęcz Goderdzi (Trasa 3) czy na zimowe wyjazdy do Gudauri polecamy SUV-a AWD / 4x4."
+      },
+      {
+        "q": "Czy mogę odebrać samochód na lotnisku Kutaisi i oddać go w Tbilisi lub Batumi?",
+        "a": "Tak! Wynajem w jedną stronę między lotniskiem Kutaisi (KUT), Tbilisi i Batumi wynosi 0 ₾ przy ustaleniu podczas rezerwacji."
+      }
+    ]
+  },
+  "rent-car-georgia-without-credit-card": {
+    "title": "Jak wynająć samochód w Gruzji bez karty kredytowej i kaucji (Poradnik 2026)",
+    "description": "Kompletny poradnik wynajmu auta w Gruzji z 0 ₾ kaucji i bez karty kredytowej. Płać gotówką, kartą debetową lub przelewem przy odbiorze na lotnisku Kutaisi, w Tbilisi i Batumi.",
+    "badge": "💳 Poradnik Zero Kaucji • Bez karty kredytowej",
+    "h1": "Jak wynająć auto w Gruzji bez karty kredytowej i kaucji",
+    "subtitle": "Nie masz karty kredytowej — albo nie chcesz blokować na koncie 500–1 500 € na kilka tygodni? Oto jak bezpiecznie zarezerwować samochód w Gruzji z wyprzedzeniem, z 0 ₾ kaucji, bez przedpłaty i z pełnym ubezpieczeniem CDW + TPL.",
+    "readTime": "6 min czytania",
+    "breadcrumb": "Wynajem bez karty kredytowej",
+    "intro": "Wielu podróżnych przylatujących do Tbilisi, na lotnisko Kutaisi (KUT) czy do Batumi bywa zaskoczonych, gdy międzynarodowe wypożyczalnie odrzucają ich karty debetowe lub próbują zablokować 800–1 500 € depozytu. Dobra wiadomość jest taka, że w Gruzji nie potrzebujesz karty kredytowej, by wynająć niezawodne, w pełni ubezpieczone auto. Sprawdzone lokalne floty, takie jak VASILII RENT, oferują 0 ₾ kaucji, bezpłatną wcześniejszą rezerwację bez zaliczki oraz elastyczną płatność gotówką (GEL, USD, EUR), kartą debetową lub przelewem przy odbiorze kluczyków.",
+    "comparisonHeading": "Międzynarodowe sieciówki vs. lokalny wynajem bez kaucji w Gruzji",
+    "comparisonTable": {
+      "headers": [
+        "Warunek wynajmu",
+        "Sieci międzynarodowe (lotniska)",
+        "VASILII RENT (lokalna flota w Gruzji)"
+      ],
+      "rows": [
+        [
+          "Kaucja zwrotna",
+          "500–1 500 € blokowane na karcie kredytowej",
+          "0 ₾ na większości aut (brak blokady karty)"
+        ],
+        [
+          "Wymagana karta kredytowa?",
+          "Obowiązkowa (karty debetowe często odrzucane)",
+          "Nie — zapłać gotówką, kartą debetową lub przelewem"
+        ],
+        [
+          "Przedpłata i anulowanie",
+          "Płatność z góry lub kary za anulację",
+          "0 ₾ przedpłaty • Bezpłatne anulowanie"
+        ],
+        [
+          "Ubezpieczenie (CDW + TPL)",
+          "Podstawowe z wysokim wkładem własnym; +25–40 €/dzień dopłaty",
+          "Pełne CDW + TPL w cenie (0 ₾ udziału własnego od 2 lat stażu)"
+        ],
+        [
+          "Drugi kierowca",
+          "5–10 € za dzień dodatkowo",
+          "Gratis w umowie (0 ₾)"
+        ],
+        [
+          "Zwrot w innym mieście (KUT / TBS / BUS)",
+          "$80–$150 dopłaty",
+          "Gratis (0 ₾) po wcześniejszym ustaleniu"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "why-chains-require-credit-card",
+        "badge": "Krok 1 • Poznaj haczyk",
+        "heading": "Dlaczego lotniskowe sieci wymagają karty kredytowej (i odmawiają debetowych)",
+        "paragraphs": [
+          "Globalne sieci (Hertz, Sixt, Avis, Enterprise, Europcar) opierają się na automatycznych preautoryzacjach na karcie kredytowej, aby zamrozić 500–1 500 € na poczet ewentualnych rys, mandatów czy braków paliwa. Nawet jeśli na karcie debetowej masz dużo środków, wiele okienek odrzuca ją na miejscu — zostawiając pasażerów na lodzie o 3:00 nad ranem po przylocie Wizz Air.",
+          "Co gorsza, nawet po oddaniu auta w idealnym stanie banki często zwalniają zablokowany depozyt dopiero po 14–30 dniach."
+        ],
+        "callout": "Rezerwując przez globalnego pośrednika, zawsze czytaj drobny druk w sekcji „Płatność i kaucja”: niska cena nagłówkowa typu 18 €/dzień często kryje blokadę 1 000 € na karcie kredytowej lub obowiązkowe ubezpieczenie przy odbiorze za 30 €/dzień."
+      },
+      {
+        "id": "how-to-book-step-by-step",
+        "badge": "Krok 2 • 4 proste kroki",
+        "heading": "Jak zarezerwować auto bez kaucji w Gruzji przed wylotem",
+        "paragraphs": [
+          "Bezpośrednia rezerwacja u przejrzystego lokalnego dostawcy zajmuje 2 minuty i nie wymaga żadnej płatności z góry:"
+        ],
+        "bullets": [
+          "1. Wybierz klasę auta i długość wyjazdu: postaw na oszczędną hybrydę do Tbilisi/Kachetii, SUV-a 4x4 do Swanetii/Kazbegi lub 7-osobowego minivana dla rodziny. Wynajem na 6–13 dni automatycznie oszczędza ~20%, a na 14–29 dni ~30%.",
+          "2. Zarezerwuj za darmo przez WhatsApp lub Telegram: prześlij daty przylotu i wylotu, miejsce odbioru (lotnisko Kutaisi KUT, Tbilisi TBS lub Batumi BUS) oraz numer lotu. Dane karty kredytowej ani przedpłata nie są potrzebne.",
+          "3. Spotkanie i oględziny po przylocie (24/7 na lotnisku Kutaisi): sprawdź auto wspólnie z naszym opiekunem, potwierdź pełne ubezpieczenie CDW + TPL i podpisz czytelną umowę.",
+          "4. Zapłać przy odbiorze tak, jak wolisz: gotówką (GEL, USD lub EUR), kartą debetową, kredytową albo przelewem bankowym — z 0 ₾ kaucji."
+        ]
+      },
+      {
+        "id": "documents-and-requirements",
+        "badge": "Krok 3 • Dokumenty",
+        "heading": "Jakie dokumenty są potrzebne zamiast karty kredytowej?",
+        "paragraphs": [
+          "Bez blokady karty kredytowej formalności są proste i szybkie (około 10 minut przy przekazaniu auta):"
+        ],
+        "bullets": [
+          "Oryginalne plastikowe prawo jazdy (obowiązkowe w Gruzji dla zagranicznych kierowców — wersje cyfrowe w telefonie ani zdjęcia nie są honorowane przez gruzińską policję).",
+          "Ważny paszport (lub dowód osobisty tylko jeśli uprawnia do wjazdu, lecz do umowy i granic w Gruzji zalecamy ważny paszport).",
+          "Minimalny wiek kierowcy: 21 lat. Staż za kierownicą od 0 lat (kierowcy z min. 2-letnim doświadczeniem mają 0 ₾ udziału własnego; poniżej 2 lat obowiązuje przejrzysty udział własny 3–5%)."
+        ],
+        "callout": "Prawa jazdy zapisane alfabetem łacińskim (UE, Polska, Wielka Brytania, USA, Kanada, Australia, ZEA, Izrael, WNP z transliteracją łacińską) są ważne w Gruzji bez Międzynarodowego Prawa Jazdy. Jeśli dokument nie zawiera znaków łacińskich, zabierz MPJ wraz z oryginałem."
+      },
+      {
+        "id": "red-flags",
+        "badge": "Krok 4 • Bezpieczeństwo",
+        "heading": "4 rzeczy do sprawdzenia przed wyborem oferty „bez kaucji” w Gruzji",
+        "bullets": [
+          "Czy pełne ubezpieczenie CDW + TPL jest naprawdę w cenie? Niektórzy prywatni właściciele reklamują „brak kaucji”, ale nie mają ubezpieczenia AC — w razie szkody płacisz z własnej kieszeni.",
+          "Czy przebieg jest rzeczywiście nielimitowany? Podczas 7-dniowego road tripu po Gruzji bez trudu przejedziesz 1 000–1 300 km.",
+          "Czy jest gwarancja auta zastępczego 24/7? Gdy w Kazbegi lub Batumi zdarzy się usterka, prawdziwa wypożyczalnia dostarczy pojazd zastępczy, abyś kontynuował podróż.",
+          "Czy opłaty za podstawienie na lotnisko są jawne? Na lotnisku Kutaisi (KUT) przekazanie odbywa się 24/7 prosto przy terminalu; w Tbilisi odbiór w bazie jest darmowy, a dostawa na lotnisko TBS ma stałą stawkę 30 ₾ w dzień / 50 ₾ w nocy."
+        ]
+      }
+    ],
+    "tipsHeading": "Dlaczego zagraniczni turyści rezerwują bezpośrednio w VASILII RENT",
+    "tips": [
+      {
+        "icon": "🚫",
+        "title": "0 ₾ kaucji i 0 ₾ przedpłaty",
+        "text": "Zarezerwuj samochód na 1–3 miesiące przed wyjazdem bez podawania karty kredytowej. Bezpłatne anulowanie w razie zmiany lotu."
+      },
+      {
+        "icon": "🛡️",
+        "title": "Pełne ubezpieczenie CDW + TPL w cenie",
+        "text": "Przejrzysta ochrona z 0 ₾ udziału własnego przy 2+ latach stażu — bez nachalnego wciskania dopłat przy odbiorze."
+      },
+      {
+        "icon": "⇄",
+        "title": "Darmowy zwrot między miastami (0 ₾)",
+        "text": "Odbierz auto na lotnisku Kutaisi (KUT) i oddaj w Tbilisi lub Batumi (albo odwrotnie) bez opłaty międzymiastowej przy wcześniejszym uzgodnieniu."
+      },
+      {
+        "icon": "⏱️",
+        "title": "Darmowa +1 godzina i drugi kierowca",
+        "text": "Pierwsza dodatkowa godzina jest bezpłatna, jeśli uprzedzisz opiekuna, a dopisanie drugiego kierowcy do umowy kosztuje 0 ₾."
+      }
+    ],
+    "carsHeading": "Popularne auta bez kaucji dostępne do wcześniejszej rezerwacji",
+    "carsSubtitle": "Widoczne ceny dotyczą wynajmu na 6–13 dni (-20%). 0 ₾ kaucji, brak wymogu karty kredytowej, płatność dopiero przy odbiorze.",
+    "faqs": [
+      {
+        "q": "Czy mogę wynająć samochód w Gruzji wyłącznie kartą debetową lub gotówką?",
+        "a": "Tak! W VASILII RENT nie potrzebujesz karty kredytowej. Przy odbiorze możesz zapłacić gotówką (GEL, USD lub EUR), kartą debetową albo przelewem bankowym."
+      },
+      {
+        "q": "Jak wypożyczalnia w Gruzji może oferować 0 ₾ kaucji bez ukrytych opłat?",
+        "a": "Wszystkie nasze auta mają pełne ubezpieczenie CDW + TPL, a każde przekazanie i zwrot przechodzą przejrzyste oględziny razem z Tobą. Prowadzimy własną lokalną flotę w Batumi, Tbilisi i na lotnisku Kutaisi bez prowizji pośredników, więc nie musimy zamrażać 1 000 € na Twojej karcie."
+      },
+      {
+        "q": "Czy muszę płacić cokolwiek online, aby zarezerwować auto z wyprzedzeniem?",
+        "a": "Nie — wcześniejsza rezerwacja jest w 100% bezpłatna, z 0 ₾ przedpłaty i 0 ₾ opłaty za anulowanie. Płacisz dopiero na spotkaniu z naszym menedżerem po obejrzeniu samochodu."
+      },
+      {
+        "q": "Czy mogę odebrać auto bez kaucji na lotnisku w Kutaisi lub Tbilisi w nocy?",
+        "a": "Tak, pracujemy 24/7 przy każdym locie, w tym przy nocnych przylotach Wizz Air na Międzynarodowe Lotnisko Kutaisi (KUT) oraz lotnisko Tbilisi (TBS)."
+      }
+    ]
+  },
+  "best-natural-qvevri-wineries-georgia": {
+    "title": "Najlepsze winnice naturalne qvevri i wine bary w Gruzji: Przewodnik samochodowy (Kachetia, Imeretia, Tbilisi i Batumi)",
+    "description": "Wyselekcjonowany przewodnik po autentycznych winnicach naturalnych qvevri bez chemii w Gruzji (Archil Guniava, Pheasant’s Tears, Okro’s, Nika, Iago’s), malowniczych châteaux oraz najlepszych barach winnych w Tbilisi i Batumi (MIDI, DADI, 8000 Vintages).",
+    "badge": "🍷 Szlak Winny • Naturalne piwnice qvevri + bary w Tbilisi i Batumi",
+    "h1": "Najlepsze naturalne winnice qvevri i wine bary w Gruzji: Przewodnik dla zmotoryzowanych",
+    "subtitle": "Omiń fabryki dla autokarów i „domowe” wino z plastikowych baniek. Oto nasza lista polecanych przez znawców winiarzy qvevri niskiej interwencji z Imeretii, Kartlii i Kachetii, eleganckich châteaux oraz najlepszych barów winnych w Batumi i Tbilisi.",
+    "readTime": "8 min czytania",
+    "breadcrumb": "Naturalne winnice i wine bary",
+    "intro": "Prawdziwe gruzińskie wino naturalne dzieli przepaść od przydrożnego wina w plastikowych butelkach czy produkcji masowej. Najlepsi rzemieślnicy (wielu należy do gruzińskiego Stowarzyszenia Wina Naturalnego — NWA) prowadzą uprawy ekologiczne, fermentują na dzikich drożdżach w zakopanych glinianych amforach qvevri bez żadnych dodatków chemicznych i tworzą wina bursztynowe oraz czerwone serwowane w najlepszych restauracjach świata. Ponieważ te rodzinne piwniczki (marani) kryją się w wiejskich miejscowościach Imeretii, Kartlii i Kachetii, własny wynajęty samochód — plus darmowy drugi kierowca (0 ₾) — to najlepszy sposób na ich odkrycie.",
+    "comparisonHeading": "Jaki styl zwiedzania winiarni pasuje do Twojej podróży?",
+    "comparisonTable": {
+      "headers": [
+        "Format",
+        "Klimat i styl wina",
+        "Rezerwacja i logistyka"
+      ],
+      "rows": [
+        [
+          "Naturalne piwnice qvevri (Marani)",
+          "Dla koneserów: niefiltrowane wina qvevri bez chemii, rzadkie lokalne szczepy, spotkanie z winiarzem",
+          "Umów się 2–3 dni wcześniej; dojazd na wieś wymaga auta"
+        ],
+        [
+          "Malownicze châteaux i posiadłości",
+          "Zabytkowe parki, wine SPA, restauracje w winnicach, eleganckie degustacje i świetne kadry",
+          "Często wejście z ulicy; gładkie asfaltowe drogi w całej Kachetii"
+        ],
+        [
+          "Wine bary (Tbilisi i Batumi)",
+          "Spróbuj 10–15 trudno dostępnych mikro-producentów jednego wieczoru bez siadania za kierownicą",
+          "W centrum — zaparkuj pod hotelem i rusz pieszo"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "imereti-kartli-natural",
+        "badge": "Region 1 • Po drodze z lotniska Kutaisi do Tbilisi",
+        "heading": "Naturalne winnice qvevri w Imeretii i Kartlii",
+        "paragraphs": [
+          "Lądujesz na Międzynarodowym Lotnisku Kutaisi (KUT) i jedziesz w stronę Tbilisi? Nie czekaj aż do Kachetii — już w Imeretii i Kartlii działają kultowi winiarze naturalni tworzący lżejsze, świeższe wina z qvevri:"
+        ],
+        "bullets": [
+          "Archil Guniava Wine Cellar (wieś Kwaliti, Zestaponi — ~45 min od lotniska Kutaisi): legendarna 100-letnia rodzinna piwnica i członek NWA produkujący czyste imeretyjskie szczepy (Tsitska, Tsolikouri, Krakhuna, Otskhanuri Sapere, Mgaloblishvili) całkowicie bez chemii.",
+          "Baia’s Wine (wieś Obcza, Baghdati — ~40 min od Kutaisi): słynna organiczna winnica rodzinna prowadzona przez siostry Abuladze (Forbes 30 Under 30), oferująca pełne życia imeretyjskie wina qvevri i ciepłą gościnność.",
+          "Freya’s Marani / Ének Peterson (Persati, Baghdati — ~40 min od Kutaisi): kultowa mikrowinnica założona przez amerykańskiego winiarza Éneka Petersona (pochodzącego z Massachusetts, byłego menedżera tbiliskiego Vino Underground). Ściśle limitowane edycje qvevri ze szczepów Tsolikouri, Krakhuna, Tsitska i Aladasturi — zero chemii, zero siarczynów, bez filtracji, rozlewane do butelek z odzysku.",
+          "Nikoladze Winery / Nikoladzeebis Marani — Ramaz Nikoladze (Nachszirgele — ~20 min od Kutaisi): jeden z ojców założycieli odrodzenia gruzińskiego wina naturalnego, ceniony za czyste qvevri Tsitska i Tsolikouri.",
+          "Iago’s Wine / Iago Bitarishvili (Czardachi, Kartlia — 30 min od Tbilisi): pierwsza w Gruzji certyfikowana winnica ekologiczna, znana na całym świecie z wytrawnego do kości wina Chinuri z qvevri."
+        ],
+        "callout": "To pracujące rodzinne piwnice, a nie sale degustacyjne dla masowych grup. Zawsze napisz lub zadzwoń 2–3 dni wcześniej, aby umówić degustację."
+      },
+      {
+        "id": "kakheti-natural",
+        "badge": "Region 2 • Winiarskie serce Kachetii",
+        "heading": "Topowe naturalne winnice qvevri w Kachetii",
+        "paragraphs": [
+          "Kachetia to królestwo głębokich, strukturalnych win bursztynowych (pomarańczowych) macerowanych na skórkach oraz wyrazistego czerwonego Saperavi dojrzewającego w podziemnych glinianych qvevri:"
+        ],
+        "bullets": [
+          "Pheasant’s Tears (Sighnaghi): pionierzy gruzińskiego renesansu wina naturalnego z qvevri (John Wurdeman i Gela Patalishvili), pracujący z rzadkimi rodzimymi szczepami bez żadnych dodatków, plus znakomita restauracja farm-to-table w Sighnaghi.",
+          "Okro’s Wines (Sighnaghi): biodynamiczne, bezkompromisowo wytrawne wina naturalne z qvevri (Rkatsiteli, Mtsvane, naturalne pet-naty) z panoramicznym tarasem nad Doliną Alazani.",
+          "Nika Winery / Nika Bakhia (Napareuli): bezkompromisowo niezależny twórca robiący nieklarowane, niefiltrowane wina qvevri bez dodatku siarczynów w kameralnej wiejskiej piwnicy.",
+          "Dakishvili Family Vineyards / Vita Vinea (Szalauri, koło Telawi): szanowana dynastia winiarska tworząca czyste, długowieczne wina qvevri cenione przez europejskich sommelierów.",
+          "Shalauri Wine Cellar (Szalauri, Telawi): wzorcowe małe rodzinne marani poświęcone czystym kachetyjskim winom bursztynowym bez dodatków.",
+          "Alapiani Winery (Kachetia) i TEMI Community Winery (Gremi, koło Kwareli): cenieni producenci ekologiczni oferujący uczciwe rzemiosło qvevri i niezapomniane wizyty."
+        ]
+      },
+      {
+        "id": "scenic-chateaus",
+        "badge": "Alternatywa • Posiadłości i châteaux z widokiem",
+        "heading": "Popularne malownicze winnice i châteaux w Kachetii",
+        "paragraphs": [
+          "Szukasz zabytkowej architektury, zadbanych ogrodów, wine SPA i łatwych degustacji bez wcześniejszej rezerwacji w pięknej scenerii?"
+        ],
+        "bullets": [
+          "Tsinandali Estate: XIX-wieczny park pałacowy książąt Czawczawadze, najstarsza enoteka Gruzji oraz designerski hotel Radisson Collection na terenie posiadłości.",
+          "Shumi Winery (Cinandali): pięknie zagospodarowany ogród, muzeum ponad 400 odmian winorośli, restauracja i bezproblemowe degustacje z marszu.",
+          "Winery Khareba (Tunel w Kwareli): imponujący 7,7-kilometrowy tunel wykuty w skale Kaukazu — obiekt o komercyjnej skali, ale robiący ogromne wrażenie.",
+          "Vazisubani Estate i Mosmieri (Kisischewi): stylowe, nowoczesne posiadłości winiarskie z panoramicznymi restauracjami wśród winorośli.",
+          "Schuchmann Wines Chateau & SPA oraz Chateau Mere (koło Telawi): klasyczne połączenie winnicy, hotelu butikowego, wine SPA i widoków na Kaukaz."
+        ]
+      },
+      {
+        "id": "wine-bars-batumi-tbilisi",
+        "badge": "Wieczory w mieście • Batumi i Tbilisi",
+        "heading": "Najlepsze wine bary w Batumi i Tbilisi: Czysta natura czy stylowa klasyka",
+        "paragraphs": [
+          "Chcesz spróbować rzadkich naturalnych etykiet bez prowadzenia auta albo spędzić stylowy wieczór w mieście?"
+        ],
+        "bullets": [
+          "MIDI Wine Bar & Shop (Batumi, ul. Konstantine Gamsachurdia 19) — numer jeden w Batumi na autentyczne gruzińskie wina naturalne, rzemieślnicze i qvevri od małych niezależnych winiarzy, w towarzystwie kameralnych przekąsek.",
+          "DADI Wine Bar & Shop (Tbilisi, ul. Szalwy Dadianiego 4, blisko Placu Wolności) — kultowy tbiliski bar z winami naturalnymi i biodynamicznymi założony przez Alexandra Novikova, z perfekcyjnie dobraną kartą małych mistrzów qvevri.",
+          "Vino Underground (Tbilisi, ul. Galaktiona Tabidzego 15) — pierwszy w historii Gruzji bar poświęcony w pełni winom naturalnym (otwarty w 2012 r. przez pionierów ruchu).",
+          "g.Vino (Tbilisi, ul. Erekle II) — romantyczny bar z winem naturalnym na Starym Mieście z autorskimi zestawami win bursztynowych i nowoczesnym gruzińskim tapas.",
+          "8000 Vintages (Tbilisi i Batumi, ul. Gogebaszwili) — idealne miejsce, jeśli zależy Ci na eleganckim wnętrzu i ogromnym wyborze popularnych oraz butikowych win gruzińskich dobranych przez sommelierów."
+        ],
+        "callout": "Wskazówka dla kierowców: w Gruzji obowiązują surowe przepisy dotyczące jazdy po alkoholu (limit 0,3‰, wysokie grzywny i utrata prawa jazdy). Przenocuj w hotelu winnym w Kachetii lub skorzystaj z bezpłatnego drugiego kierowcy w VASILII RENT (0 ₾ w umowie)."
+      }
+    ],
+    "tipsHeading": "Wskazówki przy planowaniu winnej trasy po Gruzji",
+    "tips": [
+      {
+        "icon": "👥",
+        "title": "Darmowy drugi kierowca (0 ₾)",
+        "text": "Dopisz drugiego kierowcę do umowy VASILII RENT za 0 ₾, aby bezpiecznie wymieniać się za kółkiem między degustacjami."
+      },
+      {
+        "icon": "📅",
+        "title": "Rezerwuj rodzinne piwnice 2–3 dni wcześniej",
+        "text": "Archil Guniava, Nika, Szalauri, Dakishvili i Iago’s przyjmują gości po wcześniejszym umówieniu przez WhatsApp lub media społecznościowe."
+      },
+      {
+        "icon": "🚗",
+        "title": "Drogi asfaltowe — hybryda lub sedan w sam raz",
+        "text": "Wszystkie główne ośrodki winiarskie w Kachetii, Kartlii i Imeretii łączą asfaltowe drogi — oszczędna hybryda obniży koszty paliwa."
+      },
+      {
+        "icon": "⇄",
+        "title": "Wygodna trasa winna w jedną stronę (0 ₾)",
+        "text": "Odbierz auto na lotnisku Kutaisi, odwiedź Imeretię (Archil Guniava / Baia’s), jedź dalej do Tbilisi i Kachetii i oddaj samochód w Tbilisi za 0 ₾."
+      }
+    ],
+    "carsHeading": "Wygodne samochody na winną podróż po Gruzji",
+    "carsSubtitle": "Ceny uwzględniają rabat na 6–13 dni (-20%). 0 ₾ kaucji, darmowy drugi kierowca, nielimitowany przebieg.",
+    "faqs": [
+      {
+        "q": "Czym prawdziwe gruzińskie wino naturalne qvevri różni się od przydrożnego wina domowego?",
+        "a": "Prawdziwe wino naturalne qvevri powstaje z ekologicznych winogron, na dzikich drożdżach i przy ścisłej higienie w zakopanych glinianych qvevri — bez żadnych dodatków chemicznych ani dosypywania cukru. Szukaj producentów ze Stowarzyszenia Wina Naturalnego (NWA)."
+      },
+      {
+        "q": "Czy do zwiedzania winnic w Kachetii lub Imeretii potrzebuję SUV-a 4x4?",
+        "a": "Nie — główne trasy do Sighnaghi, Cinandali, Telawi, Kwareli, Napareuli, Kwaliti i Obczy są wyasfaltowane. Wygodny sedan, hybryda lub crossover sprawdzą się idealnie."
+      },
+      {
+        "q": "Gdzie napić się naturalnego gruzińskiego wina w Batumi i Tbilisi bez wyjeżdżania za miasto?",
+        "a": "W Batumi zajrzyj do MIDI Wine Bar & Shop (ul. Gamsachurdia 19). W Tbilisi odwiedź DADI Wine Bar (ul. Dadianiego 4), Vino Underground lub g.Vino. Jeśli szukasz eleganckiego wnętrza z szerokim wyborem popularnych win gruzińskich, wybierz 8000 Vintages (zarówno w Tbilisi, jak i w Batumi)."
+      }
+    ]
+  },
+  "things-to-do-batumi-winter": {
+    "title": "Co robić w Batumi zimą: Ośrodek narciarski Goderdzi, Paragraph SPA, Mtirala, górska bania i wine bary",
+    "description": "Najlepsze zimowe atrakcje w Batumi i Adżarii autem: narty i skutery śnieżne w Goderdzi (2–2,5 godz.), Ambassadori Goderdzi, Paragraph Szekwetili, Park Narodowy Mtirala, Ogród Botaniczny, górska bania z balią i zachodem słońca nad morzem, 360 Sky Bar, Panorama i wine bar MIDI.",
+    "badge": "❄️ Przewodnik Zimowy • Batumi i górzysta Adżaria samochodem",
+    "h1": "Co robić w Batumi zimą: Od śniegu w Goderdzi i górskich łaźni po widoki na morze i SPA",
+    "subtitle": "Zima w Batumi łączy łagodne słońce nad Morzem Czarnym (+10 do +15°C w pogodne dni) z głębokim alpejskim śniegiem oddalonym o zaledwie 2–2,5 godziny drogi w góry. Oto nasz lokalny przewodnik po najlepszych zimowych atrakcjach w Batumi i okolicach samochodem.",
+    "readTime": "7 min czytania",
+    "breadcrumb": "Batumi zimą",
+    "intro": "Większość turystów kojarzy Batumi wyłącznie jako letni kurort plażowy — dzięki czemu zima jest jednym z najlepiej strzeżonych sekretów Gruzji. W jeden weekend możesz pojeździć na nartach i skuterach śnieżnych w zaśnieżonym Goderdzi, wygrzać się w opalanej drewnem balii z widokiem na zachód słońca nad Morzem Czarnym, pospacerować po wiecznie zielonym Parku Narodowym Mtirala i Ogrodzie Botanicznym, a wieczorem skosztować naturalnego wina z qvevri lub koktajli nad panoramą miasta. Wynajęty samochód daje dostęp do wszystkich tych miejsc w promieniu od 20 minut do 2,5 godziny.",
+    "comparisonHeading": "Najlepsze zimowe wycieczki jednodniowe i atrakcje z Batumi",
+    "comparisonTable": {
+      "headers": [
+        "Atrakcja / Miejsce",
+        "Dojazd z Batumi",
+        "Polecane auto"
+      ],
+      "rows": [
+        [
+          "Ośrodek narciarski Goderdzi (śnieg, narty, skutery śnieżne, après-ski)",
+          "2–2,5 godziny",
+          "SUV 4x4 / AWD z oponami zimowymi"
+        ],
+        [
+          "Paragraph Resort & Spa (Szekwetili)",
+          "45–50 minut",
+          "Dowolny sedan, hybryda lub SUV"
+        ],
+        [
+          "Park Narodowy Mtirala i Ogród Botaniczny w Batumi",
+          "20–45 minut",
+          "Dowolne auto lub crossover"
+        ],
+        [
+          "Górska bania z balią na drewno, zimną beczką i grillem",
+          "20–40 minut",
+          "Crossover / SUV AWD"
+        ],
+        [
+          "Motocykle enduro, buggy i off-road jeepami",
+          "25–45 min do bazy",
+          "Dojazd dowolnym autem; na miejscu jazda sprzętem z przewodnikiem"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "goderdzi-ski-snow",
+        "badge": "Śnieg i narty • 2–2,5 godziny z Batumi",
+        "heading": "Ośrodek narciarski Goderdzi: Prawdziwy śnieg, narty, skutery śnieżne i après-ski",
+        "paragraphs": [
+          "Marzysz o prawdziwym górskim śniegu bez przejeżdżania całego kraju do Gudauri? Zaledwie 2–2,5 godziny w głąb lądu od Batumi leży ośrodek narciarski Goderdzi (ponad 2 000 m n.p.m.), słynący z jednego z najgłębszych puchów śnieżnych w Gruzji."
+        ],
+        "bullets": [
+          "Narty i snowboard na szerokich, kameralnych stokach z minimalnymi kolejkami do wyciągów.",
+          "Przejażdżki skuterami śnieżnymi po panoramicznych graniach górskich i spokojne spacery wśród zaśnieżonych lasów sosnowych.",
+          "Przytulne bary après-ski tuż przy stoku serwujące grzane wino, gorącą gruzińską kuchnię i muzykę.",
+          "Gdzie przenocować: postaw na nowoczesny, luksusowy hotel Ambassadori Goderdzi (ze strefą SPA i pełnym komfortem) albo wybierz przytulne, przystępne cenowo drewniane domki i pensjonaty w okolicy."
+        ],
+        "callout": "Na zimowy podjazd do Goderdzi wybierz SUV-a AWD / 4x4 z oponami zimowymi — w naszej głównej bazie floty w Batumi czeka wiele aut 4x4 gotowych na góry."
+      },
+      {
+        "id": "batumi-boulevard-dining-views",
+        "badge": "W Batumi • Nadmorski bulwar, kuchnia i widoki z góry",
+        "heading": "Słoneczne zimowe dni w Batumi: Bulwar, restauracje, sky bary i naturalne wino",
+        "paragraphs": [
+          "W rześkie, słoneczne zimowe dni Batumi jest spokojne, zielone i wolne od letnich tłumów:"
+        ],
+        "bullets": [
+          "Bulwar w Batumi: spaceruj kilometrami wysadzaną palmami promenadą nadmorską z kawą i zimowym widokiem na morze.",
+          "Gruzińska kuchnia: rozgrzej się świeżo wypieczonym adżarskim chaczapuri, chinkali, zupą charczo oraz lokalnymi rybami z Morza Czarnego.",
+          "Wieczorne widoki z wysokich pięter: wjedź do 360 Sky Bar na szczycie hotelu Sheraton Batumi lub do restauracji Panorama na koktajle o zachodzie słońca, kolację i rozległy widok na rozświetlone miasto i morze.",
+          "Naturalne wino w MIDI Wine Bar & Shop (ul. Konstantine Gamsachurdia 19): przytulny, znany wtajemniczonym bar w Batumi skupiony wyłącznie na autentycznych gruzińskich winach naturalnych i qvevri od małych niezależnych winiarzy."
+        ]
+      },
+      {
+        "id": "paragraph-banya-spa",
+        "badge": "Ciepło i relaks • Zimowe SPA",
+        "heading": "Paragraph Resort w Szekwetili oraz górska bania z gorącą balią",
+        "paragraphs": [
+          "Zima na wybrzeżu Morza Czarnego to najlepszy sezon na termalne kontrasty i luksusowy relaks w SPA:"
+        ],
+        "bullets": [
+          "Paragraph Resort & Spa Shekvetili (45–50 min na północ od Batumi): kultowy 5-gwiazdkowy kurort nadmorski z ogromnym akwarium w lobby, pełnym zapleczem SPA oraz podgrzewanym zewnętrznym basenem z wodą morską z widokiem na Morze Czarne — czynnym również zimą.",
+          "Górska bania z opalaną drewnem balią (czan): położone na wzgórzach Adżarii łaźnie oferujące parujące balie pod gołym niebem, lodowatą kąpiel schładzającą, tarasy z grillem i niesamowite widoki na zachód słońca nad morzem prosto ze stoków."
+        ]
+      },
+      {
+        "id": "mtirala-botanical-nature",
+        "badge": "Wiecznie zielona natura • 20–45 minut",
+        "heading": "Park Narodowy Mtirala i Ogród Botaniczny w Batumi zimą",
+        "paragraphs": [
+          "Dzięki wilgotnemu subtropikalnemu klimatowi Adżarii tutejsze wzgórza pozostają soczyście zielone przez cały rok:"
+        ],
+        "bullets": [
+          "Park Narodowy Mtirala: malownicze szlaki piesze przez prastary kolchidzki las deszczowy, omszałe kaniony, górskie strumienie i wodospady — zimą cudownie ciche.",
+          "Ogród Botaniczny w Batumi: rozległy, wiecznie zielony park na klifach nad Morzem Czarnym, gdzie wzdłuż widokowych alejek zimą kwitną kamelie i drzewka cytrusowe."
+        ]
+      },
+      {
+        "id": "enduro-buggy-jeeping",
+        "badge": "Adrenalina • Przygody off-road",
+        "heading": "Motocykle enduro, buggy i wyprawy jeepami po bezdrożach Adżarii",
+        "paragraphs": [
+          "Masz ochotę na dawkę adrenaliny? Lokalni organizatorzy wokół Batumi prowadzą całoroczne wyprawy w dzikie podgórze:"
+        ],
+        "bullets": [
+          "Przejażdżki na motocyklach enduro i wycieczki buggy z przewodnikiem po leśnych duktach i górskich punktach widokowych (trasy zarówno dla początkujących, jak i zaawansowanych).",
+          "Wyprawy off-road podniesionymi terenówkami 4x4 do ukrytych wodospadów i wysokich hal Adżarii."
+        ],
+        "callout": "Warto wiedzieć: ekstremalna jazda off-road poza drogami publicznymi i asfaltowymi jest wyłączona ze standardowego ubezpieczenia wynajmowanego auta — dojedź wygodnym samochodem z wypożyczalni prosto do bazy organizatora, a tam przesiądź się na wyspecjalizowane buggy, enduro lub terenowe jeepy."
+      }
+    ],
+    "tipsHeading": "Dlaczego wynajem auta w Batumi ułatwia zimową podróż",
+    "tips": [
+      {
+        "icon": "🏔️",
+        "title": "Główna baza floty prosto w Batumi",
+        "text": "Nasz największy wybór samochodów — w tym SUV-ów 4x4 na oponach zimowych do Goderdzi — stacjonuje bezpośrednio w Batumi."
+      },
+      {
+        "icon": "💳",
+        "title": "0 ₾ kaucji i -20% rabatu na 6–13 dni",
+        "text": "Rezerwuj z wyprzedzeniem bez przedpłaty, bez blokady karty kredytowej i z pełnym ubezpieczeniem CDW + TPL w cenie."
+      },
+      {
+        "icon": "✈️",
+        "title": "Darmowa dostawa na lotnisko Batumi (BUS)",
+        "text": "Bezpłatny odbiór w naszej bazie w Batumi lub darmowa dostawa na lotnisko Batumi / do hotelu na życzenie."
+      },
+      {
+        "icon": "⇄",
+        "title": "Darmowy zwrot w Kutaisi lub Tbilisi (0 ₾)",
+        "text": "Przyleć na lotnisko Kutaisi, ciesz się zimowym Batumi oraz Goderdzi i oddaj samochód w Tbilisi lub Kutaisi za 0 ₾."
+      }
+    ],
+    "carsHeading": "Najlepsze auta na zimowe wyjazdy do Batumi i Goderdzi",
+    "carsSubtitle": "Ceny uwzględniają rabat za 6–13 dni (-20%). 0 ₾ kaucji, pełne ubezpieczenie, nielimitowany przebieg.",
+    "faqs": [
+      {
+        "q": "Jak daleko samochodem jest z Batumi do ośrodka narciarskiego Goderdzi?",
+        "a": "Do Goderdzi jedzie się z Batumi około 2 do 2,5 godziny przez górzystą Adżarię. Zimą zdecydowanie polecamy SUV-a AWD / 4x4 wyposażonego w opony zimowe."
+      },
+      {
+        "q": "Czy warto odwiedzić Batumi zimą, jeśli nie jeżdżę na nartach?",
+        "a": "Zdecydowanie! W pogodne zimowe dni temperatura często sięga 10–15°C — to świetne warunki na spacery po Bulwarze w Batumi, zwiedzanie Parku Narodowego Mtirala i Ogrodu Botanicznego, wizytę w Paragraph Resort & Spa w Szekwetili, kąpiel w górskiej bani z gorącą balią oraz wieczory w wine barze MIDI lub 360 Sky Bar."
+      },
+      {
+        "q": "Czy Paragraph Resort & Spa w Szekwetili jest otwarty zimą?",
+        "a": "Tak, Paragraph Resort & Spa działa przez cały rok, włącznie z krytym akwarium, strefą SPA i podgrzewanym zewnętrznym basenem z wodą morską."
+      }
+    ]
+  }
+}

@@ -1,0 +1,616 @@
+{
+  "7-day-georgia-road-trip-kutaisi": {
+    "title": "Kutaisi Havalimanı’ndan (KUT) 7 Günlük Gürcistan Araba Turu — 4 Hazır Rota",
+    "description": "Kutaisi Havalimanı (KUT) çıkışlı, yerinde test edilmiş 4 adet 7 günlük Gürcistan araba turu rotası: Tiflis, Kaheti şaraphaneleri, Gudauri ve Kazbegi, Svaneti, Batum, Goderdzi, Vardzia, Borjomi ve kanyonlar.",
+    "badge": "🗺️ Yolculuk Rehberi • Kutaisi Havalimanı (KUT) Çıkışlı",
+    "h1": "Kutaisi Havalimanı’ndan (KUT) 7 Günlük Gürcistan Araba Turu: 4 Kanıtlanmış Rota",
+    "subtitle": "Kutaisi Uluslararası Havalimanı’na (KUT) Wizz Air veya başka bir uluslararası uçuşla mı geliyorsunuz? Tiflis, Kaheti şaraphaneleri ve Kazbegi’den vahşi Svaneti’ye, Karadeniz kıyısındaki Batum’a ve Vardzia mağara şehrine kadar gün gün planlanmış 4 gerçekçi 7 günlük rota burada.",
+    "readTime": "7 dk okuma",
+    "breadcrumb": "Kutaisi’den 7 Günlük Rota",
+    "intro": "Kutaisi Uluslararası Havalimanı (KUT) batı Gürcistan’ın tam merkezinde yer alır: Karadeniz’de Batum’a, Svaneti’nin yüksek Kafkas zirvelerine kolayca ulaşabilir ya da doğuya yönelip Tiflis, Kazbegi ve Kaheti şarap bölgesine gidebilirsiniz. Kiralık aracınızı doğrudan KUT terminali çıkışında teslim almak (tüm gece ve gündüz uçuşları için 0 ₾ depozito ve kredi kartı blokesi olmadan 7/24 karşılama sunuyoruz) Gürcistan’ın en güzel yerlerini 7 günde kendi temponuzda gezmenizi sağlar.",
+    "variantsHeading": "Kutaisi Havalimanı’ndan En İyi 4 Adet 7 Günlük Gürcistan Rotası",
+    "variants": [
+      {
+        "id": "classic",
+        "badge": "Rota 1 • İlk Kez Gelenler İçin En İyisi",
+        "name": "Tiflis, Kaheti Şaraphaneleri, Gudauri/Kazbegi Dağları ve Kanyonlar",
+        "bestFor": "Gürcistan’a ilk ziyaret: tek haftada şehir hayatı, şarap vadisi, yüksek dağlar ve kanyonlar",
+        "recommendedCar": "Hibrit / Sedan veya SUV",
+        "approxKm": "~1.050 km",
+        "days": [
+          {
+            "days": "1–2. Günler",
+            "title": "Kutaisi Havalimanı (KUT) → Tiflis (2 gün)",
+            "details": "Aracınızı KUT terminali dışında teslim alın ve otoyoldan Tiflis’e sürün (~3–3,5 saat). Eski Şehir, kükürt hamamları, Gürcü restoranları, şarap barları ve gece hayatını keşfederek iki gün geçirin."
+          },
+          {
+            "days": "3. Gün",
+            "title": "Kaheti Şarap Bölgesi (1 gün)",
+            "details": "Alazani Vadisi boyunca sürün: Signagi, Telavi, aile ve butik şaraphaneler, manzaralı bağlar ve şarap otelleri. İpucu: kiralama sözleşmenize ücretsiz (0 ₾) olarak 2. bir sürücü ekleyin."
+          },
+          {
+            "days": "4–5. Günler",
+            "title": "Gudauri ve Kazbegi / Stepantsminda (2 gün)",
+            "details": "İkonik Gürcistan Askeri Yolu’nu takip edin: Ananuri Kalesi, Jinvali Baraj Gölü, Dostluk Anıtı, Gudauri kayak merkezi (kışın) ve Kazbek Dağı eteklerindeki Gergeti Teslis Kilisesi."
+          },
+          {
+            "days": "6. Gün",
+            "title": "Martvili Kanyonu, Okatse Kanyonu, Prometheus Mağarası ve Tskaltubo (1 gün)",
+            "details": "Turkuaz renkli Martvili Kanyonu (tekne turu), Okatse Kanyonu’ndaki etkileyici cam/asma yürüyüş yolu, Prometheus Mağarası ve Tskaltubo’nun ünlü terk edilmiş Sovyet sanatoryumları için batıya dönün."
+          },
+          {
+            "days": "7. Gün",
+            "title": "Kutaisi Havalimanı’nda (KUT) Rahat İade",
+            "details": "Tskaltubo/Kutaisi’den doğrudan KUT gidiş terminaline sadece 20–30 dakikalık sürüş — uçuş öncesi sıfır stres."
+          }
+        ]
+      },
+      {
+        "id": "svaneti",
+        "badge": "Rota 2 • Yüksek Kafkas Macerası",
+        "name": "Svaneti (Mestia), Kanyonlar ve Tiflis",
+        "bestFor": "Etkileyici alp manzaraları arayan dağ severler, yürüyüşçüler ve fotoğrafçılar",
+        "recommendedCar": "4x4 / AWD SUV",
+        "approxKm": "~1.150 km",
+        "days": [
+          {
+            "days": "1–3. Günler",
+            "title": "Kutaisi Havalimanı (KUT) → Svaneti / Mestia (3 gün)",
+            "details": "Enguri Barajı’nı geçerek Yukarı Svaneti’ye uzanan manzaralı dağ sürüşü (~4,5 saat). Orta Çağ Svan taş kuleleri, Hatsvali ve Tetnuldi teleferikleri, Chalaadi Buzulu ve Ushguli için üç gün."
+          },
+          {
+            "days": "4. Gün",
+            "title": "Martvili Kanyonu, Okatse Kanyonu ve Prometheus Mağarası (1 gün)",
+            "details": "Dağlardan doğrudan batı Gürcistan’ın en iyi kanyon ve mağaralarına inin — hepsi rotanız üzerinde elverişli bir şekilde toplanmıştır."
+          },
+          {
+            "days": "5–7. Günler",
+            "title": "Tiflis (2–3 gün) → Kutaisi veya Tiflis’ten Dönüş Uçuşu",
+            "details": "Geziyi Tiflis’te 2–3 gün ile tamamlayın (lezzetler, Eski Şehir, Mtsheta). Tiflis’ten mi uçuyorsunuz? Ücretsiz tek yön iadeden yararlanın (önceden planlandığında 0 ₾)."
+          }
+        ]
+      },
+      {
+        "id": "batumi-goderdzi",
+        "badge": "Rota 3 • Deniz + Alp Geçidi + Başkent",
+        "name": "Batum, Goderdzi Geçidi, Ahıska ve Tiflis",
+        "bestFor": "Karadeniz plajları, Acara dağları ve tarihi kaleler isteyen gezginler",
+        "recommendedCar": "4x4 / AWD SUV",
+        "approxKm": "~1.000 km",
+        "seasonNote": "Mevsimsel not: Ahıska yönündeki Goderdzi Geçidi yolu en iyi Mayıs–Kasım ayları arasında 4x4 ile geçilir. Kışın yoğun kar geçiş yolunu kapatabilir (ancak Goderdzi kayak merkezi Batum tarafından ulaşılabilir kalır).",
+        "days": [
+          {
+            "days": "1–2. Günler",
+            "title": "Kutaisi Havalimanı (KUT) → Batum (2 gün)",
+            "details": "Karadeniz kıyısına sadece 2–2,5 saat. Batum Bulvarı, Botanik Bahçesi, Mahuntseti Şelalesi ve otantik Acara haçapurisi."
+          },
+          {
+            "days": "3–4. Günler",
+            "title": "Acara Dağları ve Goderdzi Resort (2 gün)",
+            "details": "Alp Acara’ya tırmanın: çam ormanları, panoramik sırtlar, Yeşil Göl (yazın) veya kalabalıktan uzak kayak/snowboard (kışın)."
+          },
+          {
+            "days": "5. Gün",
+            "title": "Ahıska ve Rabati Kalesi (1 gün)",
+            "details": "Geniş Orta Çağ Rabati Kalesi’ni keşfetmek için tarihi Samtshe-Cavaheti bölgesine geçin (isteğe bağlı Vardzia mağara manastırı uğramalı)."
+          },
+          {
+            "days": "6–7. Günler",
+            "title": "Tiflis (1–2 gün) → Kutaisi Havalimanı’na (KUT) Dönüş",
+            "details": "Kutaisi Havalimanı’na kolay otoyol dönüşü öncesinde son 1–2 gününüzü Tiflis’te geçirin."
+          }
+        ]
+      },
+      {
+        "id": "grand-ring",
+        "badge": "Rota 4 • Büyük Kültür Halkası",
+        "name": "Kazbegi, Gudauri, Tiflis, Vardzia, Ahıska ve Borjomi",
+        "bestFor": "Tarih tutkunları, manzaralı vadi sürüşleri ve termal kaynaklar",
+        "recommendedCar": "SUV veya Yakıt Tasarruflu Hibrit",
+        "approxKm": "~1.100 km",
+        "days": [
+          {
+            "days": "1–2. Günler",
+            "title": "Kutaisi Havalimanı (KUT) → Gudauri ve Kazbegi (2 gün)",
+            "details": "Gürcistan Askeri Yolu boyunca doğrudan Büyük Kafkaslar’a yönelin: Ananuri Kalesi, Haç Geçidi, Gudauri ve Kazbek Dağı manzaraları."
+          },
+          {
+            "days": "3–4. Günler",
+            "title": "Tiflis ve Mtsheta (2 gün)",
+            "details": "Tiflis’te geçireceğiniz iki tam günden önce UNESCO listesindeki Cvari Manastırı ve kadim Mtsheta’da mola verin."
+          },
+          {
+            "days": "5. Gün",
+            "title": "Vardzia Mağara Manastırı ve Ahıska (1 gün)",
+            "details": "Etkileyici Kura Nehri vadisi boyunca güneye sürerek 12. yüzyıldan kalma Vardzia mağara şehrine gidin, Ahıska’daki Rabati Kalesi yakınında konaklayın."
+          },
+          {
+            "days": "6. Gün",
+            "title": "Borjomi Maden Suyu Parkı (1 gün)",
+            "details": "Çam ormanlarıyla kaplı Borjomi’de dinlenin: kaynağından doğal maden suyu tadın ve orman içindeki açık hava kükürt havuzlarına girin."
+          },
+          {
+            "days": "7. Gün",
+            "title": "Borjomi → Kutaisi Havalimanı (KUT)",
+            "details": "10 dakikalık hızlı araç teslimi için Kutaisi Havalimanı terminaline 2,5 saatlik akıcı bir dönüş sürüşü."
+          }
+        ]
+      }
+    ],
+    "comparisonHeading": "Hangi 7 Günlük Rotayı Seçmelisiniz?",
+    "tipsHeading": "Kutaisi Havalimanı’ndan (KUT) Yolculuğa Başlamak İçin Pratik İpuçları",
+    "tips": [
+      {
+        "icon": "✈️",
+        "title": "Gece Wizz Air Gelişleri 7/24 Kapsamda",
+        "text": "Polonya, Almanya, İtalya, Fransa, Avusturya ve Abu Dabi’den birçok uçuş KUT’a gece 02:00–04:00 arası iner. Uçuşunuzu takip eder ve aracı 7/24 doğrudan terminal çıkışında teslim ederiz."
+      },
+      {
+        "icon": "💳",
+        "title": "0 ₾ Depozito ve Otomatik -%20 Haftalık İndirim",
+        "text": "6–13 günlük kiralamalar otomatik olarak yaklaşık %20 indirim alır. Erken rezervasyon 0 ₾ ön ödeme ve kredi kartı blokesi olmadan ücretsizdir."
+      },
+      {
+        "icon": "⇄",
+        "title": "Tiflis veya Batum’dan mı Uçuyorsunuz?",
+        "text": "Kutaisi’ye geri dönmenize gerek yok — rezervasyon sırasında kararlaştırıldığında Tiflis veya Batum’da tek yön iade 0 ₾’dir."
+      },
+      {
+        "icon": "⛽",
+        "title": "Yakıttan Tasarruf + Ücretsiz 2. Sürücü",
+        "text": "Asfalt rotalar (Rota 1 ve 4) için bir hibrit 100 km’de yalnızca 4,5–6L yakıt tüketir. İkinci sürücü eklemek tamamen ücretsizdir (0 ₾)."
+      }
+    ],
+    "carsHeading": "Kutaisi Havalimanı’ndan 7 Günlük Gezi İçin Önerilen Araçlar",
+    "carsSubtitle": "Aşağıdaki fiyatlara 6–13 günlük indirim dahildir. 0 ₾ depozito, tam CDW + TPL sigortası ve sınırsız kilometre dahildir.",
+    "faqs": [
+      {
+        "q": "Kutaisi Havalimanı’ndan (KUT) Tiflis, Batum ve Svaneti’ye sürüş ne kadar sürer?",
+        "a": "Batum yaklaşık 2–2,5 saat, Tiflis otoyoldan ~3–3,5 saat ve Mestia (Svaneti) ~4,5–5 saat sürer. Martvili Kanyonu, Okatse Kanyonu ve Prometheus Mağarası Kutaisi Havalimanı’na sadece 30–50 dakika uzaklıktadır."
+      },
+      {
+        "q": "Kutaisi çıkışlı 7 günlük Gürcistan turu için 4x4 SUV gerekir mi?",
+        "a": "Yaz aylarında Rota 1 (Tiflis, Kaheti, Kazbegi, kanyonlar) ve Rota 4 için normal bir sedan veya hibrit harikadır. Svaneti (Rota 2), Goderdzi Geçidi (Rota 3) veya Gudauri’ye kış gezileri için AWD / 4x4 SUV öneririz."
+      },
+      {
+        "q": "Aracı Kutaisi Havalimanı’ndan alıp Tiflis veya Batum’da bırakabilir miyim?",
+        "a": "Evet! Kutaisi Havalimanı (KUT), Tiflis ve Batum arasında tek yön araç kiralama rezervasyon sırasında kararlaştırıldığında 0 ₾’dir."
+      }
+    ]
+  },
+  "rent-car-georgia-without-credit-card": {
+    "title": "Gürcistan’da Kredi Kartı ve Depozito Olmadan Nasıl Araç Kiralanır (2026 Rehberi)",
+    "description": "Gürcistan’da 0 ₾ depozito ve kredi kartı olmadan araç kiralamanın eksiksiz rehberi. Kutaisi Havalimanı, Tiflis ve Batum’da teslimatta nakit, banka kartı veya havale ile ödeyin.",
+    "badge": "💳 Sıfır Depozito Rehberi • Kredi Kartı Gerekmez",
+    "h1": "Gürcistan’da Kredi Kartı ve Depozito Olmadan Nasıl Araç Kiralanır",
+    "subtitle": "Kredi kartınız yok mu — ya da hesabınızda haftalarca €500–€1.500 bloke edilmesini istemiyor musunuz? Gürcistan’da 0 ₾ depozito, sıfır ön ödeme ve tam CDW + TPL sigortasıyla önceden güvenle araç kiralamanın yolu burada.",
+    "readTime": "6 dk okuma",
+    "breadcrumb": "Kredi Kartsız Kiralama",
+    "intro": "Tiflis, Kutaisi Havalimanı (KUT) veya Batum’a gelen pek çok gezgin, uluslararası kiralama ofislerinin banka kartlarını reddetmesi veya güvenlik depozitosu olarak €800–€1.500 bloke etmeye çalışmasıyla şaşırır. İyi haber şu: Gürcistan’da güvenilir ve tam sigortalı bir araç kiralamak için kredi kartına ihtiyacınız yok. VASILII RENT gibi güvenilir yerel filolar 0 ₾ depozito, 0 ₾ ön ödemeli ücretsiz erken rezervasyon ve anahtarları teslim alırken nakit (GEL, USD, EUR), banka kartı veya banka havalesiyle esnek ödeme sunar.",
+    "comparisonHeading": "Gürcistan’da Uluslararası Zincirler vs. Yerel Sıfır Depozitolu Kiralama",
+    "comparisonTable": {
+      "headers": [
+        "Kiralama Koşulu",
+        "Uluslararası Zincirler (Havalimanları)",
+        "VASILII RENT (Gürcistan Yerel Filosu)"
+      ],
+      "rows": [
+        [
+          "Güvenlik depozitosu",
+          "Kredi kartında €500–€1.500 bloke",
+          "Çoğu araçta 0 ₾ (kart blokesi yok)"
+        ],
+        [
+          "Kredi kartı zorunlu mu?",
+          "Zorunlu (banka kartları sıkça reddedilir)",
+          "Hayır — nakit, banka kartı veya havale ile ödeyin"
+        ],
+        [
+          "Ön ödeme ve iptal",
+          "Peşin ödeme veya iptal ücretleri",
+          "0 ₾ ön ödeme • Ücretsiz iptal"
+        ],
+        [
+          "Sigorta (CDW + TPL)",
+          "Yüksek muafiyetli temel; ofiste +€25–40/gün ek satış",
+          "Tam CDW + TPL dahil (2+ yıl ehliyette 0 ₾ muafiyet)"
+        ],
+        [
+          "İkinci sürücü",
+          "Günlük €5–€10 ekstra",
+          "Sözleşmede ücretsiz (0 ₾)"
+        ],
+        [
+          "Tek yön iade (KUT / TBS / BUS)",
+          "$80–$150 ek ücret",
+          "Önceden planlandığında ücretsiz (0 ₾)"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "why-chains-require-credit-card",
+        "badge": "1. Adım • Püf Noktasını Bilin",
+        "heading": "Havalimanı Zincirleri Neden Kredi Kartı İster (ve Banka Kartlarını Reddeder)?",
+        "paragraphs": [
+          "Küresel markalar (Hertz, Sixt, Avis, Enterprise, Europcar), olası çizikler, trafik cezaları veya yakıt farkları için €500–€1.500 dondurmak amacıyla otomatik kredi kartı ön provizyonuna güvenir. Banka kartınızda fazlasıyla bakiye olsa bile birçok gişe varışta bunu reddeder — gezginleri bir Wizz Air uçuşunun ardından gece 03:00’te ortada bırakır.",
+          "Daha kötüsü, aracı kusursuz durumda iade etseniz bile bankaların bloke edilen depozitoyu serbest bırakması genellikle 14 ila 30 gün sürer."
+        ],
+        "callout": "Küresel bir aracı site üzerinden rezervasyon yapıyorsanız daima \"Ödeme ve Depozito\" altındaki küçük yazıları okuyun: günlük €18 gibi ucuz bir manşet fiyat çoğu zaman €1.000 kredi kartı blokesi veya gişede zorunlu €30/gün sigorta gizler."
+      },
+      {
+        "id": "how-to-book-step-by-step",
+        "badge": "2. Adım • 4 Kolay Adım",
+        "heading": "Seyahatinizden Önce Gürcistan’da Sıfır Depozitolu Araç Nasıl Ayırtılır?",
+        "paragraphs": [
+          "Şeffaf bir yerel kiralama firmasıyla doğrudan rezervasyon yapmak 2 dakika sürer ve sıfır ön ödeme gerektirir:"
+        ],
+        "bullets": [
+          "1. Araç sınıfınızı ve gezi sürenizi seçin: Tiflis/Kaheti için ekonomik bir hibrit, Svaneti/Kazbegi için 4x4 SUV veya aileler için 7 kişilik minivan seçin. 6–13 günlük kiralamalar otomatik olarak ~%20, 14–29 günler ~%30 tasarruf sağlar.",
+          "2. WhatsApp veya Telegram üzerinden ücretsiz ayırtın: varış/dönüş tarihlerinizi, teslim alma noktanızı (Kutaisi Havalimanı KUT, Tiflis TBS veya Batum BUS) ve uçuş numaranızı gönderin. Kredi kartı bilgisi veya ön ödeme gerekmez.",
+          "3. Varışta buluşun ve kontrol edin (Kutaisi Havalimanı’nda 7/24): aracı temsilcimizle birlikte inceleyin, tam CDW + TPL sigortasını doğrulayın ve net bir sözleşme imzalayın.",
+          "4. Teslimatta istediğiniz şekilde ödeyin: nakit (GEL, USD veya EUR), banka kartı, kredi kartı veya banka havalesi — 0 ₾ depozito ile."
+        ]
+      },
+      {
+        "id": "documents-and-requirements",
+        "badge": "3. Adım • Belgeler",
+        "heading": "Kredi Kartı Yerine Hangi Belgelere İhtiyacınız Var?",
+        "paragraphs": [
+          "Kredi kartı blokesi olmadan evrak işleri basit ve hızlıdır (teslimatta yaklaşık 10 dakika):"
+        ],
+        "bullets": [
+          "Fiziksel orijinal sürücü belgesi (Gürcistan’da yabancı sürücüler için zorunludur — dijital/telefon kopyaları veya fotoğraflar Gürcü polisi tarafından kabul edilmez).",
+          "Geçerli pasaport.",
+          "Minimum sürücü yaşı: 21 yaş. Sürüş deneyimi 0 yıldan itibaren (2+ yıl deneyimli sürücüler 0 ₾ sigorta muafiyeti alır; 2 yıl altında şeffaf %3–5 muafiyet uygulanır)."
+        ],
+        "callout": "Latin alfabesiyle yazılmış ehliyetler (AB, Birleşik Krallık, ABD, Kanada, Avustralya, BAE, İsrail, Latin transliterasyonlu BDT) Gürcistan’da Uluslararası Sürücü Belgesi olmadan geçerlidir. Ehliyetinizde Latin harfleri yoksa orijinalinin yanında Uluslararası Sürücü Belgesi bulundurun."
+      },
+      {
+        "id": "red-flags",
+        "badge": "4. Adım • Güvende Kalın",
+        "heading": "Gürcistan’da Herhangi Bir \"Depozitosuz\" Araç Ayırtmadan Önce Kontrol Etmeniz Gereken 4 Şey",
+        "bullets": [
+          "Tam CDW + TPL sigortası gerçekten dahil mi? Bazı bireysel sahipler \"depozitosuz\" sunar ancak kasko sigortası hiç yoktur — yani herhangi bir hasarı cebinizden ödersiniz.",
+          "Kilometre gerçekten sınırsız mı? 7 günlük bir Gürcistan araba turu kolayca 1.000–1.300 km yapar.",
+          "7/24 ikame araç garantisi var mı? Kazbegi veya Batum’da teknik bir sorun yaşanırsa gerçek bir filo seyahatinizin devam etmesi için ikame araç sağlar.",
+          "Havalimanı teslimat ücretleri şeffaf mı? Kutaisi Havalimanı’nda (KUT) teslimat 7/24 doğrudan terminaldedir; Tiflis’te ofisten teslim alma ücretsizdir ve TBS havalimanı teslimatı sabit gündüz 30 ₾ / gece 50 ₾’dir."
+        ]
+      }
+    ],
+    "tipsHeading": "Yabancı Gezginler Neden Doğrudan VASILII RENT ile Rezervasyon Yapıyor?",
+    "tips": [
+      {
+        "icon": "🚫",
+        "title": "0 ₾ Depozito ve 0 ₾ Ön Ödeme",
+        "text": "Kredi kartı girmeden seyahatinizden 1–3 ay önce aracınızı sabitleyin. Uçuşunuz değişirse ücretsiz iptal."
+      },
+      {
+        "icon": "🛡️",
+        "title": "Tam CDW + TPL Sigortası Dahil",
+        "text": "2+ yıl deneyimli sürücüler için 0 ₾ muafiyetle şeffaf kapsam — gişede agresif ek satışlar yok."
+      },
+      {
+        "icon": "⇄",
+        "title": "Şehirler Arası Ücretsiz Tek Yön (0 ₾)",
+        "text": "Kutaisi Havalimanı’ndan (KUT) alıp Tiflis veya Batum’da (ya da tam tersi) önceden planlandığında sıfır şehirler arası ek ücretle bırakın."
+      },
+      {
+        "icon": "⏱️",
+        "title": "Ücretsiz +1 Saat Uzatma ve 2. Sürücü",
+        "text": "Temsilcinize haber verirseniz ilk ekstra saat ücretsizdir ve sözleşmeye ikinci sürücü eklemek 0 ₾ tutar."
+      }
+    ],
+    "carsHeading": "Erken Rezervasyona Açık Popüler Depozitosuz Araçlar",
+    "carsSubtitle": "6–13 günlük gezi tarifesiyle (-%20) gösterilmiştir. 0 ₾ depozito, kredi kartı gerekmez, yalnızca teslimatta ödeyin.",
+    "faqs": [
+      {
+        "q": "Gürcistan’da yalnızca banka kartı veya nakit ile araç kiralayabilir miyim?",
+        "a": "Evet! VASILII RENT ile kredi kartına ihtiyacınız yok. Teslimatta nakit (GEL, USD veya EUR), banka kartı veya banka havalesiyle ödeyebilirsiniz."
+      },
+      {
+        "q": "Gürcistan’daki bir araç kiralama şirketi gizli ücret olmadan nasıl 0 ₾ depozito sunabiliyor?",
+        "a": "Tüm araçlarımız kapsamlı CDW + TPL sigortasına sahiptir ve her aracı teslim alma ve iadede sizinle birlikte şeffaf şekilde kontrol ederiz. Batum, Tiflis ve Kutaisi Havalimanı’nda aracı komisyonu olmadan kendi yerel filomuzu işlettiğimiz için kartınızda €1.000 dondurmamız gerekmez."
+      },
+      {
+        "q": "Aracımı önceden ayırtmak için çevrimiçi bir ödeme yapmam gerekiyor mu?",
+        "a": "Hayır — erken rezervasyon 0 ₾ ön ödeme ve 0 ₾ iptal ücretiyle %100 ücretsizdir. Yalnızca temsilcimizle buluşup aracı kontrol ettiğinizde ödersiniz."
+      },
+      {
+        "q": "Gece Kutaisi veya Tiflis Havalimanı’nda depozitosuz araç teslim alabilir miyim?",
+        "a": "Evet, Kutaisi Uluslararası Havalimanı (KUT) ve Tiflis Uluslararası Havalimanı’ndaki (TBS) gece geç saatli Wizz Air varışları dahil tüm uçuşlar için 7/24 hizmet veriyoruz."
+      }
+    ]
+  },
+  "best-natural-qvevri-wineries-georgia": {
+    "title": "Gürcistan’daki En İyi Doğal Qvevri Şaraphaneleri ve Şarap Barları: Araba ile Gezi Rehberi (Kaheti, İmereti, Tiflis ve Batum)",
+    "description": "Gürcistan’daki otantik kimyasalsız doğal qvevri şaraphaneleri (Archil Guniava, Pheasant’s Tears, Okro’s, Nika, Iago’s), manzaralı şatolar ve Tiflis ile Batum’daki en iyi şarap barları (MIDI, DADI, 8000 Vintages) için seçkin rehber.",
+    "badge": "🍷 Şarap Rotası • Doğal Qvevri Mahzenleri + Tiflis ve Batum Barları",
+    "h1": "Gürcistan’daki En İyi Doğal Qvevri Şaraphaneleri ve Şarap Barları: Araba ile Rehber",
+    "subtitle": "Tur otobüsü fabrikalarını ve plastik bidondaki \"ev yapımı\" şarapları pas geçin. İşte İmereti, Kartli ve Kaheti genelindeki saygın düşük müdahaleli qvevri şarap üreticileri, manzaralı şarap şatoları ve Batum ile Tiflis’in en iyi şarap barlarına dair yerel listemiz.",
+    "readTime": "8 dk okuma",
+    "breadcrumb": "Doğal Şaraphaneler ve Barlar",
+    "intro": "Gerçek Gürcü doğal şarabı, yol kenarında plastik şişede satılan şaraplardan veya seri üretim fabrikalardan bambaşka bir dünyadır. Önde gelen zanaatkârlar (birçoğu Gürcistan Doğal Şarap Derneği — NWA üyesi) organik bağlar işler, toprağa gömülü kil qvevri küplerinde yabani mayalarla sıfır kimyasal katkı kullanarak fermente eder ve dünyanın en iyi restoranlarında sunulan kehribar ve kırmızı şaraplar üretir. Bu aile mahzenleri (marani) İmereti, Kartli ve Kaheti’deki kırsal köylerde yer aldığı için kendi kiralık aracınıza — artı ücretsiz 2. sürücüye (0 ₾) — sahip olmak onları keşfetmenin en iyi yoludur.",
+    "comparisonHeading": "Seyahatinize Hangi Gürcü Şarap Deneyimi Uygun?",
+    "comparisonTable": {
+      "headers": [
+        "Format",
+        "Atmosfer ve Şarap Stili",
+        "Rezervasyon ve Lojistik"
+      ],
+      "rows": [
+        [
+          "Doğal Qvevri Mahzenleri (Marani)",
+          "Şarap tutkunları için: sıfır kimyasallı, filtresiz qvevri şarapları, nadir yerel üzümler, üreticiyle tanışma",
+          "2–3 gün önceden ayırtın; kırsal köyler araç gerektirir"
+        ],
+        [
+          "Manzaralı Şarap Şatoları ve Malikâneler",
+          "Tarihi parklar, şarap SPA’sı, bağ restoranları, şık tadımlar ve fotoğraf çekimi",
+          "Rezervasyonsuz giriş genelde mümkün; Kaheti boyunca düzgün asfalt yollar"
+        ],
+        [
+          "Şarap Barları (Tiflis ve Batum)",
+          "Araba kullanmadan tek akşamda bulunması zor 10–15 mikro üreticiyi tadın",
+          "Merkezi konumlar — otelinize park edin ve yürüyerek keşfedin"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "imereti-kartli-natural",
+        "badge": "1. Bölge • Kutaisi Havalimanı’ndan Tiflis Yolu Üzerinde",
+        "heading": "İmereti ve Kartli’deki Doğal Qvevri Şaraphaneleri",
+        "paragraphs": [
+          "Kutaisi Uluslararası Havalimanı’na (KUT) inip Tiflis’e doğru mu sürüyorsunuz? Kaheti’yi beklemeyin — İmereti ve Kartli daha ferah, daha hafif gövdeli qvevri şarapları üreten ikonik doğal şarapçılara ev sahipliği yapar:"
+        ],
+        "bullets": [
+          "Archil Guniava Wine Cellar (Kvaliti köyü, Zestaponi — Kutaisi Havalimanı’ndan ~45 dk): sıfır kimyasalla saf İmereti çeşitleri (Tsitska, Tsolikouri, Krakhuna, Otskhanuri Sapere, Mgaloblishvili) üreten efsanevi 100 yıllık aile mahzeni ve NWA üyesi.",
+          "Baia’s Wine (Obcha köyü, Baghdati — Kutaisi’den ~40 dk): Abuladze kız kardeşler (Forbes 30 Under 30) tarafından yönetilen, canlı İmereti qvevri şarapları ve sıcak misafirperverlik sunan ünlü organik aile şaraphanesi.",
+          "Freya’s Marani / Ének Peterson (Persati, Baghdati — Kutaisi’den ~40 dk): Amerikalı şarap üreticisi Ének Peterson (aslen Massachusetts’li, Tiflis’teki Vino Underground’ın eski yöneticisi) tarafından kurulan kült mikro şaraphane. Tsolikouri, Krakhuna, Tsitska ve Aladasturi’den çok sınırlı qvevri şişelemeleri — sıfır kimyasal, sıfır sülfit, filtresiz ve geri kazanılmış cam şişelerde.",
+          "Nikoladze Winery / Nikoladzeebis Marani — Ramaz Nikoladze (Nakhshirgele — Kutaisi’den ~20 dk): Gürcistan’ın doğal şarap uyanışının kurucu babalarından biri; saf qvevri Tsitska ve Tsolikouri şaraplarıyla tanınır.",
+          "Iago’s Wine / Iago Bitarishvili (Chardakhi, Kartli — Tiflis’ten 30 dk): Gürcistan’ın ilk sertifikalı organik şaraphanesi; tam sek qvevri Chinuri şarabıyla dünya çapında ünlü."
+        ],
+        "callout": "Bunlar kapıdan girilen tadım salonları değil, çalışan aile mahzenleridir. Tadım ayırtmak için daima 2–3 gün önceden mesaj atın veya arayın."
+      },
+      {
+        "id": "kakheti-natural",
+        "badge": "2. Bölge • Kaheti Şarap Diyarı",
+        "heading": "Kaheti’deki En İyi Doğal Qvevri Şaraphaneleri",
+        "paragraphs": [
+          "Kaheti, yeraltı kil qvevri’lerde yıllandırılan derin, yapılı kabuk temaslı kehribar (turuncu) şarapların ve güçlü Saperavi kırmızıların anavatanıdır:"
+        ],
+        "bullets": [
+          "Pheasant’s Tears (Signagi): Gürcistan’ın doğal qvevri rönesansının öncüleri (John Wurdeman ve Gela Patalishvili); nadir yerel üzümler ve sıfır katkı ile çalışır, ayrıca Signagi’de öne çıkan bir tarladan sofraya restorana sahiptir.",
+          "Okro’s Wines (Signagi): Alazani Vadisi’ne bakan panoramik bir terasta sunulan biyodinamik, tavizsiz sek doğal qvevri şarapları (Rkatsiteli, Mtsvane, doğal pet-nat’lar).",
+          "Nika Winery / Nika Bakhia (Napareuli): samimi bir köy mahzeninde durultulmamış, filtresiz ve sıfır sülfitli qvevri şarapları üreten ödünsüz bağımsız zanaatkâr.",
+          "Dakishvili Family Vineyards / Vita Vinea (Shalauri, Telavi yakınında): Avrupalı sommelier’lerin değer verdiği temiz ve yıllanmaya uygun qvevri şarapları üreten köklü şarapçılık hanedanı.",
+          "Shalauri Wine Cellar (Shalauri, Telavi): saf, katkısız Kaheti kehribar şaraplarına adanmış referans küçük aile marani’si.",
+          "Alapiani Winery (Kaheti) ve TEMI Community Winery (Gremi, Kvareli yakınında): dürüst qvevri zanaatı ve unutulmaz ziyaretler sunan saygın organik üreticiler."
+        ]
+      },
+      {
+        "id": "scenic-chateaus",
+        "badge": "Alternatif • Manzaralı Malikâneler ve Şatolar",
+        "heading": "Kaheti’deki Popüler Manzaralı Şaraphaneler ve Şatolar",
+        "paragraphs": [
+          "Görkemli mimari, bakımlı bahçeler, şarap SPA’ları ve harika manzaralar eşliğinde kolay randevusuz tadımlar mı arıyorsunuz?"
+        ],
+        "bullets": [
+          "Tsinandali Estate: 19. yüzyıldan kalma tarihi Çavçavadze saray parkı, Gürcistan’ın en eski şarap kütüphanesi ve tesis içinde tasarım odaklı Radisson Collection oteli.",
+          "Shumi Winery (Tsinandali): peyzajlı bahçeler, 400+ üzüm çeşidi müzesi, restoran ve zahmetsiz randevusuz tadımlar.",
+          "Winery Khareba (Kvareli Tüneli): Kafkas kayalarına oyulmuş etkileyici 7,7 km’lik tünel — ticari ölçekli ama unutulmaz bir durak.",
+          "Vazisubani Estate ve Mosmieri (Kisiskevi): panoramik bağ yemekleri sunan şık modern şarap malikâneleri.",
+          "Schuchmann Wines Chateau & SPA ve Chateau Mere (Telavi yakınında): klasik \"şaraphane + butik otel + şarap SPA + Kafkas manzarası\" birleşimi."
+        ]
+      },
+      {
+        "id": "wine-bars-batumi-tbilisi",
+        "badge": "Şehirde Akşamlar • Batum ve Tiflis",
+        "heading": "Batum ve Tiflis’teki En İyi Şarap Barları: Saf Doğal vs. Şık Klasikler",
+        "paragraphs": [
+          "Araba kullanmadan nadir doğal şişeleri tatmak ya da şehirde şık bir akşam geçirmek mi istiyorsunuz?"
+        ],
+        "bullets": [
+          "MIDI Wine Bar & Shop (Batum, 19 Konstantine Gamsakhurdia St) — küçük bağımsız üreticilerden otantik Gürcü doğal, zanaat ve qvevri şarapları ile samimi atıştırmalıklar için Batum’un vazgeçilmez adresi.",
+          "DADI Wine Bar & Shop (Tiflis, 4 Shalva Dadiani St, Özgürlük Meydanı yakınında) — Alexander Novikov tarafından kurulan, küçük qvevri ustalarından keskin bir seçki sunan Tiflis’in ikonik doğal ve biyodinamik şarap barı.",
+          "Vino Underground (Tiflis, 15 Galaktion Tabidze St) — Gürcistan’ın tamamen doğal şaraba adanmış ilk şarap barı (2012’de öncü şarap üreticileri tarafından açıldı).",
+          "g.Vino (Tiflis, Erekle II St) — Eski Şehir’de seçkin kehribar şarap tadım setleri ve modern Gürcü tapasları sunan romantik doğal şarap barı.",
+          "8000 Vintages (Tiflis ve Batum, Gogebashvili St) — şık, güzel bir iç mekân ve popüler ile butik Gürcü şaraplarından oluşan sommelier seçkisi arıyorsanız ideal."
+        ],
+        "callout": "Sürüş ipucu: Gürcistan’da alkollü araç kullanma yasaları çok katıdır (0,3‰ sınırı, ağır para cezaları/ehliyet iptali). Bir Kaheti şarap otelinde konaklayın veya VASILII RENT’in ücretsiz 2. sürücü avantajından (sözleşmede 0 ₾) yararlanın."
+      }
+    ],
+    "tipsHeading": "Gürcistan Şarap Rotası Planlamak İçin İpuçları",
+    "tips": [
+      {
+        "icon": "👥",
+        "title": "Ücretsiz İkinci Sürücü (0 ₾)",
+        "text": "Tadımlar arasında sürüşü güvenle paylaşabilmek için VASILII RENT sözleşmenize 0 ₾ ile ikinci bir sürücü ekleyin."
+      },
+      {
+        "icon": "📅",
+        "title": "Aile Mahzenlerini 2–3 Gün Önceden Ayırtın",
+        "text": "Archil Guniava, Nika, Shalauri, Dakishvili ve Iago’s ziyaretçileri WhatsApp veya sosyal medya üzerinden randevuyla kabul eder."
+      },
+      {
+        "icon": "🚗",
+        "title": "Asfalt Yollar — Hibrit veya Sedan İdealdir",
+        "text": "Kaheti, Kartli ve İmereti’deki tüm ana şarap merkezleri asfalt yollarla birbirine bağlıdır — yakıt tasarruflu bir hibrit gezi maliyetlerini düşük tutar."
+      },
+      {
+        "icon": "⇄",
+        "title": "Zahmetsiz Tek Yön Şarap Rotası (0 ₾)",
+        "text": "Kutaisi Havalimanı’ndan teslim alın, İmereti’yi (Archil Guniava / Baia’s) ziyaret edin, Tiflis ve Kaheti’ye devam edin ve Tiflis’te 0 ₾ ile bırakın."
+      }
+    ],
+    "carsHeading": "Gürcistan Şarap Rotası İçin Konforlu Araçlar",
+    "carsSubtitle": "6–13 günlük indirim (-%20) ile gösterilmiştir. 0 ₾ depozito, ücretsiz 2. sürücü, sınırsız kilometre.",
+    "faqs": [
+      {
+        "q": "Otantik Gürcü doğal qvevri şarabını yol kenarındaki ev yapımı şaraptan ayıran nedir?",
+        "a": "Gerçek doğal qvevri şarabı; organik üzümler, yabani mayalar ve toprağa gömülü kil qvevri içinde sıfır kimyasal katkı veya ilave şeker ile sıkı mahzen hijyeni kullanır. Doğal Şarap Derneği (NWA) üyesi üreticileri tercih edin."
+      },
+      {
+        "q": "Kaheti veya İmereti’deki şaraphaneleri ziyaret etmek için 4x4 SUV gerekir mi?",
+        "a": "Hayır — Signagi, Tsinandali, Telavi, Kvareli, Napareuli, Kvaliti ve Obcha’ya giden ana yollar asfalttır. Konforlu bir sedan, hibrit veya crossover idealdir."
+      },
+      {
+        "q": "Şehir dışına araç sürmeden Batum ve Tiflis’te nerede doğal Gürcü şarabı içebilirim?",
+        "a": "Batum’da MIDI Wine Bar & Shop’a (19 Gamsakhurdia St) gidin. Tiflis’te DADI Wine Bar (4 Dadiani St), Vino Underground veya g.Vino’yu ziyaret edin. Popüler Gürcü şaraplarından geniş bir seçki ve şık bir ortam için 8000 Vintages’a (hem Tiflis hem Batum’da) uğrayın."
+      }
+    ]
+  },
+  "things-to-do-batumi-winter": {
+    "title": "Kışın Batum’da Yapılacak Şeyler: Goderdzi Kayak Merkezi, Paragraph SPA, Mtirala, Dağ Banyosu ve Şarap Barları",
+    "description": "Araba ile Batum ve Acara’da en iyi kış deneyimleri: Goderdzi’de kayak ve kar motoru (2–2,5 saat), Ambassadori Goderdzi, Paragraph Shekvetili, Mtirala Milli Parkı, Botanik Bahçesi, deniz gün batımı manzaralı sıcak fıçı banya, 360 Sky Bar, Panorama ve MIDI şarap barı.",
+    "badge": "❄️ Kış Rehberi • Araba ile Batum ve Dağlık Acara",
+    "h1": "Kışın Batum’da Yapılacak Şeyler: Goderdzi Karı ve Dağ Banyolarından Deniz Manzarası ve SPA’ya",
+    "subtitle": "Batum’da kış, ılık Karadeniz güneşini (açık günlerde +10 ila +15 °C) dağlarda sadece 2–2,5 saat uzaklıktaki derin alp karıyla birleştirir. İşte araba ile Batum ve çevresindeki en iyi kış maceralarına dair yerel rehberimiz.",
+    "readTime": "7 dk okuma",
+    "breadcrumb": "Kışın Batum",
+    "intro": "Çoğu gezgin Batum’u yalnızca yazlık bir plaj destinasyonu olarak düşünür — bu da kışı Gürcistan’ın en iyi saklanan sırrı yapar. Tek bir hafta sonunda karlı Goderdzi’de kayak yapıp kar motoruna binebilir, Karadeniz gün batımına bakan odun ateşli sıcak fıçıda dinlenebilir, her mevsim yeşil Mtirala Milli Parkı ve Botanik Bahçesi’nde yürüyüş yapabilir, ardından doğal qvevri şarabı veya panoramik şehir manzaralı kokteyllerle gevşeyebilirsiniz. Kiralık bir araca sahip olmak tüm bu noktaları şehre 20 dakika ila 2,5 saat mesafede erişilebilir kılar.",
+    "comparisonHeading": "Batum’dan En İyi Kış Günübirlik Gezileri ve Aktiviteleri",
+    "comparisonTable": {
+      "headers": [
+        "Aktivite / Destinasyon",
+        "Batum’dan Sürüş Süresi",
+        "Önerilen Araç"
+      ],
+      "rows": [
+        [
+          "Goderdzi Kayak Merkezi (kar, kayak, kar motoru, après-ski)",
+          "2–2,5 saat",
+          "Kış lastikli 4x4 / AWD SUV"
+        ],
+        [
+          "Paragraph Resort & Spa (Shekvetili)",
+          "45–50 dakika",
+          "Herhangi bir sedan, hibrit veya SUV"
+        ],
+        [
+          "Mtirala Milli Parkı ve Batum Botanik Bahçesi",
+          "20–45 dakika",
+          "Herhangi bir araç veya crossover"
+        ],
+        [
+          "Odun ateşli sıcak fıçılı, buz havuzlu ve barbekülü Dağ Banyası",
+          "20–40 dakika",
+          "Crossover / AWD SUV"
+        ],
+        [
+          "Arazi motosikleti (enduro), buggy ve off-road jeep turu",
+          "Üsse 25–45 dk",
+          "Üsse herhangi bir araçla gidin; rehberli arazi araçlarına binin"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "goderdzi-ski-snow",
+        "badge": "Kar ve Kayak • Batum’dan 2–2,5 Saat",
+        "heading": "Goderdzi Kayak Merkezi: Gerçek Kar, Kayak, Kar Motoru ve Après-Ski",
+        "paragraphs": [
+          "Gudauri’ye kadar tüm ülkeyi geçmeden gerçek alp karı mı istiyorsunuz? Batum’dan iç kesime sadece 2–2,5 saat uzaklıkta, Gürcistan’daki en derin toz karlardan birine sahip olmasıyla ünlü Goderdzi Kayak Merkezi (2.000 m üzeri rakım) yer alır."
+        ],
+        "bullets": [
+          "Minimum telesiyej sırasıyla geniş ve sakin pistlerde kayak ve snowboard.",
+          "Panoramik dağ sırtları boyunca kar motoru turları ve karlı çam ormanlarında huzurlu yürüyüşler.",
+          "Pistlerin hemen yanında sıcak şarap, sıcak Gürcü lezzetleri ve müzik sunan samimi après-ski barları.",
+          "Nerede kalınır: modern ve üst segment Ambassadori Goderdzi Hotel’de (SPA ve konforla) kendinizi şımartın ya da yakındaki samimi, bütçe dostu ahşap kulübeleri ve konukevlerini tercih edin."
+        ],
+        "callout": "Kışın Goderdzi’ye çıkışlar için kış lastikleriyle donatılmış bir AWD / 4x4 SUV seçin — Batum’daki ana filo merkezimizde dağa hazır çok sayıda 4x4 bulunur."
+      },
+      {
+        "id": "batumi-boulevard-dining-views",
+        "badge": "Batum’da • Sahil, Yeme-İçme ve Şehir Manzaraları",
+        "heading": "Batum’da Güneşli Kış Günleri: Bulvar, Restoranlar, Sky Barlar ve Doğal Şarap",
+        "paragraphs": [
+          "Ferah ve güneşli kış günlerinde Batum sakin, yemyeşil ve yaz kalabalığından uzaktır:"
+        ],
+        "bullets": [
+          "Batum Bulvarı: kahveniz ve kış denizi manzarası eşliğinde palmiyelerle çevrili kilometrelerce sahil yürüyüş yolunda gezin.",
+          "Gürcü mutfağı: fırından yeni çıkmış Acara haçapurisi, hinkali, harço çorbası ve taze Karadeniz balığıyla ısının.",
+          "Yüksek katlı akşam manzaraları: gün batımı kokteylleri, akşam yemeği ve ışıl ışıl şehir ile deniz manzarası için Sheraton Batumi’nin tepesindeki 360 Sky Bar’a veya Panorama Restoran’a çıkın.",
+          "MIDI Wine Bar & Shop’ta doğal şarap (19 Konstantine Gamsakhurdia St): yalnızca küçük bağımsız üreticilerin otantik Gürcü doğal ve qvevri şaraplarına odaklanan Batum’un samimi yerel barı."
+        ]
+      },
+      {
+        "id": "paragraph-banya-spa",
+        "badge": "Sıcaklık ve Wellness • Kış SPA’sı",
+        "heading": "Shekvetili’de Paragraph Resort ve Sıcak Fıçılı Dağ Banyası",
+        "paragraphs": [
+          "Karadeniz kıyısında kış, termal kontrastlar ve lüks SPA kaçamakları için en ideal dönemdir:"
+        ],
+        "bullets": [
+          "Paragraph Resort & Spa Shekvetili (Batum’un 45–50 dk kuzeyi): lobide içinden geçilen dev bir akvaryuma, tam SPA olanaklarına ve Karadeniz’e bakan ısıtmalı açık deniz suyu havuzuna sahip ikonik 5 yıldızlı sahil tesisi — kışın da açık.",
+          "Odun ateşli sıcak fıçılı (chan) dağ banyası: Acara yamaçlarında buharı tüten açık hava sıcak fıçıları, buz gibi soğuk dalma havuzları, barbekü terasları ve dağ eteklerinden deniz gün batımına bakan etkileyici manzaralar sunan hamam evleri."
+        ]
+      },
+      {
+        "id": "mtirala-botanical-nature",
+        "badge": "Her Mevsim Yeşil Doğa • 20–45 Dakika",
+        "heading": "Kışın Mtirala Milli Parkı ve Batum Botanik Bahçesi",
+        "paragraphs": [
+          "Acara’nın nemli subtropikal iklimi sayesinde tepeler yıl boyunca yemyeşil kalır:"
+        ],
+        "bullets": [
+          "Mtirala Milli Parkı: kadim Kolşik yağmur ormanları, yosunlu kanyonlar, dağ dereleri ve şelaleler arasından geçen manzaralı yürüyüş parkurları — kışın harika bir sessizlik içindedir.",
+          "Batum Botanik Bahçesi: Karadeniz’e bakan yamaçlarda kurulu dev bir her dem yeşil park; kış kamelyaları ve narenciye ağaçları panoramik yürüyüş yolları boyunca çiçek açar."
+        ]
+      },
+      {
+        "id": "enduro-buggy-jeeping",
+        "badge": "Adrenalin • Off-Road Maceraları",
+        "heading": "Acara’da Enduro Arazi Motosikletleri, Buggy ve Off-Road Jeep Turları",
+        "paragraphs": [
+          "Adrenalin mi arıyorsunuz? Batum çevresindeki outdoor tur operatörleri engebeli eteklere yıl boyu turlar düzenler:"
+        ],
+        "bullets": [
+          "Orman patikaları ve dağ seyir noktaları boyunca rehberli enduro arazi motosikleti sürüşleri ve buggy turları (hem yeni başlayanlar hem deneyimli sürücüler için rotalar).",
+          "Uzak Acara şelalelerine ve yaylalarına yükseltilmiş 4x4’lerle off-road jeep gezileri."
+        ],
+        "callout": "Bilmekte fayda var: asfalt veya kamu yolları dışındaki aşırı off-road sürüş standart kiralık araç sigortası kapsamı dışındadır — konforlu kiralık aracınızı doğrudan macera üssüne kadar sürün, ardından onların özel buggy, enduro motosiklet veya arazi jeeplerine binin."
+      }
+    ],
+    "tipsHeading": "Batum’da Araç Kiralamak Kış Seyahatini Neden Zahmetsiz Kılar?",
+    "tips": [
+      {
+        "icon": "🏔️",
+        "title": "Ana Filo Merkezi Doğrudan Batum’da",
+        "text": "Goderdzi için kış lastikli 4x4 SUV’lar dahil en geniş araç seçeneğimiz doğrudan Batum merkezlidir."
+      },
+      {
+        "icon": "💳",
+        "title": "0 ₾ Depozito ve 6–13 Gün İçin -%20 İndirim",
+        "text": "Sıfır ön ödeme, kredi kartı blokesi olmadan ve tam CDW + TPL sigortası dahil olarak önceden ayırtın."
+      },
+      {
+        "icon": "✈️",
+        "title": "Ücretsiz Batum Havalimanı (BUS) Teslimatı",
+        "text": "Batum merkezimizden ücretsiz teslim alma veya talep üzerine Batum Havalimanı’na / otelinize ücretsiz teslimat."
+      },
+      {
+        "icon": "⇄",
+        "title": "Kutaisi veya Tiflis’e Ücretsiz Tek Yön (0 ₾)",
+        "text": "Kutaisi Havalimanı’na inin, kışın Batum ve Goderdzi’nin tadını çıkarın ve aracı Tiflis veya Kutaisi’de 0 ₾ ile iade edin."
+      }
+    ],
+    "carsHeading": "Kışlık Batum ve Goderdzi Gezileri İçin En İyi Araçlar",
+    "carsSubtitle": "Gösterilen fiyatlara 6–13 günlük indirim (-%20) dahildir. 0 ₾ depozito, tam sigorta, sınırsız kilometre.",
+    "faqs": [
+      {
+        "q": "Goderdzi Kayak Merkezi Batum’dan araba ile ne kadar uzaklıkta?",
+        "a": "Goderdzi, dağlık Acara üzerinden Batum’a yaklaşık 2 ila 2,5 saat uzaklıktadır. Kışın kesinlikle kış lastikli bir AWD / 4x4 SUV öneririz."
+      },
+      {
+        "q": "Kayak yapmıyorsam kışın Batum’u ziyaret etmeye değer mi?",
+        "a": "Kesinlikle! Açık kış günlerinde sıcaklık sıkça 10–15 °C’ye ulaşır — Batum Bulvarı’nda yürümek, Mtirala Milli Parkı ve Botanik Bahçesi’ni gezmek, Shekvetili’deki Paragraph Resort & Spa’yı ziyaret etmek, sıcak fıçılı bir dağ banyasında dinlenmek ve MIDI şarap barı veya 360 Sky Bar’ın keyfini çıkarmak için harikadır."
+      },
+      {
+        "q": "Shekvetili’deki Paragraph Resort & Spa kışın açık mı?",
+        "a": "Evet, Paragraph Resort & Spa kapalı akvaryumu, SPA’sı ve ısıtmalı açık deniz suyu havuzu dahil yıl boyunca hizmet verir."
+      }
+    ]
+  }
+}

@@ -47,10 +47,34 @@ function buildCarSeoCopy(car: CarItem, locale: Locale) {
       description: `${car.name} (${car.year}, ${car.drive}, ${car.seats} Sitze) in Kutaissi, Tiflis oder Batumi mieten. 0 ₾ Kaution, Vollkasko, unbegrenzte Kilometer.`,
     }
   }
+  if (locale === 'fr') {
+    return {
+      title: `Louer ${car.name} en Géorgie sans caution — dès ${minPrice} ₾/jour`,
+      description: `Réservez ${car.name} (${car.year}, ${car.drive}, ${car.seats} places) à l’aéroport de Koutaïssi, Tbilissi et Batumi. 0 ₾ caution, ${weekPrice} ₾/jour dès 6 jours, assurance complète.`,
+    }
+  }
+  if (locale === 'it') {
+    return {
+      title: `Noleggio ${car.name} in Georgia senza deposito — da ${minPrice} ₾/giorno`,
+      description: `Prenota ${car.name} (${car.year}, ${car.drive}, ${car.seats} posti) a Kutaisi, Tbilisi e Batumi. 0 ₾ cauzione, ${weekPrice} ₾/giorno da 6 giorni, assicurazione completa.`,
+    }
+  }
+  if (locale === 'tr') {
+    return {
+      title: `Gürcistan’da Depozitosuz ${car.name} Kiralama — ${minPrice} ₾/gün’den`,
+      description: `Kutaisi Havalimanı, Tiflis ve Batum’da ${car.name} (${car.year}, ${car.drive}, ${car.seats} koltuk) kiralayın. 0 ₾ depozito, tam kasko, sınırsız kilometre.`,
+    }
+  }
   if (locale === 'ar') {
     return {
       title: `تأجير ${car.name} في جورجيا بدون تأمين — من ${minPrice} لاري/يوم`,
       description: `استأجر ${car.name} (${car.year}) في تبليسي وباتومي ومطار كوتايسي بدون وديعة (0 لاري) ومع تأمين شامل وكيلومترات غير محدودة.`,
+    }
+  }
+  if (locale === 'fa') {
+    return {
+      title: `اجاره ${car.name} در گرجستان بدون دیپوزیت — از ${minPrice} لاری/روز`,
+      description: `رزرو ${car.name} (${car.year}) در فرودگاه کوتائیسی، تفلیس و باتومی با دیپوزیت صفر، بیمه کامل و کیلومتر نامحدود.`,
     }
   }
   return {

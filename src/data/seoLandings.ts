@@ -1,5 +1,13 @@
 import type { City, RentalDuration } from '@/context/AppContext'
 import type { Locale } from '@/i18n/config'
+import landingsDe from '@/data/locales/landings/de.json'
+import landingsPl from '@/data/locales/landings/pl.json'
+import landingsUk from '@/data/locales/landings/uk.json'
+import landingsFr from '@/data/locales/landings/fr.json'
+import landingsIt from '@/data/locales/landings/it.json'
+import landingsTr from '@/data/locales/landings/tr.json'
+import landingsAr from '@/data/locales/landings/ar.json'
+import landingsFa from '@/data/locales/landings/fa.json'
 
 export const SEO_LANDING_SLUGS = [
   'kutaisi-airport-car-rental',
@@ -1316,15 +1324,22 @@ export function isValidLandingSlug(slug: string): slug is SeoLandingSlug {
   return (SEO_LANDING_SLUGS as readonly string[]).includes(slug)
 }
 
+const LOCALIZED_LANDINGS: Partial<Record<Locale, Record<string, SeoLandingCopy>>> = {
+  de: landingsDe as Record<string, SeoLandingCopy>,
+  pl: landingsPl as Record<string, SeoLandingCopy>,
+  uk: landingsUk as Record<string, SeoLandingCopy>,
+  fr: landingsFr as Record<string, SeoLandingCopy>,
+  it: landingsIt as Record<string, SeoLandingCopy>,
+  tr: landingsTr as Record<string, SeoLandingCopy>,
+  ar: landingsAr as Record<string, SeoLandingCopy>,
+  fa: landingsFa as Record<string, SeoLandingCopy>,
+}
+
 export function getLandingCopy(slug: SeoLandingSlug, locale: Locale): SeoLandingCopy {
   const cfg = SEO_LANDINGS[slug]
-  const base = locale === 'ru' || locale === 'uk' ? cfg.copy.ru : cfg.copy.en
-  const override = cfg.copy[locale as keyof typeof cfg.copy]
-  if (!override) return base
-  return {
-    ...base,
-    ...override,
-    highlights: override.highlights || base.highlights,
-    faqs: override.faqs || base.faqs,
-  }
+  if (locale === 'en') return cfg.copy.en
+  if (locale === 'ru') return cfg.copy.ru
+  const localized = LOCALIZED_LANDINGS[locale]?.[slug]
+  if (localized) return localized
+  return cfg.copy.en
 }

@@ -8,6 +8,7 @@ import type { CarItem } from '@/components/CarCard'
 import { formatDrive, formatSeats } from '@/components/CarCard'
 import { useApp, calculateDailyPrice, PHONE_NUMBER } from '@/context/AppContext'
 import { Locale } from '@/i18n/config'
+import { getSeoUi } from '@/i18n/seoUi'
 import { GUIDE_ARTICLES, GuideSlug, getGuideCopy } from '@/data/guides'
 import { SEO_LANDINGS, SeoLandingSlug, getLandingCopy } from '@/data/seoLandings'
 
@@ -20,7 +21,7 @@ export const GuideArticleView: React.FC<{
   const { formatPrice, getBookingLink, lang, lp, t } = useApp()
   const article = GUIDE_ARTICLES[slug]
   const copy = getGuideCopy(slug, locale)
-  const isRu = locale === 'ru' || locale === 'uk'
+  const ui = getSeoUi(locale)
 
   const recommendedCars = article.recommendedCarSlugs
     .map((s) => allCars.find((c) => c.slug === s))
@@ -34,11 +35,11 @@ export const GuideArticleView: React.FC<{
           {/* Breadcrumbs */}
           <nav className="flex items-center gap-2 text-xs text-[#86868B] mb-5 flex-wrap">
             <Link href={lp('/')} className="hover:text-[#1D1D1F] transition-colors">
-              {isRu ? 'Главная' : 'Home'}
+              {ui.home}
             </Link>
             <span>/</span>
             <Link href={lp('/guides')} className="hover:text-[#1D1D1F] transition-colors">
-              {isRu ? 'Гид по Грузии' : 'Georgia Travel Guides'}
+              {ui.guidesHub}
             </Link>
             <span>/</span>
             <span className="text-[#1D1D1F] font-semibold">{copy.breadcrumb}</span>
@@ -84,7 +85,7 @@ export const GuideArticleView: React.FC<{
               href="#recommended-cars"
               className="px-3.5 py-1.5 rounded-full bg-[#1D1D1F] text-white text-xs font-bold hover:bg-black transition-colors"
             >
-              🚗 {isRu ? 'Авто на 7 дней (-20%)' : '7-Day Cars (-20%)'}
+              🚗 {ui.cars7dPill}
             </a>
           </div>
         </div>
@@ -107,10 +108,10 @@ export const GuideArticleView: React.FC<{
               <table className="w-full text-left border-collapse text-xs sm:text-sm">
                 <thead>
                   <tr className="bg-[#F5F5F7] text-[#1D1D1F]">
-                    <th className="p-3.5 font-bold">{isRu ? 'Маршрут' : 'Route'}</th>
-                    <th className="p-3.5 font-bold">{isRu ? 'Кому подходит' : 'Best for'}</th>
-                    <th className="p-3.5 font-bold">{isRu ? 'Пробег' : 'Distance'}</th>
-                    <th className="p-3.5 font-bold">{isRu ? 'Рекомендуемое авто' : 'Recommended car'}</th>
+                    <th className="p-3.5 font-bold">{ui.tableRoute}</th>
+                    <th className="p-3.5 font-bold">{ui.tableBestFor}</th>
+                    <th className="p-3.5 font-bold">{ui.tableDistance}</th>
+                    <th className="p-3.5 font-bold">{ui.tableRecommendedCar}</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-black/[0.06] bg-white">
@@ -320,7 +321,7 @@ export const GuideArticleView: React.FC<{
                           {formatPrice(weekPrice)}
                         </span>
                         <span className="text-[11px] text-[#86868B]">
-                          {t.perDay} ({isRu ? 'от 6 дн' : '6–13d'})
+                          {t.perDay} ({ui.periodShort6_13})
                         </span>
                       </div>
                       <div className="grid grid-cols-2 gap-1.5">
@@ -328,7 +329,7 @@ export const GuideArticleView: React.FC<{
                           href={lp(`/cars/${car.slug}`)}
                           className="h-9 rounded-xl bg-[#F5F5F7] hover:bg-[#E5E5EA] text-[#1D1D1F] text-[11px] font-bold flex items-center justify-center transition-colors"
                         >
-                          {isRu ? 'Подробнее' : 'Details'}
+                          {ui.details}
                         </Link>
                         <a
                           href={getBookingLink(car.name, car.priceGel, 'whatsapp', '6-13', car.prices, '7 days Kutaisi Airport')}
@@ -350,7 +351,7 @@ export const GuideArticleView: React.FC<{
                 href={lp('/kutaisi-airport-car-rental')}
                 className="h-11 px-6 rounded-full bg-[#1D1D1F] hover:bg-black text-white text-xs sm:text-sm font-bold inline-flex items-center justify-center transition-colors"
               >
-                {isRu ? 'Смотреть весь автопарк в аэропорту Кутаиси →' : 'View Full Fleet at Kutaisi Airport →'}
+                {ui.viewFullFleetKutaisi}
               </Link>
               <a
                 href={`tel:${PHONE_NUMBER.replace(/\s+/g, '')}`}
@@ -387,7 +388,7 @@ export const GuideArticleView: React.FC<{
         {copy.faqs.length > 0 && (
           <section className="mb-14 pt-8 border-t border-black/[0.06]">
             <h2 className="text-2xl font-extrabold text-[#1D1D1F] tracking-tight mb-5">
-              {isRu ? 'Частые вопросы' : 'Frequently Asked Questions'}
+              {ui.faqHeading}
             </h2>
             <div className="space-y-3">
               {copy.faqs.map((faq, idx) => (
@@ -403,7 +404,7 @@ export const GuideArticleView: React.FC<{
         {/* Internal Links to Commercial Landings */}
         <section className="pt-8 border-t border-black/[0.06]">
           <h2 className="text-lg font-bold text-[#1D1D1F] mb-4">
-            {isRu ? 'Полезные разделы для бронирования' : 'Useful Pages for Planning Your Rental'}
+            {ui.usefulPagesHeading}
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
             {article.relatedLandingSlugs.map((rel) => {

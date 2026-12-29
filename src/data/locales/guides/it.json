@@ -1,0 +1,616 @@
+{
+  "7-day-georgia-road-trip-kutaisi": {
+    "title": "Road Trip di 7 Giorni in Georgia dall’Aeroporto di Kutaisi (KUT) — 4 Itinerari Pronti",
+    "description": "4 itinerari di 7 giorni in Georgia testati sul posto con partenza dall’Aeroporto di Kutaisi (KUT): Tbilisi, cantine del Kakheti, Gudauri e Kazbegi, Svaneti, Batumi, Goderdzi, Vardzia, Borjomi e canyon.",
+    "badge": "🗺️ Guida Road Trip • Partenza dall’Aeroporto di Kutaisi (KUT)",
+    "h1": "Road Trip di 7 Giorni in Georgia dall’Aeroporto di Kutaisi (KUT): 4 Itinerari Collaudati",
+    "subtitle": "Atterri all’Aeroporto Internazionale di Kutaisi (KUT) con Wizz Air o un altro volo internazionale? Ecco 4 itinerari realistici giorno per giorno per 7 giorni in autonomia — da Tbilisi, cantine del Kakheti e Kazbegi fino allo Svaneti selvaggio, Batumi sul Mar Nero e la città rupestre di Vardzia.",
+    "readTime": "7 min di lettura",
+    "breadcrumb": "Road Trip 7 Giorni da Kutaisi",
+    "intro": "L’Aeroporto Internazionale di Kutaisi (KUT) si trova proprio nel punto strategico della Georgia occidentale: puoi raggiungere facilmente il Mar Nero a Batumi, le alte vette del Caucaso nello Svaneti oppure puntare a est verso Tbilisi, Kazbegi e la regione vinicola del Kakheti. Ritirare l’auto a noleggio direttamente fuori dal terminal KUT (offriamo accoglienza 24/7 per tutti i voli diurni e notturni con 0 ₾ di deposito e senza blocco sulla carta di credito) ti permette di scoprire il meglio della Georgia in 7 giorni al tuo ritmo.",
+    "variantsHeading": "I 4 Migliori Itinerari di 7 Giorni dall’Aeroporto di Kutaisi",
+    "variants": [
+      {
+        "id": "classic",
+        "badge": "Itinerario 1 • Ideale per la Prima Volta",
+        "name": "Tbilisi, Cantine del Kakheti, Montagne di Gudauri/Kazbegi e Canyon",
+        "bestFor": "Primo viaggio in Georgia: vita cittadina, valle del vino, alte montagne e canyon in una settimana",
+        "recommendedCar": "Ibrida / Berlina o SUV",
+        "approxKm": "~1.050 km",
+        "days": [
+          {
+            "days": "Giorni 1–2",
+            "title": "Aeroporto di Kutaisi (KUT) → Tbilisi (2 giorni)",
+            "details": "Ritira l’auto fuori dal terminal KUT e percorri l’autostrada fino a Tbilisi (~3–3,5 ore). Trascorri due giorni tra Città Vecchia, bagni sulfurei, ristoranti georgiani, wine bar e vita notturna."
+          },
+          {
+            "days": "Giorno 3",
+            "title": "Regione Vinicola del Kakheti (1 giorno)",
+            "details": "Attraversa la Valle dell’Alazani: Sighnaghi, Telavi, cantine familiari e boutique, vigneti panoramici e wine resort. Consiglio: aggiungi gratuitamente (0 ₾) un 2° conducente al contratto di noleggio."
+          },
+          {
+            "days": "Giorni 4–5",
+            "title": "Gudauri e Kazbegi / Stepantsminda (2 giorni)",
+            "details": "Percorri l’iconica Strada Militare Georgiana: Fortezza di Ananuri, Bacino di Zhinvali, Monumento dell’Amicizia, stazione sciistica di Gudauri (in inverno) e Chiesa della Trinità di Gergeti ai piedi del Monte Kazbek."
+          },
+          {
+            "days": "Giorno 6",
+            "title": "Canyon di Martvili, Canyon di Okatse, Grotta di Prometeo e Tskaltubo (1 giorno)",
+            "details": "Torna verso ovest per le acque turchesi del Canyon di Martvili (giro in barca), la spettacolare passerella sospesa del Canyon di Okatse, la Grotta di Prometeo e i celebri sanatori sovietici abbandonati di Tskaltubo."
+          },
+          {
+            "days": "Giorno 7",
+            "title": "Rientro Rilassato all’Aeroporto di Kutaisi (KUT)",
+            "details": "Solo 20–30 minuti di guida da Tskaltubo/Kutaisi direttamente alle partenze KUT — zero stress prima del volo."
+          }
+        ]
+      },
+      {
+        "id": "svaneti",
+        "badge": "Itinerario 2 • Avventura nell’Alto Caucaso",
+        "name": "Svaneti (Mestia), Canyon e Tbilisi",
+        "bestFor": "Amanti della montagna, escursionisti e fotografi in cerca di scenari alpini spettacolari",
+        "recommendedCar": "SUV 4x4 / AWD",
+        "approxKm": "~1.150 km",
+        "days": [
+          {
+            "days": "Giorni 1–3",
+            "title": "Aeroporto di Kutaisi (KUT) → Svaneti / Mestia (3 giorni)",
+            "details": "Panoramica salita tra le montagne oltre la Diga di Enguri verso l’Alto Svaneti (~4,5 ore). Tre giorni tra torri medievali svan, funivie di Hatsvali e Tetnuldi, Ghiacciaio Chalaadi e Ushguli."
+          },
+          {
+            "days": "Giorno 4",
+            "title": "Canyon di Martvili, Canyon di Okatse e Grotta di Prometeo (1 giorno)",
+            "details": "Scendi dalle montagne direttamente verso i migliori canyon e grotte della Georgia occidentale — tutti comodamente raggruppati lungo il tuo percorso."
+          },
+          {
+            "days": "Giorni 5–7",
+            "title": "Tbilisi (2–3 giorni) → Volo di ritorno da Kutaisi o Tbilisi",
+            "details": "Concludi con 2–3 giorni a Tbilisi (cucina, Città Vecchia, Mtskheta). Riparti da Tbilisi? Approfitta della riconsegna gratuita di sola andata (0 ₾ se concordata in anticipo)."
+          }
+        ]
+      },
+      {
+        "id": "batumi-goderdzi",
+        "badge": "Itinerario 3 • Mare + Passo Alpino + Capitale",
+        "name": "Batumi, Passo Goderdzi, Akhaltsikhe e Tbilisi",
+        "bestFor": "Chi desidera spiagge sul Mar Nero, montagne dell’Adjara e fortezze storiche",
+        "recommendedCar": "SUV 4x4 / AWD",
+        "approxKm": "~1.000 km",
+        "seasonNote": "Nota stagionale: la strada del Passo Goderdzi verso Akhaltsikhe si percorre al meglio in 4x4 da maggio a novembre. In inverno, le forti nevicate possono chiudere il valico (mentre il comprensorio sciistico di Goderdzi resta accessibile dal lato di Batumi).",
+        "days": [
+          {
+            "days": "Giorni 1–2",
+            "title": "Aeroporto di Kutaisi (KUT) → Batumi (2 giorni)",
+            "details": "Appena 2–2,5 ore fino alla costa del Mar Nero. Boulevard di Batumi, Giardino Botanico, Cascata di Makhuntseti e autentico khachapuri agiariano."
+          },
+          {
+            "days": "Giorni 3–4",
+            "title": "Montagne dell’Adjara e Goderdzi Resort (2 giorni)",
+            "details": "Sali nell’Adjara alpina: foreste di pini, creste panoramiche, Lago Verde (in estate) o sci e snowboard senza folla (in inverno)."
+          },
+          {
+            "days": "Giorno 5",
+            "title": "Akhaltsikhe e Fortezza di Rabati (1 giorno)",
+            "details": "Entra nella storica regione di Samtskhe-Javakheti per esplorare l’imponente Castello medievale di Rabati (con deviazione facoltativa al monastero rupestre di Vardzia)."
+          },
+          {
+            "days": "Giorni 6–7",
+            "title": "Tbilisi (1–2 giorni) → Rientro all’Aeroporto di Kutaisi (KUT)",
+            "details": "Trascorri gli ultimi 1–2 giorni a Tbilisi prima di un comodo rientro in autostrada verso l’Aeroporto di Kutaisi."
+          }
+        ]
+      },
+      {
+        "id": "grand-ring",
+        "badge": "Itinerario 4 • Grande Anello Culturale",
+        "name": "Kazbegi, Gudauri, Tbilisi, Vardzia, Akhaltsikhe e Borjomi",
+        "bestFor": "Appassionati di storia, valli panoramiche e sorgenti termali",
+        "recommendedCar": "SUV o Ibrida a Bassi Consumi",
+        "approxKm": "~1.100 km",
+        "days": [
+          {
+            "days": "Giorni 1–2",
+            "title": "Aeroporto di Kutaisi (KUT) → Gudauri e Kazbegi (2 giorni)",
+            "details": "Dirigiti subito verso il Grande Caucaso lungo la Strada Militare Georgiana: Fortezza di Ananuri, Passo della Croce, Gudauri e viste sul Monte Kazbek."
+          },
+          {
+            "days": "Giorni 3–4",
+            "title": "Tbilisi e Mtskheta (2 giorni)",
+            "details": "Sosta al Monastero di Jvari (patrimonio UNESCO) e all’antica Mtskheta prima di due giornate piene a Tbilisi."
+          },
+          {
+            "days": "Giorno 5",
+            "title": "Monastero Rupestre di Vardzia e Akhaltsikhe (1 giorno)",
+            "details": "Scendi a sud lungo la spettacolare gola del fiume Kura fino alla città rupestre del XII secolo di Vardzia, pernottando vicino alla Fortezza di Rabati ad Akhaltsikhe."
+          },
+          {
+            "days": "Giorno 6",
+            "title": "Parco Minerale di Borjomi (1 giorno)",
+            "details": "Rilassati tra i pini di Borjomi: assaggia l’acqua minerale naturale alla fonte e immergiti nelle piscine sulfuree all’aperto nel bosco."
+          },
+          {
+            "days": "Giorno 7",
+            "title": "Borjomi → Aeroporto di Kutaisi (KUT)",
+            "details": "Un tragitto scorrevole di 2,5 ore fino al terminal dell’Aeroporto di Kutaisi per una riconsegna rapida in 10 minuti."
+          }
+        ]
+      }
+    ],
+    "comparisonHeading": "Quale Itinerario di 7 Giorni Scegliere?",
+    "tipsHeading": "Consigli Pratici per Iniziare il Road Trip dall’Aeroporto di Kutaisi (KUT)",
+    "tips": [
+      {
+        "icon": "✈️",
+        "title": "Arrivi Notturni Wizz Air Coperti 24/7",
+        "text": "Molti voli da Polonia, Germania, Italia, Francia, Austria e Abu Dhabi atterrano a KUT tra le 2 e le 4 del mattino. Monitoriamo il tuo volo e consegniamo l’auto proprio fuori dal terminal 24/7."
+      },
+      {
+        "icon": "💳",
+        "title": "0 ₾ Deposito e Sconto Settimanale Automatico -20%",
+        "text": "I noleggi di 6–13 giorni ottengono automaticamente circa il 20% di sconto. La prenotazione anticipata è gratuita con 0 ₾ di anticipo e nessun blocco sulla carta di credito."
+      },
+      {
+        "icon": "⇄",
+        "title": "Riparti da Tbilisi o Batumi?",
+        "text": "Non serve tornare fino a Kutaisi: la riconsegna di sola andata a Tbilisi o Batumi costa 0 ₾ se concordata al momento della prenotazione."
+      },
+      {
+        "icon": "⛽",
+        "title": "Risparmia sul Carburante + 2° Conducente Gratuito",
+        "text": "Per gli itinerari asfaltati (Itinerari 1 e 4), un’ibrida consuma appena 4,5–6L/100km. Aggiungere un secondo conducente è completamente gratuito (0 ₾)."
+      }
+    ],
+    "carsHeading": "Auto Consigliate per un Viaggio di 7 Giorni dall’Aeroporto di Kutaisi",
+    "carsSubtitle": "Le tariffe qui sotto includono già lo sconto per 6–13 giorni. 0 ₾ di deposito, assicurazione completa CDW + TPL e chilometraggio illimitato inclusi.",
+    "faqs": [
+      {
+        "q": "Quanto dura il tragitto in auto dall’Aeroporto di Kutaisi (KUT) a Tbilisi, Batumi e Svaneti?",
+        "a": "Batumi dista circa 2–2,5 ore, Tbilisi circa 3–3,5 ore in autostrada e Mestia (Svaneti) circa 4,5–5 ore. Il Canyon di Martvili, il Canyon di Okatse e la Grotta di Prometeo sono a soli 30–50 minuti dall’Aeroporto di Kutaisi."
+      },
+      {
+        "q": "Serve un SUV 4x4 per un road trip di 7 giorni in Georgia da Kutaisi?",
+        "a": "Per l’Itinerario 1 (Tbilisi, Kakheti, Kazbegi, canyon) e l’Itinerario 4 in estate, una berlina o un’ibrida è ottima. Per lo Svaneti (Itinerario 2), il Passo Goderdzi (Itinerario 3) o i viaggi invernali a Gudauri, consigliamo un SUV AWD / 4x4."
+      },
+      {
+        "q": "Posso ritirare all’Aeroporto di Kutaisi e riconsegnare a Tbilisi o Batumi?",
+        "a": "Sì! Il noleggio auto di sola andata tra l’Aeroporto di Kutaisi (KUT), Tbilisi e Batumi costa 0 ₾ se concordato durante la prenotazione."
+      }
+    ]
+  },
+  "rent-car-georgia-without-credit-card": {
+    "title": "Come Noleggiare un’Auto in Georgia Senza Carta di Credito né Deposito (Guida 2026)",
+    "description": "Guida completa per noleggiare un’auto in Georgia con 0 ₾ di deposito e senza carta di credito. Paga in contanti, carta di debito o bonifico al ritiro a Kutaisi, Tbilisi e Batumi.",
+    "badge": "💳 Guida Zero Deposito • Nessuna Carta di Credito Richiesta",
+    "h1": "Come Noleggiare un’Auto in Georgia Senza Carta di Credito né Deposito",
+    "subtitle": "Non hai una carta di credito — o non vuoi €500–€1.500 congelati sul tuo conto per settimane? Ecco come prenotare in sicurezza un’auto in Georgia in anticipo con 0 ₾ di deposito, zero anticipo e assicurazione completa CDW + TPL.",
+    "readTime": "6 min di lettura",
+    "breadcrumb": "Noleggio Senza Carta di Credito",
+    "intro": "Molti viaggiatori in arrivo a Tbilisi, all’Aeroporto di Kutaisi (KUT) o a Batumi restano sorpresi quando i desk delle agenzie internazionali rifiutano le carte di debito o cercano di bloccare €800–€1.500 come deposito cauzionale. La buona notizia: in Georgia non serve una carta di credito per noleggiare un’auto affidabile e completamente assicurata. Flotte locali affidabili come VASILII RENT offrono 0 ₾ di deposito, prenotazione anticipata gratuita con 0 ₾ di anticipo e pagamento flessibile in contanti (GEL, USD, EUR), carta di debito o bonifico bancario quando ritiri le chiavi.",
+    "comparisonHeading": "Catene Internazionali vs. Noleggio Locale a Zero Deposito in Georgia",
+    "comparisonTable": {
+      "headers": [
+        "Condizione di Noleggio",
+        "Catene Internazionali (Aeroporti)",
+        "VASILII RENT (Flotta Locale Georgia)"
+      ],
+      "rows": [
+        [
+          "Deposito cauzionale",
+          "€500–€1.500 bloccati su carta di credito",
+          "0 ₾ sulla maggior parte delle auto (nessun blocco)"
+        ],
+        [
+          "Carta di credito richiesta?",
+          "Obbligatoria (le carte di debito spesso vengono rifiutate)",
+          "No — paga in contanti, carta di debito o bonifico"
+        ],
+        [
+          "Anticipo e cancellazione",
+          "Pagamento anticipato o penali di cancellazione",
+          "0 ₾ anticipo • Cancellazione gratuita"
+        ],
+        [
+          "Assicurazione (CDW + TPL)",
+          "Base con franchigia alta; +€25–40/giorno al banco",
+          "CDW + TPL completa inclusa (franchigia 0 ₾ con 2+ anni di patente)"
+        ],
+        [
+          "Secondo conducente",
+          "€5–€10 al giorno extra",
+          "Gratuito nel contratto (0 ₾)"
+        ],
+        [
+          "Riconsegna sola andata (KUT / TBS / BUS)",
+          "Supplemento $80–$150",
+          "Gratuita (0 ₾) se concordata in anticipo"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "why-chains-require-credit-card",
+        "badge": "Passo 1 • Conosci l’Inghippo",
+        "heading": "Perché le Catene Aeroportuali Chiedono la Carta di Credito (e Rifiutano le Carte di Debito)",
+        "paragraphs": [
+          "I franchising globali (Hertz, Sixt, Avis, Enterprise, Europcar) si affidano a pre-autorizzazioni automatiche su carta di credito per congelare €500–€1.500 contro possibili graffi, multe o differenze di carburante. Anche se la tua carta di debito ha fondi sufficienti, molti sportelli la rifiutano all’arrivo — lasciando i viaggiatori bloccati alle 3:00 di notte dopo un volo Wizz Air.",
+          "Peggio ancora, dopo aver restituito l’auto in perfette condizioni, le banche impiegano spesso dai 14 ai 30 giorni per sbloccare il deposito trattenuto."
+        ],
+        "callout": "Se prenoti tramite un aggregatore globale, leggi sempre le note in piccolo sotto \"Pagamento e Deposito\": una tariffa civetta di €18/giorno nasconde spesso un blocco di €1.000 su carta di credito o un’assicurazione obbligatoria al banco da €30/giorno."
+      },
+      {
+        "id": "how-to-book-step-by-step",
+        "badge": "Passo 2 • 4 Semplici Mosse",
+        "heading": "Come Prenotare un’Auto a Zero Deposito in Georgia Prima del Viaggio",
+        "paragraphs": [
+          "Prenotare direttamente con un noleggio locale trasparente richiede 2 minuti e zero pagamenti anticipati:"
+        ],
+        "bullets": [
+          "1. Scegli categoria e durata: opta per un’ibrida economica per Tbilisi/Kakheti, un SUV 4x4 per Svaneti/Kazbegi o un minivan 7 posti per le famiglie. I noleggi di 6–13 giorni risparmiano automaticamente ~20%, quelli di 14–29 giorni ~30%.",
+          "2. Prenota gratis su WhatsApp o Telegram: invia le date di arrivo/partenza, il luogo di ritiro (Aeroporto di Kutaisi KUT, Tbilisi TBS o Batumi BUS) e il numero del volo. Non servono dati di carta di credito né anticipo.",
+          "3. Incontro e controllo all’arrivo (24/7 all’Aeroporto di Kutaisi): controlla l’auto insieme al nostro responsabile, verifica l’assicurazione completa CDW + TPL e firma un contratto chiaro.",
+          "4. Paga al ritiro come preferisci: contanti (GEL, USD o EUR), carta di debito, carta di credito o bonifico bancario — con 0 ₾ di deposito."
+        ]
+      },
+      {
+        "id": "documents-and-requirements",
+        "badge": "Passo 3 • Documenti",
+        "heading": "Quali Documenti Servono al Posto della Carta di Credito?",
+        "paragraphs": [
+          "Senza il blocco sulla carta di credito, la burocrazia è semplice e veloce (circa 10 minuti alla consegna):"
+        ],
+        "bullets": [
+          "Patente di guida fisica originale (obbligatoria in Georgia per i conducenti stranieri — copie digitali o foto sul telefono non sono accettate dalla polizia georgiana).",
+          "Passaporto valido.",
+          "Età minima del conducente: 21 anni. Esperienza di guida da 0 anni (i conducenti con 2+ anni di patente hanno franchigia assicurativa 0 ₾; sotto i 2 anni si applica una franchigia trasparente del 3–5%)."
+        ],
+        "callout": "Le patenti scritte in caratteri latini (UE, Regno Unito, USA, Canada, Australia, EAU, Israele, CSI con traslitterazione latina) sono valide in Georgia senza Patente Internazionale. Se la tua patente non usa caratteri latini, porta anche il Permesso Internazionale di Guida insieme all’originale."
+      },
+      {
+        "id": "red-flags",
+        "badge": "Passo 4 • Viaggia Sicuro",
+        "heading": "4 Cose da Controllare Prima di Prenotare Qualsiasi Auto \"Senza Deposito\" in Georgia",
+        "bullets": [
+          "L’assicurazione completa CDW + TPL è davvero inclusa? Alcuni privati propongono \"zero deposito\" ma senza copertura kasko — il che significa che paghi di tasca tua ogni eventuale danno.",
+          "Il chilometraggio è davvero illimitato? Un road trip di 7 giorni in Georgia copre facilmente 1.000–1.300 km.",
+          "Esiste una garanzia di auto sostitutiva 24/7? Se capita un problema tecnico a Kazbegi o Batumi, una flotta vera ti fornisce un’auto sostitutiva così il viaggio prosegue.",
+          "I costi di consegna in aeroporto sono trasparenti? All’Aeroporto di Kutaisi (KUT) la consegna avviene direttamente al terminal 24/7; a Tbilisi il ritiro in sede è gratuito e la consegna all’aeroporto TBS ha una tariffa fissa di 30 ₾ di giorno / 50 ₾ di notte."
+        ]
+      }
+    ],
+    "tipsHeading": "Perché i Viaggiatori Stranieri Prenotano Direttamente Con VASILII RENT",
+    "tips": [
+      {
+        "icon": "🚫",
+        "title": "0 ₾ Deposito e 0 ₾ Anticipo",
+        "text": "Blocca la tua auto 1–3 mesi prima del viaggio senza inserire alcuna carta di credito. Cancellazione gratuita se il tuo volo cambia."
+      },
+      {
+        "icon": "🛡️",
+        "title": "Assicurazione Completa CDW + TPL Inclusa",
+        "text": "Copertura trasparente con franchigia 0 ₾ per conducenti con 2+ anni di esperienza — niente pressioni commerciali al banco."
+      },
+      {
+        "icon": "⇄",
+        "title": "Sola Andata Gratuita tra Città (0 ₾)",
+        "text": "Ritira all’Aeroporto di Kutaisi (KUT) e riconsegna a Tbilisi o Batumi (o viceversa) senza alcun supplemento interurbano se concordato prima."
+      },
+      {
+        "icon": "⏱️",
+        "title": "Estensione +1 Ora Gratis e 2° Conducente",
+        "text": "La prima ora extra è gratuita se avvisi il tuo responsabile e aggiungere un secondo guidatore al contratto costa 0 ₾."
+      }
+    ],
+    "carsHeading": "Auto Senza Deposito Più Richieste per Prenotazioni Anticipate",
+    "carsSubtitle": "Prezzi mostrati con la tariffa 6–13 giorni (-20%). 0 ₾ deposito, nessuna carta di credito richiesta, paghi solo al ritiro.",
+    "faqs": [
+      {
+        "q": "Posso noleggiare un’auto in Georgia solo con carta di debito o contanti?",
+        "a": "Sì! Con VASILII RENT non ti serve una carta di credito. Puoi pagare al ritiro in contanti (GEL, USD o EUR), con carta di debito o tramite bonifico bancario."
+      },
+      {
+        "q": "Come fa un autonoleggio in Georgia a offrire 0 ₾ di deposito senza costi nascosti?",
+        "a": "Tutti i nostri veicoli dispongono di assicurazione completa CDW + TPL e controlliamo ogni auto in modo trasparente insieme a te al ritiro e alla riconsegna. Poiché gestiamo la nostra flotta locale a Batumi, Tbilisi e Aeroporto di Kutaisi senza commissioni di intermediari, non abbiamo bisogno di congelare €1.000 sulla tua carta."
+      },
+      {
+        "q": "Devo pagare qualcosa online per prenotare l’auto in anticipo?",
+        "a": "No — la prenotazione anticipata è gratuita al 100% con 0 ₾ di anticipo e 0 ₾ di penale di cancellazione. Paghi solo quando incontri il nostro responsabile e controlli il veicolo."
+      },
+      {
+        "q": "Posso ritirare un’auto senza deposito all’Aeroporto di Kutaisi o Tbilisi di notte?",
+        "a": "Sì, operiamo 24/7 per tutti i voli, compresi gli arrivi notturni Wizz Air all’Aeroporto Internazionale di Kutaisi (KUT) e all’Aeroporto Internazionale di Tbilisi (TBS)."
+      }
+    ]
+  },
+  "best-natural-qvevri-wineries-georgia": {
+    "title": "Migliori Cantine Naturali in Qvevri e Wine Bar in Georgia: Guida Self-Drive (Kakheti, Imereti, Tbilisi e Batumi)",
+    "description": "Guida selezionata alle autentiche cantine naturali in qvevri senza chimica in Georgia (Archil Guniava, Pheasant’s Tears, Okro’s, Nika, Iago’s), chateau panoramici e i migliori wine bar a Tbilisi e Batumi (MIDI, DADI, 8000 Vintages).",
+    "badge": "🍷 Wine Road Trip • Cantine Naturali in Qvevri + Bar a Tbilisi e Batumi",
+    "h1": "Migliori Cantine Naturali in Qvevri e Wine Bar in Georgia: Guida in Auto",
+    "subtitle": "Evita gli stabilimenti da pullman turistico e il vino \"fatto in casa\" in taniche di plastica. Ecco la nostra lista locale di stimati vignaioli naturali in qvevri tra Imereti, Kartli e Kakheti, tenute panoramiche e i migliori wine bar di Batumi e Tbilisi.",
+    "readTime": "8 min di lettura",
+    "breadcrumb": "Cantine Naturali e Wine Bar",
+    "intro": "L’autentico vino naturale georgiano è un altro pianeta rispetto al vino in bottiglia di plastica venduto lungo la strada o alle grandi produzioni industriali. I migliori artigiani (molti membri della Natural Wine Association della Georgia — NWA) coltivano vigne biologiche, fermentano con lieviti indigeni in qvevri di terracotta interrati senza additivi chimici e producono vini ambrati e rossi serviti nei migliori ristoranti del mondo. Poiché queste cantine familiari (marani) si trovano in villaggi rurali tra Imereti, Kartli e Kakheti, avere la propria auto a noleggio — più un 2° conducente gratuito (0 ₾) — è il modo migliore per scoprirle.",
+    "comparisonHeading": "Quale Esperienza Enologica Georgiana Fa per il Tuo Viaggio?",
+    "comparisonTable": {
+      "headers": [
+        "Formato",
+        "Atmosfera e Stile di Vino",
+        "Prenotazione e Logistica"
+      ],
+      "rows": [
+        [
+          "Cantine Naturali in Qvevri (Marani)",
+          "Per amanti del vino: vini in qvevri non filtrati e senza chimica, vitigni autoctoni rari, incontro diretto col vignaiolo",
+          "Prenota 2–3 giorni prima; i villaggi rurali richiedono un’auto"
+        ],
+        [
+          "Chateau e Tenute Panoramiche",
+          "Parchi storici, wine SPA, ristoranti tra i vigneti, degustazioni curate e fotografia",
+          "Spesso accessibili anche senza prenotazione; strade asfaltate in tutto il Kakheti"
+        ],
+        [
+          "Wine Bar (Tbilisi e Batumi)",
+          "Degusta 10–15 micro-produttori introvabili in una sola sera senza guidare",
+          "Posizioni centrali — parcheggia in hotel e muoviti a piedi"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "imereti-kartli-natural",
+        "badge": "Regione 1 • Lungo la Strada dall’Aeroporto di Kutaisi a Tbilisi",
+        "heading": "Cantine Naturali in Qvevri in Imereti e Kartli",
+        "paragraphs": [
+          "Atterri all’Aeroporto Internazionale di Kutaisi (KUT) e guidi verso Tbilisi? Non aspettare il Kakheti: Imereti e Kartli ospitano leggendari vignaioli naturali che creano vini in qvevri più freschi e snelli:"
+        ],
+        "bullets": [
+          "Archil Guniava Wine Cellar (villaggio di Kvaliti, Zestaponi — ~45 min dall’Aeroporto di Kutaisi): leggendaria cantina di famiglia centenaria e membro NWA che produce vitigni imereziani puri (Tsitska, Tsolikouri, Krakhuna, Otskhanuri Sapere, Mgaloblishvili) a zero chimica.",
+          "Baia’s Wine (villaggio di Obcha, Baghdati — ~40 min da Kutaisi): celebre cantina biologica familiare guidata dalle sorelle Abuladze (Forbes 30 Under 30), con vibranti vini imereziani in qvevri e calorosa ospitalità.",
+          "Freya’s Marani / Ének Peterson (Persati, Baghdati — ~40 min da Kutaisi): micro-cantina cult fondata dal vignaiolo americano Ének Peterson (originario del Massachusetts ed ex direttore di Vino Underground a Tbilisi). Piccolissimi lotti in qvevri di Tsolikouri, Krakhuna, Tsitska e Aladasturi — zero chimica, zero solfiti, non filtrati e imbottigliati in vetro recuperato.",
+          "Nikoladze Winery / Nikoladzeebis Marani — Ramaz Nikoladze (Nakhshirgele — ~20 min da Kutaisi): uno dei padri fondatori della rinascita del vino naturale georgiano, celebre per i suoi puri Tsitska e Tsolikouri in qvevri.",
+          "Iago’s Wine / Iago Bitarishvili (Chardakhi, Kartli — 30 min da Tbilisi): la prima cantina biologica certificata della Georgia, famosa in tutto il mondo per il suo Chinuri secco in qvevri."
+        ],
+        "callout": "Queste sono cantine familiari attive, non sale degustazione sempre aperte al passaggio. Scrivi o chiama sempre con 2–3 giorni di anticipo per prenotare una degustazione."
+      },
+      {
+        "id": "kakheti-natural",
+        "badge": "Regione 2 • Terra del Vino del Kakheti",
+        "heading": "Migliori Cantine Naturali in Qvevri nel Kakheti",
+        "paragraphs": [
+          "Il Kakheti è il cuore dei vini ambrati (orange wine) profondi e strutturati da lunga macerazione sulle bucce e dei Saperavi corposi affinati in qvevri interrati:"
+        ],
+        "bullets": [
+          "Pheasant’s Tears (Sighnaghi): pionieri della rinascita del qvevri naturale in Georgia (John Wurdeman e Gela Patalishvili), al lavoro con rari vitigni autoctoni e zero additivi, oltre a un eccellente ristorante farm-to-table a Sighnaghi.",
+          "Okro’s Wines (Sighnaghi): vini naturali secchi in qvevri biodinamici e senza compromessi (Rkatsiteli, Mtsvane, pet-nat naturali) con terrazza panoramica sulla Valle dell’Alazani.",
+          "Nika Winery / Nika Bakhia (Napareuli): artigiano fieramente indipendente che firma vini in qvevri non chiarificati, non filtrati e senza solfiti in un’intima cantina di villaggio.",
+          "Dakishvili Family Vineyards / Vita Vinea (Shalauri, vicino a Telavi): venerata dinastia vinicola che produce vini in qvevri puliti e longevi, molto apprezzati dai sommelier europei.",
+          "Shalauri Wine Cellar (Shalauri, Telavi): piccolo marani familiare di riferimento dedicato a vini ambrati del Kakheti puri e senza additivi.",
+          "Alapiani Winery (Kakheti) e TEMI Community Winery (Gremi, vicino a Kvareli): stimati produttori biologici che offrono autentico artigianato in qvevri e visite memorabili."
+        ]
+      },
+      {
+        "id": "scenic-chateaus",
+        "badge": "Alternativa • Tenute e Chateau Panoramici",
+        "heading": "Cantine e Chateau Panoramici Popolari nel Kakheti",
+        "paragraphs": [
+          "Cerchi architetture maestose, giardini curati, wine SPA e degustazioni accessibili anche senza appuntamento con grandi panorami?"
+        ],
+        "bullets": [
+          "Tsinandali Estate: storico palazzo ottocentesco dei Chavchavadze con parco, la più antica enoteca della Georgia e l’hotel di design Radisson Collection all’interno della tenuta.",
+          "Shumi Winery (Tsinandali): giardini curati, un museo con oltre 400 varietà di viti, ristorante e degustazioni comode senza prenotazione.",
+          "Winery Khareba (Tunnel di Kvareli): spettacolare galleria di 7,7 km scavata nella roccia del Caucaso — scala commerciale, ma tappa indimenticabile.",
+          "Vazisubani Estate e Mosmieri (Kisiskevi): eleganti tenute vinicole moderne con ristoranti panoramici tra i filari.",
+          "Schuchmann Wines Chateau & SPA e Chateau Mere (vicino a Telavi): la classica formula \"cantina + boutique hotel + wine SPA + vista sul Caucaso\"."
+        ]
+      },
+      {
+        "id": "wine-bars-batumi-tbilisi",
+        "badge": "Serate in Città • Batumi e Tbilisi",
+        "heading": "Migliori Wine Bar a Batumi e Tbilisi: Naturale Puro vs. Classici Eleganti",
+        "paragraphs": [
+          "Vuoi assaggiare bottiglie naturali rare senza dover guidare, o trascorrere una serata elegante in città?"
+        ],
+        "bullets": [
+          "MIDI Wine Bar & Shop (Batumi, 19 Konstantine Gamsakhurdia St) — il punto di riferimento a Batumi per autentici vini georgiani naturali, artigianali e in qvevri di piccoli produttori indipendenti, accompagnati da sfizi accoglienti.",
+          "DADI Wine Bar & Shop (Tbilisi, 4 Shalva Dadiani St, vicino a Piazza della Libertà) — iconico wine bar naturale e biodinamico di Tbilisi fondato da Alexander Novikov, con una carta affilatissima di piccoli artigiani del qvevri.",
+          "Vino Underground (Tbilisi, 15 Galaktion Tabidze St) — il primissimo wine bar dedicato al vino naturale in Georgia (aperto nel 2012 da vignaioli pionieri).",
+          "g.Vino (Tbilisi, Erekle II St) — romantico wine bar naturale nella Città Vecchia con percorsi di degustazione di vini ambrati e tapas georgiane moderne.",
+          "8000 Vintages (Tbilisi e Batumi, Gogebashvili St) — ideale se cerchi un ambiente raffinato e curato con una vasta selezione curata da sommelier tra etichette georgiane famose e boutique."
+        ],
+        "callout": "Consiglio di guida: la Georgia ha leggi severe sulla guida in stato di ebbrezza (limite 0,3‰, multe pesanti e ritiro della patente). Pernotta in un wine hotel nel Kakheti oppure sfrutta il 2° conducente gratuito di VASILII RENT (0 ₾ nel contratto)."
+      }
+    ],
+    "tipsHeading": "Consigli per Organizzare un Wine Road Trip in Georgia",
+    "tips": [
+      {
+        "icon": "👥",
+        "title": "Secondo Conducente Gratuito (0 ₾)",
+        "text": "Aggiungi un secondo guidatore al contratto VASILII RENT a 0 ₾ per alternarvi in sicurezza tra una degustazione e l’altra."
+      },
+      {
+        "icon": "📅",
+        "title": "Prenota i Marani Familiari 2–3 Giorni Prima",
+        "text": "Archil Guniava, Nika, Shalauri, Dakishvili e Iago’s accolgono i visitatori su appuntamento via WhatsApp o social."
+      },
+      {
+        "icon": "🚗",
+        "title": "Strade Asfaltate — Ideale una Ibrida o Berlina",
+        "text": "Tutti i principali poli vinicoli di Kakheti, Kartli e Imereti sono collegati da strade asfaltate: un’ibrida parca nei consumi mantiene bassi i costi di viaggio."
+      },
+      {
+        "icon": "⇄",
+        "title": "Itinerario del Vino Sola Andata Senza Pensieri (0 ₾)",
+        "text": "Ritira all’Aeroporto di Kutaisi, visita l’Imereti (Archil Guniava / Baia’s), prosegui verso Tbilisi e il Kakheti e riconsegna a Tbilisi a 0 ₾."
+      }
+    ],
+    "carsHeading": "Auto Confortevoli per un Wine Road Trip in Georgia",
+    "carsSubtitle": "Prezzi mostrati con lo sconto per 6–13 giorni (-20%). 0 ₾ deposito, 2° conducente gratuito, chilometraggio illimitato.",
+    "faqs": [
+      {
+        "q": "Cosa distingue l’autentico vino naturale georgiano in qvevri dal vino \"fatto in casa\" venduto su strada?",
+        "a": "Il vero vino naturale in qvevri utilizza uve biologiche, lieviti indigeni e una rigorosa igiene di cantina in anfore di terracotta interrate senza additivi chimici né zuccheri aggiunti. Cerca i produttori aderenti alla Natural Wine Association (NWA)."
+      },
+      {
+        "q": "Serve un SUV 4x4 per visitare le cantine in Kakheti o Imereti?",
+        "a": "No — le strade principali verso Sighnaghi, Tsinandali, Telavi, Kvareli, Napareuli, Kvaliti e Obcha sono asfaltate. Una comoda berlina, ibrida o crossover è ideale."
+      },
+      {
+        "q": "Dove posso bere vino naturale georgiano a Batumi e Tbilisi senza guidare fuori città?",
+        "a": "A Batumi vai al MIDI Wine Bar & Shop (19 Gamsakhurdia St). A Tbilisi visita il DADI Wine Bar (4 Dadiani St), Vino Underground o g.Vino. Per un ambiente elegante con un’ampia scelta di vini georgiani popolari, scegli 8000 Vintages (sia a Tbilisi che a Batumi)."
+      }
+    ]
+  },
+  "things-to-do-batumi-winter": {
+    "title": "Cosa Fare a Batumi in Inverno: Sci a Goderdzi, Paragraph SPA, Mtirala, Bagni in Montagna e Wine Bar",
+    "description": "Le migliori esperienze invernali a Batumi e in Adjara in auto: sci e motoslitte a Goderdzi (2–2,5 ore), Ambassadori Goderdzi, Paragraph Shekvetili, Parco Nazionale Mtirala, Giardino Botanico, banya con vasca calda vista tramonto sul mare, 360 Sky Bar, Panorama e wine bar MIDI.",
+    "badge": "❄️ Guida Invernale • Batumi e l’Adjara Montana in Auto",
+    "h1": "Cosa Fare a Batumi in Inverno: Dalla Neve di Goderdzi e Banya in Montagna a Vista Mare e SPA",
+    "subtitle": "L’inverno a Batumi unisce il sole mite del Mar Nero (+10/+15 °C nelle giornate limpide) a neve alpina profonda a sole 2–2,5 ore di auto in montagna. Ecco la nostra guida locale alle migliori esperienze invernali a Batumi e dintorni in auto.",
+    "readTime": "7 min di lettura",
+    "breadcrumb": "Batumi in Inverno",
+    "intro": "Quasi tutti pensano a Batumi solo come meta balneare estiva — ed è proprio per questo che l’inverno è il segreto meglio custodito della Georgia. In un solo weekend puoi sciare e andare in motoslitta nella neve di Goderdzi, immergerti in una tinozza riscaldata a legna davanti al tramonto sul Mar Nero, camminare nella foresta sempreverde del Parco Nazionale Mtirala e nel Giardino Botanico, e rilassarti con vino naturale in qvevri o cocktail panoramici sullo skyline. Avere un’auto a noleggio ti apre tutte queste mete tra 20 minuti e 2,5 ore dalla città.",
+    "comparisonHeading": "Migliori Escursioni e Attività Invernali da Batumi",
+    "comparisonTable": {
+      "headers": [
+        "Attività / Destinazione",
+        "Tempo d’Auto da Batumi",
+        "Auto Consigliata"
+      ],
+      "rows": [
+        [
+          "Comprensorio Sciistico di Goderdzi (neve, sci, motoslitte, après-ski)",
+          "2–2,5 ore",
+          "SUV 4x4 / AWD con gomme invernali"
+        ],
+        [
+          "Paragraph Resort & Spa (Shekvetili)",
+          "45–50 minuti",
+          "Qualsiasi berlina, ibrida o SUV"
+        ],
+        [
+          "Parco Nazionale Mtirala e Giardino Botanico di Batumi",
+          "20–45 minuti",
+          "Qualsiasi auto o crossover"
+        ],
+        [
+          "Banya in montagna con tinozza a legna, vasca ghiacciata e BBQ",
+          "20–40 minuti",
+          "Crossover / SUV AWD"
+        ],
+        [
+          "Moto da cross (enduro), buggy e jeep tour off-road",
+          "25–45 min fino alla base",
+          "Arrivi alla base con qualsiasi auto; poi usi i mezzi guidati"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "goderdzi-ski-snow",
+        "badge": "Neve e Sci • 2–2,5 Ore da Batumi",
+        "heading": "Goderdzi Ski Resort: Neve Vera, Sci, Motoslitte e Après-Ski",
+        "paragraphs": [
+          "Vuoi neve alpina vera senza attraversare tutto il paese fino a Gudauri? A sole 2–2,5 ore verso l’entroterra da Batumi si trova il Goderdzi Ski Resort (oltre 2.000 m di quota), famoso per una delle nevi polverose più abbondanti di tutta la Georgia."
+        ],
+        "bullets": [
+          "Sci e snowboard su piste ampie e poco affollate, con code minime agli impianti.",
+          "Escursioni in motoslitta lungo creste panoramiche e passeggiate silenziose tra abeti innevati.",
+          "Accoglienti bar après-ski proprio sulle piste con vin brulé, piatti caldi della tradizione georgiana e musica.",
+          "Dove dormire: concediti il moderno ed elegante Ambassadori Goderdzi Hotel (con SPA e ogni comfort), oppure scegli accoglienti chalet in legno e guesthouse convenienti nei dintorni."
+        ],
+        "callout": "Per guidare fino a Goderdzi in inverno scegli un SUV AWD / 4x4 dotato di pneumatici invernali — la nostra base principale a Batumi dispone di numerosi 4x4 pronti per la montagna."
+      },
+      {
+        "id": "batumi-boulevard-dining-views",
+        "badge": "A Batumi • Lungomare, Cucina e Viste Panoramiche",
+        "heading": "Giornate Invernali di Sole a Batumi: Boulevard, Ristoranti, Sky Bar e Vino Naturale",
+        "paragraphs": [
+          "Nelle limpide giornate invernali di sole, Batumi è tranquilla, verde e libera dalla folla estiva:"
+        ],
+        "bullets": [
+          "Batumi Boulevard: passeggia per chilometri sul lungomare tra le palme con un caffè e vista sul mare d’inverno.",
+          "Cucina georgiana: scaldati con khachapuri agiariano appena sfornato, khinkali, zuppa kharcho e pesce fresco del Mar Nero.",
+          "Viste dall’alto la sera: sali al 360 Sky Bar in cima allo Sheraton Batumi o al Ristorante Panorama per cocktail al tramonto, cena e ampie viste sulla città illuminata e sul mare.",
+          "Vino naturale al MIDI Wine Bar & Shop (19 Konstantine Gamsakhurdia St): il locale intimo di riferimento a Batumi, dedicato esclusivamente a vini georgiani naturali e in qvevri di piccoli produttori indipendenti."
+        ]
+      },
+      {
+        "id": "paragraph-banya-spa",
+        "badge": "Calore e Benessere • SPA Invernale",
+        "heading": "Paragraph Resort a Shekvetili e Banya in Montagna con Vasca Calda",
+        "paragraphs": [
+          "L’inverno sulla costa del Mar Nero è la stagione migliore per i contrasti termali e le fughe SPA di lusso:"
+        ],
+        "bullets": [
+          "Paragraph Resort & Spa Shekvetili (45–50 min a nord di Batumi): iconico resort 5 stelle sul mare con un enorme acquario attraversabile nella hall, centro SPA completo e piscina esterna riscaldata ad acqua salata affacciata sul Mar Nero — aperta anche in inverno.",
+          "Banya in montagna con tinozza riscaldata a legna (chan): stabilimenti in collina in Adjara con vasche fumanti all’aperto, tuffo in acqua ghiacciata, terrazze per barbecue e spettacolari tramonti sul mare visti dai pendii montani."
+        ]
+      },
+      {
+        "id": "mtirala-botanical-nature",
+        "badge": "Natura Sempreverde • 20–45 Minuti",
+        "heading": "Parco Nazionale Mtirala e Giardino Botanico di Batumi in Inverno",
+        "paragraphs": [
+          "Grazie al clima subtropicale umido dell’Adjara, le colline restano verdeggianti tutto l’anno:"
+        ],
+        "bullets": [
+          "Parco Nazionale Mtirala: sentieri immersi nell’antica foresta pluviale colchica, canyon muschiosi, torrenti montani e cascate — meravigliosamente silenziosi in inverno.",
+          "Giardino Botanico di Batumi: un immenso parco sempreverde a picco sul Mar Nero, dove camelie invernali e agrumi fioriscono lungo i percorsi panoramici."
+        ]
+      },
+      {
+        "id": "enduro-buggy-jeeping",
+        "badge": "Adrenalina • Avventure Off-Road",
+        "heading": "Moto Enduro, Buggy e Jeep Tour Off-Road in Adjara",
+        "paragraphs": [
+          "Voglia di adrenalina? Gli operatori outdoor intorno a Batumi organizzano tour tutto l’anno tra le colline selvagge:"
+        ],
+        "bullets": [
+          "Uscite guidate in moto enduro e tour in buggy tra sentieri boschivi e punti panoramici di montagna (percorsi sia per principianti sia per piloti esperti).",
+          "Escursioni in jeep off-road rialzate 4x4 verso cascate remote e altipiani dell’Adjara."
+        ],
+        "callout": "Buono a sapersi: il fuoristrada estremo fuori dalle strade asfaltate o pubbliche è escluso dall’assicurazione standard del noleggio — raggiungi comodamente la base dell’operatore con la tua auto a noleggio e poi sali sui loro buggy, moto enduro o jeep attrezzate."
+      }
+    ],
+    "tipsHeading": "Perché Noleggiare un’Auto a Batumi Rende Senza Sforzo i Viaggi Invernali",
+    "tips": [
+      {
+        "icon": "🏔️",
+        "title": "Hub Principale della Flotta Proprio a Batumi",
+        "text": "La nostra selezione più ampia di auto — inclusi SUV 4x4 con gomme invernali per Goderdzi — ha base direttamente a Batumi."
+      },
+      {
+        "icon": "💳",
+        "title": "0 ₾ Deposito e -20% per 6–13 Giorni",
+        "text": "Prenota in anticipo con zero anticipo, nessun blocco su carta di credito e assicurazione completa CDW + TPL inclusa."
+      },
+      {
+        "icon": "✈️",
+        "title": "Consegna Gratuita Aeroporto di Batumi (BUS)",
+        "text": "Ritiro gratuito presso la nostra sede di Batumi o consegna gratuita all’Aeroporto di Batumi / hotel su richiesta."
+      },
+      {
+        "icon": "⇄",
+        "title": "Sola Andata Gratuita verso Kutaisi o Tbilisi (0 ₾)",
+        "text": "Atterra all’Aeroporto di Kutaisi, goditi Batumi e Goderdzi in inverno e riconsegna l’auto a Tbilisi o Kutaisi a 0 ₾."
+      }
+    ],
+    "carsHeading": "Migliori Auto per Viaggi Invernali a Batumi e Goderdzi",
+    "carsSubtitle": "Le tariffe mostrate includono lo sconto per 6–13 giorni (-20%). 0 ₾ deposito, assicurazione completa, chilometraggio illimitato.",
+    "faqs": [
+      {
+        "q": "Quanto dista il comprensorio sciistico di Goderdzi da Batumi in auto?",
+        "a": "Goderdzi dista circa 2–2,5 ore da Batumi attraversando l’Adjara montana. In inverno consigliamo vivamente un SUV AWD / 4x4 dotato di pneumatici invernali."
+      },
+      {
+        "q": "Vale la pena visitare Batumi in inverno se non scio?",
+        "a": "Assolutamente sì! Le giornate invernali limpide raggiungono spesso i 10–15 °C — ideali per passeggiare sul Boulevard di Batumi, esplorare il Parco Nazionale Mtirala e il Giardino Botanico, visitare il Paragraph Resort & Spa a Shekvetili, rilassarsi in una banya di montagna con tinozza calda e godersi il wine bar MIDI o il 360 Sky Bar."
+      },
+      {
+        "q": "Il Paragraph Resort & Spa di Shekvetili è aperto in inverno?",
+        "a": "Sì, il Paragraph Resort & Spa è aperto tutto l’anno, inclusi il grande acquario interno, la SPA e la piscina esterna riscaldata ad acqua di mare."
+      }
+    ]
+  }
+}

@@ -2,73 +2,14 @@ import type { Metadata } from 'next'
 import React from 'react'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { isValidLocale, SUPPORTED_LOCALES, Locale } from '@/i18n/config'
+import { isValidLocale, SUPPORTED_LOCALES } from '@/i18n/config'
+import { getSeoUi } from '@/i18n/seoUi'
 import { buildPageMetadata } from '@/i18n/metadata'
 import { GUIDE_SLUGS, getGuideCopy } from '@/data/guides'
 import { BreadcrumbJsonLd } from '@/components/BreadcrumbJsonLd'
 
 export function generateStaticParams() {
   return SUPPORTED_LOCALES.map((locale) => ({ locale }))
-}
-
-function getGuidesIndexSeo(locale: Locale) {
-  if (locale === 'ru' || locale === 'uk') {
-    return {
-      title: 'Гид путешественника по Грузии на машине: маршруты, советы и лайфхаки',
-      description:
-        'Проверенные автомаршруты по Грузии из Кутаиси, Тбилиси и Батуми, советы по дорогам, горам, винодельням и подготовке к поездке от автопроката VASILII RENT.',
-      h1: 'Гид по автопутешествиям в Грузии',
-      subtitle:
-        'Реальные маршруты по дням, советы по выбору авто для гор и каньонов, правила дорог и лайфхаки от локальной команды VASILII RENT.',
-      breadcrumb: 'Гид по Грузии',
-      readMore: 'Читать маршрут →',
-    }
-  }
-  if (locale === 'pl') {
-    return {
-      title: 'Przewodnik po Gruzji samochodem: gotowe trasy i porady',
-      description:
-        'Sprawdzone trasy samochodowe po Gruzji z lotniska Kutaisi, Tbilisi i Batumi, porady dla kierowców i wskazówki przed wyjazdem.',
-      h1: 'Przewodnik po Gruzji samochodem',
-      subtitle:
-        'Gotowe trasy dzień po dniu z lotniska Kutaisi, Tbilisi i Batumi — bez kaucji i zbędnego stresu.',
-      breadcrumb: 'Przewodnik',
-      readMore: 'Czytaj trasę →',
-    }
-  }
-  if (locale === 'de') {
-    return {
-      title: 'Georgien Roadtrip-Guide: fertige Routen & Tipps für Selbstfahrer',
-      description:
-        'Erprobte Mietwagen-Routen ab Kutaissi, Tiflis und Batumi sowie praktische Tipps für Ihre Rundreise durch Georgien.',
-      h1: 'Georgien Roadtrip-Guide',
-      subtitle:
-        'Fertige Routen Tag für Tag, Fahrzeugempfehlungen für Berge & Weinregionen und lokale Tipps.',
-      breadcrumb: 'Reiseführer',
-      readMore: 'Route lesen →',
-    }
-  }
-  if (locale === 'ar') {
-    return {
-      title: 'دليل السفر بالسيارة في جورجيا: برامج سياحية ومسارات جاهزة',
-      description:
-        'برامج سياحية مجربة لمدة 7 أيام بالسيارة في جورجيا من مطار كوتايسي وتبليسي وباتومي مع نصائح محلية.',
-      h1: 'دليل السفر بالسيارة في جورجيا',
-      subtitle: 'برامج يومية جاهزة، نصائح اختيار السيارة المناسبة وأجمل الوجهات الجبلية.',
-      breadcrumb: 'دليل السفر',
-      readMore: 'اقرأ البرنامج ←',
-    }
-  }
-  return {
-    title: 'Georgia Road Trip & Travel Guides — Self-Drive Itineraries & Tips',
-    description:
-      'Local-tested Georgia self-drive itineraries from Kutaisi Airport, Tbilisi & Batumi, plus practical road, mountain, and trip-planning guides by VASILII RENT.',
-    h1: 'Georgia Road Trip & Travel Guides',
-    subtitle:
-      'Day-by-day self-drive itineraries, mountain driving tips, and honest local advice for planning your Georgia trip in advance.',
-    breadcrumb: 'Travel Guides',
-    readMore: 'Read itinerary →',
-  }
 }
 
 export async function generateMetadata({
@@ -78,12 +19,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params
   if (!isValidLocale(locale)) return {}
-  const seo = getGuidesIndexSeo(locale)
+  const ui = getSeoUi(locale)
   return buildPageMetadata({
     locale,
     path: '/guides',
-    title: seo.title,
-    description: seo.description,
+    title: ui.guidesIndexTitle,
+    description: ui.guidesIndexDesc,
   })
 }
 
@@ -94,19 +35,19 @@ export default async function LocalizedGuidesIndexPage({
 }) {
   const { locale } = await params
   if (!isValidLocale(locale)) notFound()
-  const seo = getGuidesIndexSeo(locale)
+  const ui = getSeoUi(locale)
 
   return (
     <div className="bg-[#FFFFFF] pb-16">
-      <BreadcrumbJsonLd locale={locale} items={[{ name: seo.breadcrumb, url: '/guides' }]} />
+      <BreadcrumbJsonLd locale={locale} items={[{ name: ui.guidesHub, url: '/guides' }]} />
 
       <section className="pt-10 pb-10 md:pt-14 md:pb-12 bg-gradient-to-b from-[#FBFBFD] to-[#FFFFFF] border-b border-black/[0.05]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1D1D1F] tracking-tight mb-3">
-            {seo.h1}
+            {ui.guidesIndexH1}
           </h1>
           <p className="text-base sm:text-lg text-[#6E6E73] max-w-3xl leading-relaxed">
-            {seo.subtitle}
+            {ui.guidesIndexSubtitle}
           </p>
         </div>
       </section>
@@ -135,7 +76,7 @@ export default async function LocalizedGuidesIndexPage({
                     {copy.subtitle}
                   </p>
                 </div>
-                <span className="text-xs font-bold text-[#0071E3]">{seo.readMore}</span>
+                <span className="text-xs font-bold text-[#0071E3]">{ui.guidesIndexReadMore}</span>
               </Link>
             )
           })}

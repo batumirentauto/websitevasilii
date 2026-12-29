@@ -1,0 +1,616 @@
+{
+  "7-day-georgia-road-trip-kutaisi": {
+    "title": "7-tägiger Georgien-Roadtrip ab Flughafen Kutaissi (KUT) — 4 fertige Routen",
+    "description": "4 praxiserprobte 7-Tage-Roadtrip-Routen durch Georgien ab Flughafen Kutaissi (KUT): Tiflis, Weingüter in Kachetien, Gudauri & Kasbegi, Swanetien, Batumi, Goderdsi, Wardsia, Bordschomi & Schluchten.",
+    "badge": "🗺️ Roadtrip-Guide • Start am Flughafen Kutaissi (KUT)",
+    "h1": "7 Tage Georgien-Roadtrip ab Flughafen Kutaissi (KUT): 4 bewährte Routen",
+    "subtitle": "Sie landen mit Wizz Air oder einem anderen internationalen Flug am Flughafen Kutaissi (KUT)? Hier finden Sie 4 realistische 7-Tage-Routen Tag für Tag für Selbstfahrer — von Tiflis, den Weingütern Kachetiens & Kasbegi bis zum wilden Swanetien, Batumi am Schwarzen Meer und der Höhlenstadt Wardsia.",
+    "readTime": "7 Min. Lesezeit",
+    "breadcrumb": "7-Tage-Roadtrip ab Kutaissi",
+    "intro": "Der internationale Flughafen Kutaissi (KUT) liegt genau im idealen Zentrum Westgeorgiens: Von hier erreichen Sie mühelos das Schwarze Meer in Batumi, die hohen Kaukasus-Gipfel Swanetiens oder fahren ostwärts nach Tiflis, Kasbegi und ins Weinland Kachetien. Wenn Sie Ihren Mietwagen direkt vor dem KUT-Terminal übernehmen (wir bieten einen 24/7-Empfang für alle Tag- und Nachtflüge mit 0 ₾ Kaution und ohne Kreditkartenblockierung), entdecken Sie die Highlights Georgiens in 7 Tagen in Ihrem eigenen Tempo.",
+    "variantsHeading": "Die 4 besten 7-Tage-Roadtrip-Routen ab Flughafen Kutaissi",
+    "variants": [
+      {
+        "id": "classic",
+        "badge": "Route 1 • Ideal für Erstbesucher",
+        "name": "Tiflis, Weingüter in Kachetien, Berge von Gudauri/Kasbegi & Schluchten",
+        "bestFor": "Erste Reise nach Georgien: Stadtleben, Weintal, Hochgebirge & Canyons in einer Woche",
+        "recommendedCar": "Hybrid / Limousine oder SUV",
+        "approxKm": "~1.050 km",
+        "days": [
+          {
+            "days": "Tage 1–2",
+            "title": "Flughafen Kutaissi (KUT) → Tiflis (2 Tage)",
+            "details": "Übernehmen Sie Ihr Auto vor dem KUT-Terminal und fahren Sie über die Autobahn nach Tiflis (~3–3,5 Std.). Verbringen Sie zwei Tage mit Altstadt, Schwefelbädern, georgischen Restaurants, Weinbars und Nachtleben."
+          },
+          {
+            "days": "Tag 3",
+            "title": "Weinregion Kachetien (1 Tag)",
+            "details": "Fahren Sie durch das Alasani-Tal: Sighnaghi, Telawi, Familien- und Boutique-Weingüter, malerische Weinberge und Weinresorts. Tipp: Tragen Sie kostenlos (0 ₾) einen Zweitfahrer in Ihren Mietvertrag ein."
+          },
+          {
+            "days": "Tage 4–5",
+            "title": "Gudauri & Kasbegi / Stepanzminda (2 Tage)",
+            "details": "Fahren Sie über die legendäre Georgische Heerstraße: Festung Ananuri, Schinwali-Stausee, Freundschaftsdenkmal, Skigebiet Gudauri (im Winter) und die Dreifaltigkeitskirche Gergeti unterhalb des Kasbek."
+          },
+          {
+            "days": "Tag 6",
+            "title": "Martwili-Canyon, Okatse-Canyon, Prometheus-Höhle & Zqaltubo (1 Tag)",
+            "details": "Zurück in den Westen zum türkisfarbenen Martwili-Canyon (Bootsfahrt), dem spektakulären Skywalk am Okatse-Canyon, der Prometheus-Höhle und den berühmten verlassenen sowjetischen Sanatorien von Zqaltubo."
+          },
+          {
+            "days": "Tag 7",
+            "title": "Entspannte Rückgabe am Flughafen Kutaissi (KUT)",
+            "details": "Nur 20–30 Minuten Fahrt von Zqaltubo/Kutaissi direkt zum Abflugterminal KUT — völlig stressfrei vor Ihrem Flug."
+          }
+        ]
+      },
+      {
+        "id": "svaneti",
+        "badge": "Route 2 • Hochkaukasus-Abenteuer",
+        "name": "Swanetien (Mestia), Schluchten & Tiflis",
+        "bestFor": "Bergliebhaber, Wanderer und Fotografen auf der Suche nach dramatischen Alpenpanoramen",
+        "recommendedCar": "4x4 / AWD SUV",
+        "approxKm": "~1.150 km",
+        "days": [
+          {
+            "days": "Tage 1–3",
+            "title": "Flughafen Kutaissi (KUT) → Swanetien / Mestia (3 Tage)",
+            "details": "Panoramareiche Bergfahrt vorbei am Enguri-Staudamm nach Oberswanetien (~4,5 Std.). Drei Tage für mittelalterliche swanische Wehrtürme, Seilbahnen in Hatswali & Tetnuldi, den Tschalaadi-Gletscher und Uschguli."
+          },
+          {
+            "days": "Tag 4",
+            "title": "Martwili-Canyon, Okatse-Canyon & Prometheus-Höhle (1 Tag)",
+            "details": "Fahren Sie aus den Bergen direkt zu den besten Schluchten und Höhlen Westgeorgiens — alle liegen praktisch gebündelt auf Ihrer Strecke."
+          },
+          {
+            "days": "Tage 5–7",
+            "title": "Tiflis (2–3 Tage) → Rückflug ab Kutaissi oder Tiflis",
+            "details": "Runden Sie die Reise mit 2–3 Tagen in Tiflis ab (Küche, Altstadt, Mzcheta). Sie fliegen ab Tiflis nach Hause? Nutzen Sie die kostenlose Einwegmiete (0 ₾ bei vorheriger Vereinbarung)."
+          }
+        ]
+      },
+      {
+        "id": "batumi-goderdzi",
+        "badge": "Route 3 • Meer + Alpenpass + Hauptstadt",
+        "name": "Batumi, Goderdsi-Pass, Achalziche & Tiflis",
+        "bestFor": "Reisende, die Schwarzmeerstrände, die Berge Adschariens und historische Festungen verbinden möchten",
+        "recommendedCar": "4x4 / AWD SUV",
+        "approxKm": "~1.000 km",
+        "seasonNote": "Saisonhinweis: Die Passstraße über den Goderdsi-Pass Richtung Achalziche fährt man am besten von Mai bis November im 4x4. Im Winter kann starker Schnee die Durchfahrt über den Pass sperren (das Skigebiet Goderdsi bleibt von der Batumi-Seite aus jedoch erreichbar).",
+        "days": [
+          {
+            "days": "Tage 1–2",
+            "title": "Flughafen Kutaissi (KUT) → Batumi (2 Tage)",
+            "details": "Nur 2–2,5 Stunden bis zur Schwarzmeerküste. Boulevard von Batumi, Botanischer Garten, Machunzeti-Wasserfall und authentisches adscharisches Chatschapuri."
+          },
+          {
+            "days": "Tage 3–4",
+            "title": "Berge Adschariens & Resort Goderdsi (2 Tage)",
+            "details": "Hinauf ins Hochland von Adscharien: Kiefernwälder, Panoramakämme, der Grüne See (im Sommer) oder entspanntes Skifahren/Snowboarden (im Winter)."
+          },
+          {
+            "days": "Tag 5",
+            "title": "Achalziche & Festung Rabati (1 Tag)",
+            "details": "Weiter ins historische Samzche-Dschawachetien zur weitläufigen mittelalterlichen Festung Rabati (optional mit Abstecher zum Höhlenkloster Wardsia)."
+          },
+          {
+            "days": "Tage 6–7",
+            "title": "Tiflis (1–2 Tage) → Rückfahrt zum Flughafen Kutaissi (KUT)",
+            "details": "Verbringen Sie Ihre letzten 1–2 Tage in Tiflis, bevor Sie bequem über die Autobahn zurück zum Flughafen Kutaissi fahren."
+          }
+        ]
+      },
+      {
+        "id": "grand-ring",
+        "badge": "Route 4 • Große Kulturrunde",
+        "name": "Kasbegi, Gudauri, Tiflis, Wardsia, Achalziche & Bordschomi",
+        "bestFor": "Geschichtsinteressierte, landschaftlich reizvolle Talfahrten und Thermalquellen",
+        "recommendedCar": "SUV oder sparsamer Hybrid",
+        "approxKm": "~1.100 km",
+        "days": [
+          {
+            "days": "Tage 1–2",
+            "title": "Flughafen Kutaissi (KUT) → Gudauri & Kasbegi (2 Tage)",
+            "details": "Fahren Sie direkt über die Georgische Heerstraße in den Großen Kaukasus: Festung Ananuri, Kreuzpass, Gudauri und Ausblicke auf den Berg Kasbek."
+          },
+          {
+            "days": "Tage 3–4",
+            "title": "Tiflis & Mzcheta (2 Tage)",
+            "details": "Stopp am UNESCO-Kloster Dschwari und im historischen Mzcheta vor zwei vollen Tagen in Tiflis."
+          },
+          {
+            "days": "Tag 5",
+            "title": "Höhlenkloster Wardsia & Achalziche (1 Tag)",
+            "details": "Fahren Sie südwärts durch die dramatische Schlucht des Flusses Kura bis zur Höhlenstadt Wardsia aus dem 12. Jahrhundert und übernachten Sie nahe der Festung Rabati in Achalziche."
+          },
+          {
+            "days": "Tag 6",
+            "title": "Mineralpark Bordschomi (1 Tag)",
+            "details": "Entspannen Sie im waldreichen Bordschomi: Probieren Sie natürliches Mineralwasser direkt an der Quelle und baden Sie in den offenen Schwefelpools im Wald."
+          },
+          {
+            "days": "Tag 7",
+            "title": "Bordschomi → Flughafen Kutaissi (KUT)",
+            "details": "Eine angenehme 2,5-stündige Fahrt zurück zum Terminal des Flughafens Kutaissi für eine schnelle 10-Minuten-Rückgabe."
+          }
+        ]
+      }
+    ],
+    "comparisonHeading": "Welche 7-Tage-Route passt zu Ihnen?",
+    "tipsHeading": "Praktische Tipps für den Roadtrip-Start am Flughafen Kutaissi (KUT)",
+    "tips": [
+      {
+        "icon": "✈️",
+        "title": "Nächtliche Wizz-Air-Ankünfte rund um die Uhr abgedeckt",
+        "text": "Viele Flüge aus Polen, Deutschland, Italien, Frankreich, Österreich und Abu Dhabi landen zwischen 2 und 4 Uhr nachts in KUT. Wir verfolgen Ihren Flug und übergeben das Auto 24/7 direkt vor dem Terminal."
+      },
+      {
+        "icon": "💳",
+        "title": "0 ₾ Kaution & automatischer -20 % Wochenrabatt",
+        "text": "Ab 6–13 Miettagen erhalten Sie automatisch rund 20 % Rabatt. Die frühzeitige Buchung ist kostenlos — ohne Vorauszahlung und ohne Kreditkartenblockierung."
+      },
+      {
+        "icon": "⇄",
+        "title": "Rückflug ab Tiflis oder Batumi?",
+        "text": "Sie müssen nicht nach Kutaissi zurückfahren — die Einweg-Rückgabe in Tiflis oder Batumi kostet bei Vereinbarung während der Buchung 0 ₾."
+      },
+      {
+        "icon": "⛽",
+        "title": "Sprit sparen + kostenloser Zweitfahrer",
+        "text": "Für asphaltierte Routen (Routen 1 & 4) verbraucht ein Hybrid nur 4,5–6 l/100 km. Einen zweiten Fahrer hinzuzufügen ist völlig kostenlos (0 ₾)."
+      }
+    ],
+    "carsHeading": "Empfohlene Autos für einen 7-Tage-Trip ab Flughafen Kutaissi",
+    "carsSubtitle": "Die untenstehenden Preise enthalten bereits den Rabatt für 6–13 Tage. 0 ₾ Kaution, volle CDW + TPL-Versicherung und unbegrenzte Kilometer inklusive.",
+    "faqs": [
+      {
+        "q": "Wie lange dauert die Fahrt vom Flughafen Kutaissi (KUT) nach Tiflis, Batumi und Swanetien?",
+        "a": "Nach Batumi sind es ~2–2,5 Stunden, nach Tiflis über die Autobahn ~3–3,5 Stunden und nach Mestia (Swanetien) ~4,5–5 Stunden. Martwili-Canyon, Okatse-Canyon und Prometheus-Höhle liegen nur 30–50 Minuten vom Flughafen Kutaissi entfernt."
+      },
+      {
+        "q": "Brauche ich für einen 7-tägigen Georgien-Roadtrip ab Kutaissi einen 4x4-SUV?",
+        "a": "Für Route 1 (Tiflis, Kachetien, Kasbegi, Canyons) und Route 4 im Sommer reicht eine normale Limousine oder ein Hybrid völlig aus. Für Swanetien (Route 2), den Goderdsi-Pass (Route 3) oder Winterfahrten nach Gudauri empfehlen wir einen AWD-/4x4-SUV."
+      },
+      {
+        "q": "Kann ich das Auto am Flughafen Kutaissi abholen und in Tiflis oder Batumi abgeben?",
+        "a": "Ja! Die Einwegmiete zwischen dem Flughafen Kutaissi (KUT), Tiflis und Batumi beträgt bei vorheriger Vereinbarung während der Buchung 0 ₾."
+      }
+    ]
+  },
+  "rent-car-georgia-without-credit-card": {
+    "title": "Auto mieten in Georgien ohne Kreditkarte und ohne Kaution (Ratgeber 2026)",
+    "description": "Kompletter Leitfaden zur Automiete in Georgien mit 0 ₾ Kaution und ohne Kreditkarte. Bezahlung bar, mit Debitkarte oder per Überweisung bei Abholung am Flughafen Kutaissi, in Tiflis & Batumi.",
+    "badge": "💳 Ohne-Kaution-Guide • Keine Kreditkarte nötig",
+    "h1": "Auto mieten in Georgien ohne Kreditkarte und ohne Kaution",
+    "subtitle": "Sie besitzen keine Kreditkarte — oder möchten nicht, dass 500 €–1.500 € wochenlang auf Ihrem Konto blockiert werden? So buchen Sie in Georgien vorab sicher ein Auto mit 0 ₾ Kaution, null Vorauszahlung und voller CDW + TPL-Versicherung.",
+    "readTime": "6 Min. Lesezeit",
+    "breadcrumb": "Mieten ohne Kreditkarte",
+    "intro": "Viele Reisende, die in Tiflis, am Flughafen Kutaissi (KUT) oder in Batumi ankommen, erleben eine unangenehme Überraschung: Internationale Mietwagenschalter lehnen Debitkarten ab oder wollen 800 €–1.500 € Kaution einfrieren. Die gute Nachricht: In Georgien brauchen Sie keine Kreditkarte, um ein zuverlässiges, voll versichertes Auto zu mieten. Seriöse lokale Flotten wie VASILII RENT bieten 0 ₾ Kaution, kostenlose Vorabreservierung ohne Anzahlung und flexible Zahlung per Bargeld (GEL, USD, EUR), Debitkarte oder Banküberweisung bei der Schlüsselübergabe.",
+    "comparisonHeading": "Internationale Ketten vs. lokale Vermietung ohne Kaution in Georgien",
+    "comparisonTable": {
+      "headers": [
+        "Mietbedingung",
+        "Internationale Ketten (Flughäfen)",
+        "VASILII RENT (Lokale Georgien-Flotte)"
+      ],
+      "rows": [
+        [
+          "Kaution",
+          "500 €–1.500 € auf Kreditkarte blockiert",
+          "0 ₾ bei den meisten Autos (keine Kartenblockierung)"
+        ],
+        [
+          "Kreditkarte erforderlich?",
+          "Zwingend (Debitkarten oft abgelehnt)",
+          "Nein — Zahlung bar, per Debitkarte oder Überweisung"
+        ],
+        [
+          "Vorauszahlung & Stornierung",
+          "Sofortzahlung oder Stornogebühren",
+          "0 ₾ Vorauszahlung • Kostenlose Stornierung"
+        ],
+        [
+          "Versicherung (CDW + TPL)",
+          "Basis mit hoher Selbstbeteiligung; +25–40 €/Tag Zusatzpaket",
+          "Volle CDW + TPL inklusive (0 ₾ SB ab 2 Jahren Fahrpraxis)"
+        ],
+        [
+          "Zweitfahrer",
+          "5 €–10 € pro Tag extra",
+          "Kostenlos im Vertrag (0 ₾)"
+        ],
+        [
+          "Einwegmiete (KUT / TBS / BUS)",
+          "$80–$150 Aufpreis",
+          "Kostenlos (0 ₾) bei vorheriger Vereinbarung"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "why-chains-require-credit-card",
+        "badge": "Schritt 1 • Den Haken kennen",
+        "heading": "Warum Flughafenketten eine Kreditkarte verlangen (und Debitkarten ablehnen)",
+        "paragraphs": [
+          "Globale Franchises (Hertz, Sixt, Avis, Enterprise, Europcar) setzen auf automatisierte Kreditkarten-Vorautorisierungen, um 500 €–1.500 € für mögliche Kratzer, Bußgelder oder Tankdifferenzen zu blockieren. Selbst wenn Ihre Debitkarte ausreichend gedeckt ist, wird sie am Schalter oft abgewiesen — und Reisende stehen nach einem Wizz-Air-Flug um 3:00 Uhr nachts ohne Auto da.",
+          "Noch ärgerlicher: Selbst wenn Sie das Auto makellos zurückgeben, dauert es bei Banken oft 14 bis 30 Tage, bis die blockierte Kaution wieder freigegeben wird."
+        ],
+        "callout": "Wenn Sie über einen globalen Preisvergleich buchen, lesen Sie immer das Kleingedruckte unter „Zahlung & Kaution“: Ein verlockender Lockpreis von 18 €/Tag verbirgt oft eine 1.000 €-Kreditkartenblockierung oder eine obligatorische Schalterversicherung für 30 €/Tag."
+      },
+      {
+        "id": "how-to-book-step-by-step",
+        "badge": "Schritt 2 • 4 einfache Schritte",
+        "heading": "So buchen Sie vor Ihrer Reise ein Auto ohne Kaution in Georgien",
+        "paragraphs": [
+          "Die direkte Buchung bei einem transparenten lokalen Anbieter dauert 2 Minuten und erfordert keinerlei Vorauszahlung:"
+        ],
+        "bullets": [
+          "1. Fahrzeugklasse & Reisedauer wählen: Wählen Sie einen sparsamen Hybrid für Tiflis/Kachetien, einen 4x4-SUV für Swanetien/Kasbegi oder einen 7-Sitzer-Minivan für Familien. Ab 6–13 Tagen sparen Sie automatisch ~20 %, ab 14–29 Tagen ~30 %.",
+          "2. Kostenlos per WhatsApp oder Telegram reservieren: Senden Sie uns Ihre An- und Abreisedaten, den Abholort (Flughafen Kutaissi KUT, Tiflis TBS oder Batumi BUS) sowie Ihre Flugnummer. Keine Kreditkartendaten und keine Anzahlung nötig.",
+          "3. Treffen & Check bei Ankunft (24/7 am Flughafen Kutaissi): Prüfen Sie das Fahrzeug gemeinsam mit unserem Manager, kontrollieren Sie die volle CDW + TPL-Versicherung und unterschreiben Sie einen klaren Vertrag.",
+          "4. Bezahlung bei Abholung nach Wunsch: Bar (GEL, USD oder EUR), per Debitkarte, Kreditkarte oder Banküberweisung — mit 0 ₾ Kaution."
+        ]
+      },
+      {
+        "id": "documents-and-requirements",
+        "badge": "Schritt 3 • Dokumente",
+        "heading": "Welche Dokumente brauchen Sie statt einer Kreditkarte?",
+        "paragraphs": [
+          "Ohne Kreditkartenblockierung ist die Abwicklung einfach und schnell (ca. 10 Minuten bei Übergabe):"
+        ],
+        "bullets": [
+          "Physischer Original-Führerschein (in Georgien für ausländische Fahrer Pflicht — digitale Kopien oder Fotos auf dem Handy werden von der georgischen Polizei nicht akzeptiert).",
+          "Gültiger Reisepass.",
+          "Mindestalter des Fahrers: 21 Jahre. Fahrpraxis ab 0 Jahren (Fahrer mit 2+ Jahren Fahrpraxis erhalten 0 ₾ Selbstbeteiligung; bei unter 2 Jahren gilt eine transparente Selbstbeteiligung von 3–5 %)."
+        ],
+        "callout": "Führerscheine in lateinischer Schrift (EU, Großbritannien, USA, Kanada, Australien, VAE, Israel, GUS mit lateinischer Transliteration) sind in Georgien ohne Internationalen Führerschein gültig. Enthält Ihr Führerschein keine lateinischen Zeichen, bringen Sie bitte zusätzlich zum Original einen Internationalen Führerschein mit."
+      },
+      {
+        "id": "red-flags",
+        "badge": "Schritt 4 • Sicher bleiben",
+        "heading": "4 Punkte, die Sie vor jeder „Ohne Kaution“-Buchung in Georgien prüfen sollten",
+        "bullets": [
+          "Ist wirklich eine volle CDW + TPL-Versicherung enthalten? Manche Privatanbieter werben mit „ohne Kaution“, haben aber keine Vollkaskoversicherung — im Schadensfall zahlen Sie dann alles aus eigener Tasche.",
+          "Sind die Kilometer wirklich unbegrenzt? Ein 7-tägiger Georgien-Roadtrip umfasst schnell 1.000–1.300 km.",
+          "Gibt es eine 24/7-Ersatzwagen-Garantie? Tritt in Kasbegi oder Batumi ein technisches Problem auf, stellt eine echte Flotte ein Ersatzfahrzeug bereit, damit Ihre Reise weitergeht.",
+          "Sind die Gebühren für die Flughafenübergabe transparent? Am Flughafen Kutaissi (KUT) erfolgt die Übergabe 24/7 direkt am Terminal; in Tiflis ist die Abholung an der Basis kostenlos und die Zustellung zum Flughafen TBS kostet fest 30 ₾ tagsüber / 50 ₾ nachts."
+        ]
+      }
+    ],
+    "tipsHeading": "Warum internationale Reisende direkt bei VASILII RENT buchen",
+    "tips": [
+      {
+        "icon": "🚫",
+        "title": "0 ₾ Kaution & 0 ₾ Vorauszahlung",
+        "text": "Sichern Sie sich Ihr Auto 1–3 Monate vor Reiseantritt, ohne eine Kreditkarte anzugeben. Kostenlose Stornierung, falls sich Ihr Flug ändert."
+      },
+      {
+        "icon": "🛡️",
+        "title": "Volle CDW + TPL-Versicherung inklusive",
+        "text": "Transparenter Schutz mit 0 ₾ Selbstbeteiligung ab 2 Jahren Fahrpraxis — ohne aufdringliche Zusatzverkäufe am Schalter."
+      },
+      {
+        "icon": "⇄",
+        "title": "Kostenlose Einwegmiete zwischen Städten (0 ₾)",
+        "text": "Abholung am Flughafen Kutaissi (KUT) und Rückgabe in Tiflis oder Batumi (oder umgekehrt) ohne Rückführungsgebühr bei vorheriger Absprache."
+      },
+      {
+        "icon": "⏱️",
+        "title": "Kostenlose +1 Stunde Verlängerung & Zweitfahrer",
+        "text": "Die erste zusätzliche Stunde ist kostenlos, wenn Sie Ihrem Manager Bescheid geben, und ein zweiter Fahrer im Vertrag kostet 0 ₾."
+      }
+    ],
+    "carsHeading": "Beliebte Autos ohne Kaution zur Vorabreservierung",
+    "carsSubtitle": "Angezeigt mit dem Tarif für 6–13 Tage (-20 %). 0 ₾ Kaution, keine Kreditkarte erforderlich, Zahlung erst bei Abholung.",
+    "faqs": [
+      {
+        "q": "Kann ich in Georgien ein Auto nur mit Debitkarte oder Bargeld mieten?",
+        "a": "Ja! Bei VASILII RENT brauchen Sie keine Kreditkarte. Sie können bei der Abholung bar (GEL, USD oder EUR), mit Debitkarte oder per Banküberweisung bezahlen."
+      },
+      {
+        "q": "Wie kann eine Autovermietung in Georgien 0 ₾ Kaution ohne versteckte Kosten anbieten?",
+        "a": "Alle unsere Fahrzeuge sind umfassend mit CDW + TPL versichert und wir prüfen jedes Auto bei Abholung und Rückgabe transparent gemeinsam mit Ihnen. Da wir unsere eigene lokale Flotte in Batumi, Tiflis und am Flughafen Kutaissi ohne Vermittlerprovisionen betreiben, müssen wir keine 1.000 € auf Ihrer Karte blockieren."
+      },
+      {
+        "q": "Muss ich online etwas bezahlen, um mein Auto im Voraus zu reservieren?",
+        "a": "Nein — die Vorabreservierung ist 100 % kostenlos mit 0 ₾ Vorauszahlung und 0 ₾ Stornogebühr. Sie zahlen erst, wenn Sie unseren Manager treffen und das Fahrzeug besichtigt haben."
+      },
+      {
+        "q": "Kann ich ein Auto ohne Kaution auch nachts am Flughafen Kutaissi oder Tiflis abholen?",
+        "a": "Ja, wir arbeiten rund um die Uhr für alle Flüge — einschließlich später Nachtankünfte von Wizz Air am internationalen Flughafen Kutaissi (KUT) und am Flughafen Tiflis (TBS)."
+      }
+    ]
+  },
+  "best-natural-qvevri-wineries-georgia": {
+    "title": "Die besten Naturwein-Quevri-Weingüter & Weinbars in Georgien: Selbstfahrer-Guide (Kachetien, Imeretien, Tiflis & Batumi)",
+    "description": "Kuratierter Guide zu authentischen, chemiefreien Naturwein-Quevri-Kellereien in Georgien (Archil Guniava, Pheasant’s Tears, Okro’s, Nika, Iago’s), malerischen Châteaus sowie den besten Weinbars in Tiflis & Batumi (MIDI, DADI, 8000 Vintages).",
+    "badge": "🍷 Wein-Roadtrip • Quevri-Naturweinkeller + Bars in Tiflis & Batumi",
+    "h1": "Die besten Naturwein-Quevri-Weingüter & Weinbars in Georgien: Guide für Selbstfahrer",
+    "subtitle": "Vergessen Sie Touristenbus-Fabriken und „hausgemachten“ Wein aus Plastikkanistern. Hier ist unsere Insider-Liste angesehener Quevri-Winzer mit minimalem Eingriff in Imeretien, Kartli & Kachetien, eleganter Wein-Châteaus sowie der besten Weinbars in Batumi und Tiflis.",
+    "readTime": "8 Min. Lesezeit",
+    "breadcrumb": "Naturweingüter & Weinbars",
+    "intro": "Authentischer georgischer Naturwein ist Welten entfernt vom Straßenrand-Wein aus Plastikflaschen oder industrieller Massenware. Spitzenwinzer (viele sind Mitglied der georgischen Natural Wine Association — NWA) bewirtschaften biologische Weinberge, vergären mit wilden Hefen in vergrabenen Tonamphoren (Quevri) ganz ohne chemische Zusätze und keltern Bernstein- und Rotweine, die in den besten Restaurants der Welt ausgeschenkt werden. Da diese Familienkeller (Maranis) in ländlichen Dörfern in Imeretien, Kartli und Kachetien liegen, ist ein eigener Mietwagen — samt kostenlosem Zweitfahrer (0 ₾) — die beste Art, sie zu entdecken.",
+    "comparisonHeading": "Welches georgische Weinerlebnis passt zu Ihrer Reise?",
+    "comparisonTable": {
+      "headers": [
+        "Format",
+        "Atmosphäre & Weinstil",
+        "Buchung & Logistik"
+      ],
+      "rows": [
+        [
+          "Quevri-Naturweinkeller (Maranis)",
+          "Für Weinliebhaber: unfiltrierte Quevri-Weine ohne Chemie, seltene autochthone Rebsorten, Begegnung mit dem Winzer",
+          "2–3 Tage vorher anmelden; ländliche Dörfer erfordern ein Auto"
+        ],
+        [
+          "Malerische Wein-Châteaus & Güter",
+          "Historische Parks, Wein-SPA, Weinberg-Restaurants, stilvolle Verkostungen & Fotomotive",
+          "Oft auch spontan möglich; gut asphaltierte Straßen durch ganz Kachetien"
+        ],
+        [
+          "Weinbars (Tiflis & Batumi)",
+          "10–15 schwer erhältliche Mikro-Produzenten an einem Abend probieren, ganz ohne Autofahren",
+          "Zentrale Lage — am Hotel parken und zu Fuß erkunden"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "imereti-kartli-natural",
+        "badge": "Region 1 • Auf dem Weg vom Flughafen Kutaissi nach Tiflis",
+        "heading": "Naturwein-Quevri-Kellereien in Imeretien & Kartli",
+        "paragraphs": [
+          "Sie landen am internationalen Flughafen Kutaissi (KUT) und fahren Richtung Tiflis? Warten Sie nicht erst bis Kachetien — schon Imeretien und Kartli beherbergen legendäre Naturwinzer mit frischeren, leichteren Quevri-Weinen:"
+        ],
+        "bullets": [
+          "Archil Guniava Wine Cellar (Dorf Kwaliti, Sestaponi — ~45 Min. vom Flughafen Kutaissi): legendärer, 100 Jahre alter Familienkeller und NWA-Mitglied mit reinen imeretischen Rebsorten (Zizka, Zolikouri, Krachuna, Ozchanuri Sapere, Mgaloblischwili) völlig ohne Chemie.",
+          "Baia’s Wine (Dorf Obtscha, Baghdati — ~40 Min. von Kutaissi): gefeiertes Bio-Familienweingut der Abuladse-Schwestern (Forbes 30 Under 30) mit lebendigen imeretischen Quevri-Weinen und herzlicher Gastfreundschaft.",
+          "Freya’s Marani / Ének Peterson (Persati, Baghdati — ~40 Min. von Kutaissi): Kult-Mikroweingut, gegründet vom US-Winzer Ének Peterson (ursprünglich aus Massachusetts, früherer Leiter von Vino Underground in Tiflis). Streng limitierte Quevri-Abfüllungen aus Zolikouri, Krachuna, Zizka & Aladasturi — null Chemie, null Sulfite, unfiltriert und in geretteten Flaschen abgefüllt.",
+          "Nikoladze Winery / Nikoladzeebis Marani — Ramas Nikoladse (Nachschirgele — ~20 Min. von Kutaissi): einer der Gründerväter der georgischen Naturwein-Renaissance, berühmt für reinen Zizka und Zolikouri aus dem Quevri.",
+          "Iago’s Wine / Iago Bitarischwili (Tschardachi, Kartli — 30 Min. von Tiflis): Georgiens erstes zertifiziertes Bio-Weingut, weltweit bekannt für knochentrockenen Quevri-Tschinuri."
+        ],
+        "callout": "Dies sind authentische Familienbetriebe und keine Laufkundschaft-Hallen. Schreiben oder rufen Sie immer 2–3 Tage vorab an, um eine Verkostung zu vereinbaren."
+      },
+      {
+        "id": "kakheti-natural",
+        "badge": "Region 2 • Weinland Kachetien",
+        "heading": "Top-Naturwein-Quevri-Weingüter in Kachetien",
+        "paragraphs": [
+          "Kachetien ist das Kernland tiefgründiger, strukturierter maischevergorener Bernsteinweine (Orange Wines) und kräftiger Saperavi-Rotweine aus unterirdischen Ton-Quevris:"
+        ],
+        "bullets": [
+          "Pheasant’s Tears (Sighnaghi): Pioniere der georgischen Quevri-Naturwein-Bewegung (John Wurdeman & Gela Patalischwili), die mit seltenen autochthonen Rebsorten ohne jegliche Zusätze arbeiten — samt hervorragendem Farm-to-Table-Restaurant in Sighnaghi.",
+          "Okro’s Wines (Sighnaghi): biodynamische, kompromisslos trockene Quevri-Naturweine (Rkaziteli, Mzwane, natürliche Pét-Nats) mit Panoramaterrasse über dem Alasani-Tal.",
+          "Nika Winery / Nika Bachia (Napareuli): kompromisslos unabhängiger Winzer, der ungeschönte, unfiltrierte Quevri-Weine ohne Schwefelzusatz in einem familiären Dorfkeller erzeugt.",
+          "Dakishvili Family Vineyards / Vita Vinea (Schalauri, bei Telawi): hochangesehene Winzerdynastie mit präzisen, lagerfähigen Quevri-Weinen, die von europäischen Sommeliers geschätzt werden.",
+          "Shalauri Wine Cellar (Schalauri, Telawi): vorbildliches kleines Familien-Marani für reine, zusatzfreie kachetische Bernsteinweine.",
+          "Alapiani Winery (Kachetien) & TEMI Community Winery (Gremi, bei Kwareli): geachtete Bio-Erzeuger mit ehrlicher Quevri-Handwerkskunst und unvergesslichen Besuchen."
+        ]
+      },
+      {
+        "id": "scenic-chateaus",
+        "badge": "Alternative • Malerische Güter & Châteaus",
+        "heading": "Beliebte Aussichts-Weingüter & Châteaus in Kachetien",
+        "paragraphs": [
+          "Sie wünschen sich historische Architektur, gepflegte Parkanlagen, Wein-SPAs und unkomplizierte Verkostungen ohne Voranmeldung samt toller Aussicht?"
+        ],
+        "bullets": [
+          "Tsinandali Estate: historischer Palastpark der Familie Tschawtschawadse aus dem 19. Jahrhundert, Georgiens älteste Vinothek und das designorientierte Radisson Collection Hotel direkt auf dem Gelände.",
+          "Shumi Winery (Zinandali): wunderschön angelegtes Areal, ein Museum mit über 400 Rebsorten, Restaurant und spontane Verkostungen.",
+          "Winery Khareba (Kwareli-Tunnel): ein eindrucksvoller 7,7 km langer Tunnel im Fels des Kaukasus — touristisch geprägt, aber ein unvergesslicher Zwischenstopp.",
+          "Vazisubani Estate & Mosmieri (Kisiskewi): stilvolle moderne Weingüter mit Panorama-Restaurants mitten in den Reben.",
+          "Schuchmann Wines Chateau & SPA & Chateau Mere (bei Telawi): die klassische Kombination aus Weingut, Boutique-Hotel, Wein-SPA und Kaukasus-Panorama."
+        ]
+      },
+      {
+        "id": "wine-bars-batumi-tbilisi",
+        "badge": "Abends in der Stadt • Batumi & Tiflis",
+        "heading": "Die besten Weinbars in Batumi & Tiflis: Reiner Naturwein vs. stilvolle Klassik",
+        "paragraphs": [
+          "Sie möchten seltene Naturweine probieren, ohne selbst zu fahren, oder einen stilvollen Abend in der Stadt verbringen?"
+        ],
+        "bullets": [
+          "MIDI Wine Bar & Shop (Batumi, Konstantine-Gamsachurdia-Str. 19) — Batumis erste Adresse für authentische georgische Natur-, Craft- und Quevri-Weine kleiner unabhängiger Winzer, begleitet von feinen Snacks.",
+          "DADI Wine Bar & Shop (Tiflis, Schalwa-Dadiani-Str. 4, nahe Freiheitsplatz) — ikonische Tifliser Natur- und Biodynamik-Weinbar von Alexander Nowikow mit messerscharf kuratierter Auswahl kleiner Quevri-Handwerker.",
+          "Vino Underground (Tiflis, Galaktion-Tabidse-Str. 15) — Georgiens allererste spezialisierte Naturweinbar (2012 von Pionierwinzern eröffnet).",
+          "g.Vino (Tiflis, Erekle-II-Str.) — romantische Altstadt-Naturweinbar mit kuratierten Amber-Wine-Flights und modernen georgischen Tapas.",
+          "8000 Vintages (Tiflis & Batumi, Gogebaschwili-Str.) — ideal, wenn Sie ein elegantes Interieur und eine riesige, von Sommeliers ausgewählte Vielfalt bekannter und Boutique-Weine Georgiens suchen."
+        ],
+        "callout": "Fahrer-Tipp: In Georgien gelten strenge Promillegrenzen (0,3 ‰-Grenze, hohe Geldstrafen / Führerscheinentzug). Übernachten Sie in einem Weinhotel in Kachetien oder nutzen Sie den kostenlosen Zweitfahrer von VASILII RENT (0 ₾ im Vertrag)."
+      }
+    ],
+    "tipsHeading": "Tipps für die Planung Ihrer Weinreise durch Georgien",
+    "tips": [
+      {
+        "icon": "👥",
+        "title": "Kostenloser Zweitfahrer (0 ₾)",
+        "text": "Tragen Sie für 0 ₾ einen zweiten Fahrer in Ihren VASILII RENT-Vertrag ein, damit Sie sich zwischen den Verkostungen sicher am Steuer abwechseln können."
+      },
+      {
+        "icon": "📅",
+        "title": "Familienkeller 2–3 Tage vorab reservieren",
+        "text": "Archil Guniava, Nika, Schalauri, Dakischwili und Iago’s empfangen Gäste nach vorheriger Terminvereinbarung per WhatsApp oder Social Media."
+      },
+      {
+        "icon": "🚗",
+        "title": "Asphaltierte Straßen — Hybrid oder Limousine ideal",
+        "text": "Alle wichtigen Weinzentren in Kachetien, Kartli und Imeretien sind über Asphaltstraßen verbunden — ein sparsamer Hybrid hält die Reisekosten niedrig."
+      },
+      {
+        "icon": "⇄",
+        "title": "Nahtlose Einweg-Weinroute (0 ₾)",
+        "text": "Am Flughafen Kutaissi abholen, Imeretien besuchen (Archil Guniava / Baia’s), weiter nach Tiflis & Kachetien fahren und das Auto für 0 ₾ in Tiflis abgeben."
+      }
+    ],
+    "carsHeading": "Komfortable Autos für eine Wein-Rundreise durch Georgien",
+    "carsSubtitle": "Anzeige inklusive Rabatt für 6–13 Tage (-20 %). 0 ₾ Kaution, kostenloser Zweitfahrer, unbegrenzte Kilometer.",
+    "faqs": [
+      {
+        "q": "Was unterscheidet echten georgischen Quevri-Naturwein vom „hausgemachten“ Straßenwein?",
+        "a": "Echter Quevri-Naturwein entsteht aus biologischen Trauben, mit wilden Hefen und strenger Kellerhygiene in vergrabenen Ton-Quevris — ganz ohne chemische Zusätze oder zugesetzten Zucker. Achten Sie auf Erzeuger der Natural Wine Association (NWA)."
+      },
+      {
+        "q": "Brauche ich einen 4x4-SUV für Weingüter in Kachetien oder Imeretien?",
+        "a": "Nein — die Hauptstrecken nach Sighnaghi, Zinandali, Telawi, Kwareli, Napareuli, Kwaliti und Obtscha sind asphaltiert. Eine bequeme Limousine, ein Hybrid oder ein Crossover ist ideal."
+      },
+      {
+        "q": "Wo kann ich in Batumi und Tiflis Naturwein trinken, ohne aus der Stadt herauszufahren?",
+        "a": "In Batumi besuchen Sie MIDI Wine Bar & Shop (Gamsachurdia-Str. 19). In Tiflis erwarten Sie DADI Wine Bar (Dadiani-Str. 4), Vino Underground oder g.Vino. Für ein schickes Ambiente mit großer Auswahl beliebter georgischer Weine empfiehlt sich 8000 Vintages (in Tiflis und Batumi)."
+      }
+    ]
+  },
+  "things-to-do-batumi-winter": {
+    "title": "Batumi im Winter: Skigebiet Goderdsi, Paragraph SPA, Mtirala, Berg-Banja & Weinbars",
+    "description": "Die besten Wintererlebnisse in Batumi & Adscharien mit dem Auto: Skifahren & Schneemobile in Goderdsi (2–2,5 Std.), Ambassadori Goderdzi, Paragraph Schekwetili, Nationalpark Mtirala, Botanischer Garten, heißer Badezuber mit Meerblick-Sonnenuntergang, 360 Sky Bar, Panorama & Weinbar MIDI.",
+    "badge": "❄️ Winter-Guide • Batumi & das Bergland Adschariens per Mietwagen",
+    "h1": "Batumi im Winter entdecken: Von Schnee in Goderdsi & Berg-Banjas bis Meerblick & SPA",
+    "subtitle": "Der Winter in Batumi verbindet milde Schwarzmeersonne (+10 bis +15 °C an klaren Tagen) mit tiefem Pulverschnee nur 2–2,5 Autostunden entfernt in den Bergen. Unser lokaler Guide zu den besten Winteraktivitäten rund um Batumi mit dem Mietwagen.",
+    "readTime": "7 Min. Lesezeit",
+    "breadcrumb": "Batumi im Winter",
+    "intro": "Viele Reisende kennen Batumi nur als sommerliches Badeziel — dabei ist der Winter einer der besten Geheimtipps Georgiens. An einem einzigen Wochenende können Sie im verschneiten Goderdsi Ski und Schneemobil fahren, in einem holzbefeuerten Badezuber mit Blick auf den Sonnenuntergang über dem Schwarzen Meer entspannen, durch den immergrünen Nationalpark Mtirala und den Botanischen Garten wandern und den Abend bei Quevri-Naturwein oder Cocktails über den Lichtern der Stadt ausklingen lassen. Mit einem Mietwagen erreichen Sie all diese Orte in 20 Minuten bis 2,5 Stunden.",
+    "comparisonHeading": "Die besten Winter-Tagesausflüge & Aktivitäten ab Batumi",
+    "comparisonTable": {
+      "headers": [
+        "Aktivität / Reiseziel",
+        "Fahrt ab Batumi",
+        "Empfohlenes Fahrzeug"
+      ],
+      "rows": [
+        [
+          "Skigebiet Goderdsi (Schnee, Ski, Schneemobile, Après-Ski)",
+          "2–2,5 Stunden",
+          "4x4 / AWD SUV mit Winterreifen"
+        ],
+        [
+          "Paragraph Resort & Spa (Schekwetili)",
+          "45–50 Minuten",
+          "Jede Limousine, Hybrid oder SUV"
+        ],
+        [
+          "Nationalpark Mtirala & Botanischer Garten Batumi",
+          "20–45 Minuten",
+          "Jedes Auto oder Crossover"
+        ],
+        [
+          "Berg-Banja mit holzbefeuertem Badezuber, Eisbad & Grill",
+          "20–40 Minuten",
+          "Crossover / AWD SUV"
+        ],
+        [
+          "Enduro-Motorräder, Buggys & Offroad-Jeeptouren",
+          "25–45 Min. zur Basis",
+          "Mit jedem Auto zur Basis fahren; vor Ort geführte Tourfahrzeuge nutzen"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "goderdzi-ski-snow",
+        "badge": "Schnee & Skifahren • 2–2,5 Stunden ab Batumi",
+        "heading": "Skigebiet Goderdsi: Echter Schnee, Skifahren, Schneemobile & Après-Ski",
+        "paragraphs": [
+          "Sie möchten echten Alpen-Schnee erleben, ohne quer durchs ganze Land nach Gudauri zu fahren? Nur 2–2,5 Stunden landeinwärts von Batumi liegt das Skigebiet Goderdsi (auf über 2.000 m Höhe), berühmt für einen der tiefsten Pulverschnees in ganz Georgien."
+        ],
+        "bullets": [
+          "Skifahren und Snowboarden auf breiten, ruhigen Pisten ohne lange Wartezeiten am Lift.",
+          "Schneemobiltouren über aussichtsreiche Bergkämme und ruhige Spaziergänge durch tief verschneite Kiefernwälder.",
+          "Gemütliche Après-Ski-Bars direkt an der Piste mit Glühwein, heißer georgischer Küche und Musik.",
+          "Übernachten vor Ort: Gönnen Sie sich das moderne, gehobene Hotel Ambassadori Goderdzi (mit SPA & Komfort) oder wählen Sie gemütliche, preiswerte Holzhütten und Gästehäuser in der Umgebung."
+        ],
+        "callout": "Für Winterfahrten hinauf nach Goderdsi wählen Sie am besten einen AWD-/4x4-SUV mit Winterreifen — unsere Hauptflotte in Batumi hält zahlreiche bergtaugliche 4x4-Modelle bereit."
+      },
+      {
+        "id": "batumi-boulevard-dining-views",
+        "badge": "In Batumi • Promenade, Kulinarik & Skyline-Blick",
+        "heading": "Sonnige Wintertage in Batumi: Boulevard, Restaurants, Sky Bars & Naturwein",
+        "paragraphs": [
+          "An klaren, sonnigen Wintertagen zeigt sich Batumi ruhig, grün und ganz ohne Sommertrubel:"
+        ],
+        "bullets": [
+          "Boulevard von Batumi: Spazieren Sie kilometerweit unter Palmen entlang der Uferpromenade mit Kaffee und Winterblick aufs Meer.",
+          "Georgische Küche: Wärmen Sie sich mit ofenfrischem adscharischem Chatschapuri, Chinkali, Chartscho-Suppe und frischem Schwarzmeerfisch.",
+          "Abendliche Aussichten aus der Höhe: Besuchen Sie die 360 Sky Bar ganz oben im Sheraton Batumi oder das Restaurant Panorama für Cocktails zum Sonnenuntergang, Abendessen und weite Blicke über die leuchtende Stadt und das Meer.",
+          "Naturwein bei MIDI Wine Bar & Shop (Konstantine-Gamsachurdia-Str. 19): Batumis gemütliche Insider-Weinbar, die sich ganz authentischen georgischen Natur- und Quevri-Weinen kleiner unabhängiger Winzer widmet."
+        ]
+      },
+      {
+        "id": "paragraph-banya-spa",
+        "badge": "Wärme & Wellness • Winter-SPA",
+        "heading": "Paragraph Resort in Schekwetili & Berg-Banja mit heißem Badezuber",
+        "paragraphs": [
+          "Der Winter an der Schwarzmeerküste ist Hochsaison für wohltuende Kontraste und luxuriöse SPA-Auszeiten:"
+        ],
+        "bullets": [
+          "Paragraph Resort & Spa Shekvetili (45–50 Min. nördlich von Batumi): ikonisches 5-Sterne-Küstenresort mit riesigem begehbarem Aquarium in der Lobby, großem SPA-Bereich und beheiztem Meerwasser-Außenpool direkt am Schwarzen Meer — auch im Winter geöffnet.",
+          "Berg-Banja mit holzbefeuertem Badezuber (Tschan): Badehäuser an den Berghängen Adschariens mit dampfenden Outdoor-Zubern, eisigem Tauchbecken, Grillterrassen und unvergesslichem Blick auf den Sonnenuntergang über dem Meer."
+        ]
+      },
+      {
+        "id": "mtirala-botanical-nature",
+        "badge": "Immergrüne Natur • 20–45 Minuten",
+        "heading": "Nationalpark Mtirala & Botanischer Garten Batumi im Winter",
+        "paragraphs": [
+          "Dank des feucht-subtropischen Klimas Adschariens bleiben die Hügel das ganze Jahr über sattgrün:"
+        ],
+        "bullets": [
+          "Nationalpark Mtirala: malerische Wanderwege durch uralten kolchischen Regenwald, moosbewachsene Schluchten, Gebirgsbäche und Wasserfälle — im Winter herrlich ruhig.",
+          "Botanischer Garten Batumi: ein riesiger immergrüner Park auf den Klippen über dem Schwarzen Meer, in dem selbst im Winter Kamelien und Zitrusbäume entlang der Panoramawege blühen."
+        ]
+      },
+      {
+        "id": "enduro-buggy-jeeping",
+        "badge": "Adrenalin • Offroad-Abenteuer",
+        "heading": "Enduro-Crossmotorräder, Buggys & Offroad-Jeeptouren in Adscharien",
+        "paragraphs": [
+          "Lust auf Adrenalin? Outdoor-Anbieter rund um Batumi veranstalten das ganze Jahr über Touren in die wilden Ausläufer des Gebirges:"
+        ],
+        "bullets": [
+          "Geführte Enduro-Motorradtouren und Buggy-Ausflüge über Waldtrails und zu Bergaussichtspunkten (Strecken für Einsteiger wie auch für erfahrene Fahrer).",
+          "Offroad-Jeeptouren in höhergelegten Geländewagen zu abgelegenen Wasserfällen und Bergalmen Adschariens."
+        ],
+        "callout": "Gut zu wissen: Extremes Offroad-Fahren abseits öffentlicher/befestigter Straßen ist von der regulären Mietwagenversicherung ausgeschlossen — fahren Sie mit Ihrem bequemen Mietwagen direkt bis zur Abenteuer-Basis und steigen Sie dort auf die spezialisierten Buggys, Enduros oder Trail-Jeeps um."
+      }
+    ],
+    "tipsHeading": "Warum ein Mietwagen in Batumi den Winterurlaub so entspannt macht",
+    "tips": [
+      {
+        "icon": "🏔️",
+        "title": "Hauptflottenbasis direkt in Batumi",
+        "text": "Unsere größte Fahrzeugauswahl — inklusive winterbereifter 4x4-SUVs für Goderdsi — steht direkt in Batumi."
+      },
+      {
+        "icon": "💳",
+        "title": "0 ₾ Kaution & -20 % Rabatt für 6–13 Tage",
+        "text": "Im Voraus buchen ohne Vorauszahlung, ohne Kreditkartenblockierung und inklusive voller CDW + TPL-Versicherung."
+      },
+      {
+        "icon": "✈️",
+        "title": "Kostenlose Zustellung zum Flughafen Batumi (BUS)",
+        "text": "Kostenlose Abholung an unserer Basis in Batumi oder kostenlose Zustellung zum Flughafen Batumi / Hotel auf Anfrage."
+      },
+      {
+        "icon": "⇄",
+        "title": "Kostenlose Einwegmiete nach Kutaissi oder Tiflis (0 ₾)",
+        "text": "Am Flughafen Kutaissi landen, Batumi & Goderdsi im Winter genießen und den Wagen für 0 ₾ in Tiflis oder Kutaissi zurückgeben."
+      }
+    ],
+    "carsHeading": "Die besten Autos für Winterreisen nach Batumi & Goderdsi",
+    "carsSubtitle": "Die gezeigten Preise beinhalten den Rabatt für 6–13 Tage (-20 %). 0 ₾ Kaution, Vollversicherung, unbegrenzte Kilometer.",
+    "faqs": [
+      {
+        "q": "Wie weit ist das Skigebiet Goderdsi mit dem Auto von Batumi entfernt?",
+        "a": "Goderdsi liegt rund 2 bis 2,5 Autostunden von Batumi entfernt im Bergland Adschariens. Im Winter empfehlen wir dringend einen AWD-/4x4-SUV mit Winterreifen."
+      },
+      {
+        "q": "Lohnt sich Batumi im Winter auch, wenn ich nicht Ski fahre?",
+        "a": "Auf jeden Fall! An sonnigen Wintertagen hat es oft 10–15 °C — ideal für Spaziergänge am Boulevard von Batumi, Ausflüge in den Nationalpark Mtirala und den Botanischen Garten, einen Tag im Paragraph Resort & Spa in Schekwetili, eine Berg-Banja mit heißem Badezuber sowie Abende in der Weinbar MIDI oder der 360 Sky Bar."
+      },
+      {
+        "q": "Ist das Paragraph Resort & Spa in Schekwetili im Winter geöffnet?",
+        "a": "Ja, das Paragraph Resort & Spa ist ganzjährig geöffnet — inklusive des Indoor-Aquariums, des SPA-Bereichs und des beheizten Meerwasser-Außenpools."
+      }
+    ]
+  }
+}

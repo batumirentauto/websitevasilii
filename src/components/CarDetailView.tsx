@@ -22,6 +22,7 @@ import {
   getCityName,
 } from '@/context/AppContext'
 import { Locale } from '@/i18n/config'
+import { getSeoUi } from '@/i18n/seoUi'
 import {
   trackCarBooking,
   trackCarView,
@@ -50,6 +51,7 @@ export const CarDetailView: React.FC<{
   const [datesInput, setDatesInput] = useState('')
 
   const isRu = locale === 'ru' || locale === 'uk'
+  const ui = getSeoUi(locale)
   const effectivePriceGel = calculateDailyPrice(car.priceGel, duration, car.prices)
 
   useEffect(() => {
@@ -114,7 +116,7 @@ export const CarDetailView: React.FC<{
         {/* Breadcrumbs */}
         <nav className="flex items-center gap-2 text-xs text-[#86868B] mb-6 flex-wrap">
           <Link href={lp('/')} className="hover:text-[#1D1D1F] transition-colors">
-            {isRu ? 'Главная' : 'Home'}
+            {ui.home}
           </Link>
           <span>/</span>
           <Link href={lp(categoryLanding)} className="hover:text-[#1D1D1F] transition-colors">
@@ -289,15 +291,13 @@ export const CarDetailView: React.FC<{
               {/* Dates input */}
               <div className="mb-4">
                 <label className="text-xs font-bold text-[#1D1D1F] block mb-1.5">
-                  📅 {isRu ? 'Ваши даты поездки (прилёт — вылет):' : 'Your trip dates (arrival – departure):'}
+                  📅 {ui.tripDatesLabel}
                 </label>
                 <input
                   type="text"
                   value={datesInput}
                   onChange={(e) => setDatesInput(e.target.value)}
-                  placeholder={
-                    isRu ? 'Например: 12–22 мая, 10 дней...' : 'e.g. 12–22 May, 10 days...'
-                  }
+                  placeholder={ui.tripDatesPlaceholder}
                   className="w-full bg-[#F5F5F7] px-3.5 py-2.5 rounded-xl border border-black/[0.08] text-xs font-semibold text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:bg-white focus:ring-2 focus:ring-[#0088CC]"
                 />
               </div>
@@ -349,7 +349,7 @@ export const CarDetailView: React.FC<{
               </div>
 
               <p className="text-[11px] text-[#86868B] text-center mt-3">
-                ✓ {isRu ? 'Возврат в другом городе (Тбилиси / Батуми / Кутаиси) — 0 ₾' : 'Free one-way return between Kutaisi, Tbilisi & Batumi (0 ₾)'}
+                ✓ {ui.freeOneWayNote}
               </p>
             </div>
           </div>
@@ -359,7 +359,7 @@ export const CarDetailView: React.FC<{
             {/* Specifications */}
             <div className="bg-[#F5F5F7] rounded-3xl p-6 border border-black/[0.05]">
               <h2 className="text-base font-bold text-[#1D1D1F] mb-4">
-                {isRu ? 'Характеристики и условия' : 'Specifications & Included Benefits'}
+                {ui.specsHeading}
               </h2>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 text-xs">
                 <div>
@@ -431,10 +431,7 @@ export const CarDetailView: React.FC<{
             {/* Recommended Routes */}
             <div className="bg-[#FBFBFD] rounded-3xl p-6 border border-black/[0.06]">
               <h2 className="text-base font-bold text-[#1D1D1F] mb-3">
-                🗺️{' '}
-                {isRu
-                  ? `Подходящие маршруты по Грузии на ${car.name}`
-                  : `Best Georgia Road Trip Routes for ${car.name}`}
+                🗺️ {ui.bestRoutesForCar(car.name)}
               </h2>
               <ul className="space-y-2 text-xs sm:text-sm text-[#6E6E73]">
                 {recommendedRoutes.map((route, i) => (
@@ -452,7 +449,7 @@ export const CarDetailView: React.FC<{
         {similarCars.length > 0 && (
           <section className="mt-14 pt-10 border-t border-black/[0.06]">
             <h2 className="text-xl font-extrabold text-[#1D1D1F] mb-5">
-              {isRu ? 'Похожие автомобили в автопарке' : 'Similar Cars Available in Georgia'}
+              {ui.similarCarsHeading}
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
               {similarCars.map((sim) => (

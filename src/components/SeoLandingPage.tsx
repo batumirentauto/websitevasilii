@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { CatalogSection } from '@/components/CatalogSection'
 import { useApp, PHONE_NUMBER } from '@/context/AppContext'
 import { Locale } from '@/i18n/config'
+import { getSeoUi } from '@/i18n/seoUi'
 import {
   SEO_LANDINGS,
   SeoLandingSlug,
@@ -18,7 +19,7 @@ export const SeoLandingPage: React.FC<{
   const { setCity, lp, t } = useApp()
   const config = SEO_LANDINGS[slug]
   const copy = getLandingCopy(slug, locale)
-  const isRu = locale === 'ru' || locale === 'uk'
+  const ui = getSeoUi(locale)
 
   useEffect(() => {
     if (config.initialCity) {
@@ -34,7 +35,7 @@ export const SeoLandingPage: React.FC<{
           {/* Breadcrumbs */}
           <nav className="flex items-center gap-2 text-xs text-[#86868B] mb-5 flex-wrap">
             <Link href={lp('/')} className="hover:text-[#1D1D1F] transition-colors">
-              {isRu ? 'Главная' : 'Home'}
+              {ui.home}
             </Link>
             <span>/</span>
             <span className="text-[#1D1D1F] font-semibold">{copy.breadcrumb}</span>
@@ -57,13 +58,11 @@ export const SeoLandingPage: React.FC<{
                 href="#catalog"
                 className="h-11 px-6 rounded-full bg-[#1D1D1F] hover:bg-black text-white text-sm font-bold inline-flex items-center justify-center transition-colors shadow-sm"
               >
-                {isRu ? 'Смотреть доступные авто ↓' : 'Browse Available Cars ↓'}
+                {ui.browseAvailableCars}
               </a>
               <a
                 href={`https://wa.me/995591050752?text=${encodeURIComponent(
-                  isRu
-                    ? `Здравствуйте! Интересует ${copy.breadcrumb}. Подскажите доступные авто на мои даты.`
-                    : `Hello! I'm interested in ${copy.breadcrumb}. Could you share available cars for my trip dates?`
+                  ui.whatsappLandingPrompt(copy.breadcrumb)
                 )}`}
                 target="_blank"
                 rel="noreferrer"
@@ -112,7 +111,7 @@ export const SeoLandingPage: React.FC<{
       {copy.faqs.length > 0 && (
         <section className="max-w-4xl mx-auto px-4 sm:px-6 py-12 border-t border-black/[0.06]">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1D1D1F] tracking-tight mb-6">
-            {isRu ? 'Частые вопросы' : 'Frequently Asked Questions'}
+            {ui.faqHeading}
           </h2>
           <div className="space-y-4">
             {copy.faqs.map((faq, i) => (
@@ -131,7 +130,7 @@ export const SeoLandingPage: React.FC<{
       {/* Related SEO Landings (Internal Linking Hub) */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-10 border-t border-black/[0.06]">
         <h2 className="text-lg font-bold text-[#1D1D1F] mb-4">
-          {isRu ? 'Смотрите также' : 'Explore More Car Rental Options in Georgia'}
+          {ui.exploreMoreOptions}
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
           {config.relatedSlugs.map((relSlug) => {

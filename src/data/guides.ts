@@ -1,4 +1,12 @@
 import type { Locale } from '@/i18n/config'
+import guidesDe from '@/data/locales/guides/de.json'
+import guidesPl from '@/data/locales/guides/pl.json'
+import guidesUk from '@/data/locales/guides/uk.json'
+import guidesFr from '@/data/locales/guides/fr.json'
+import guidesIt from '@/data/locales/guides/it.json'
+import guidesTr from '@/data/locales/guides/tr.json'
+import guidesAr from '@/data/locales/guides/ar.json'
+import guidesFa from '@/data/locales/guides/fa.json'
 
 export const GUIDE_SLUGS = [
   '7-day-georgia-road-trip-kutaisi',
@@ -1506,18 +1514,22 @@ export function isValidGuideSlug(slug: string): slug is GuideSlug {
   return (GUIDE_SLUGS as readonly string[]).includes(slug)
 }
 
+const LOCALIZED_GUIDES: Partial<Record<Locale, Record<string, GuideCopy>>> = {
+  de: guidesDe as Record<string, GuideCopy>,
+  pl: guidesPl as Record<string, GuideCopy>,
+  uk: guidesUk as Record<string, GuideCopy>,
+  fr: guidesFr as Record<string, GuideCopy>,
+  it: guidesIt as Record<string, GuideCopy>,
+  tr: guidesTr as Record<string, GuideCopy>,
+  ar: guidesAr as Record<string, GuideCopy>,
+  fa: guidesFa as Record<string, GuideCopy>,
+}
+
 export function getGuideCopy(slug: GuideSlug, locale: Locale): GuideCopy {
   const article = GUIDE_ARTICLES[slug]
-  const base = locale === 'ru' || locale === 'uk' ? article.copy.ru : article.copy.en
-  const override = article.copy[locale as keyof typeof article.copy]
-  if (!override) return base
-  return {
-    ...base,
-    ...override,
-    variants: override.variants || base.variants,
-    sections: override.sections || base.sections,
-    comparisonTable: override.comparisonTable || base.comparisonTable,
-    tips: override.tips || base.tips,
-    faqs: override.faqs || base.faqs,
-  }
+  if (locale === 'en') return article.copy.en
+  if (locale === 'ru') return article.copy.ru
+  const localized = LOCALIZED_GUIDES[locale]?.[slug]
+  if (localized) return localized
+  return article.copy.en
 }

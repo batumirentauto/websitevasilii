@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import React from 'react'
 import { notFound } from 'next/navigation'
 import { isValidLocale, SUPPORTED_LOCALES } from '@/i18n/config'
+import { getSeoUi } from '@/i18n/seoUi'
 import { buildPageMetadata } from '@/i18n/metadata'
 import { GUIDE_ARTICLES, GUIDE_SLUGS, isValidGuideSlug, getGuideCopy } from '@/data/guides'
 import { BreadcrumbJsonLd } from '@/components/BreadcrumbJsonLd'
@@ -49,7 +50,7 @@ export default async function LocalizedGuideArticlePage({
   const article = GUIDE_ARTICLES[slug]
   const copy = getGuideCopy(slug, locale)
   const siteUrl = getServerSideURL().replace(/\/$/, '')
-  const isRu = locale === 'ru' || locale === 'uk'
+  const ui = getSeoUi(locale)
 
   const articleJsonLd = {
     '@context': 'https://schema.org',
@@ -97,7 +98,7 @@ export default async function LocalizedGuideArticlePage({
       <BreadcrumbJsonLd
         locale={locale}
         items={[
-          { name: isRu ? 'Гид по Грузии' : 'Georgia Travel Guides', url: '/guides' },
+          { name: ui.guidesHub, url: '/guides' },
           { name: copy.breadcrumb, url: `/guides/${slug}` },
         ]}
       />
