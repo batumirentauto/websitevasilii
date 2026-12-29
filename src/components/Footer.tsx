@@ -69,6 +69,10 @@ export const Footer: React.FC = () => {
       href: '/guides/best-natural-qvevri-wineries-georgia',
       label: isRu ? '🍷 Натуральные винодельни и бары' : isUa ? '🍷 Натуральні виноробні та бари' : '🍷 Natural Qvevri Wineries & Bars',
     },
+    {
+      href: '/guides/things-to-do-batumi-winter',
+      label: isRu ? '❄️ Батуми зимой (Годердзи, SPA)' : isUa ? '❄️ Батумі взимку (Годердзі, SPA)' : '❄️ Batumi in Winter (Goderdzi, SPA)',
+    },
   ]
 
   return (

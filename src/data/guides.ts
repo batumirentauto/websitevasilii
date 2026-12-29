@@ -4,6 +4,7 @@ export const GUIDE_SLUGS = [
   '7-day-georgia-road-trip-kutaisi',
   'rent-car-georgia-without-credit-card',
   'best-natural-qvevri-wineries-georgia',
+  'things-to-do-batumi-winter',
 ] as const
 export type GuideSlug = (typeof GUIDE_SLUGS)[number]
 
@@ -1170,6 +1171,332 @@ export const GUIDE_ARTICLES: Record<GuideSlug, GuideArticle> = {
           'اكتشف أجمل المزارع التاريخية والمنتجعات الريفية الفاخرة في وادي ألازاني وإيميريتي بسيارة بدون تأمين مع سائق ثانٍ مجاني.',
         readTime: '8 دقائق قراءة',
         breadcrumb: 'دليل كاخيتي والمزارع',
+      },
+    },
+  },
+
+  'things-to-do-batumi-winter': {
+    slug: 'things-to-do-batumi-winter',
+    publishedAt: '2026-12-29',
+    updatedAt: '2026-12-29',
+    heroImage: '/images/hero-georgia.jpg',
+    recommendedCarSlugs: [
+      'subaru-forester-2016',
+      'ford-escape-2010',
+      'hyundai-palisade',
+      'toyota-prius',
+    ],
+    relatedLandingSlugs: [
+      'batumi-airport-car-rental',
+      '4x4-suv-rental-georgia',
+      'no-deposit-car-rental-georgia',
+      'one-way-car-rental-georgia',
+    ],
+    copy: {
+      ru: {
+        title: 'Чем заняться в Батуми зимой: Годердзи, SPA в Paragraph, Мтирала, баня с чаном и винные бары',
+        description:
+          'Лучшие зимние развлечения в Батуми и Аджарии на машине: горнолыжный курорт Годердзи (2–2.5 часа), Ambassadori Goderdzi, Paragraph Шекветили, парк Мтирала, ботанический сад, баня с чаном с видом на море, Skybar 360, Panorama и бар MIDI.',
+        badge: '❄️ Зимний гид • Батуми и горная Аджария на авто',
+        h1: 'Чем заняться в Батуми зимой: от горнолыжного Годердзи и бани с чаном до набережной и SPA',
+        subtitle:
+          'Зимний Батуми — это редкое сочетание мягкого моря (+10…+15°C в солнечные дни) и настоящего глубокого снега всего в 2–2,5 часах езды в горах. Собрали честный гид, куда съездить из Батуми зимой на арендованной машине.',
+        readTime: '7 мин чтения',
+        breadcrumb: 'Батуми зимой',
+        intro:
+          'Многие думают, что Батуми — это только летний пляжный курорт. На самом деле зимой здесь можно за один уикенд покататься на лыжах и снегоходах в заснеженном Годердзи, попариться в горячем чане с видом на закат над Чёрным морем, прогуляться по вечнозелёному Ботаническому саду и парку Мтирала, а вечером выпить натурального квеври-вина или подняться в панорамный скайбар. Главное — взять машину, потому что самые крутые зимние точки находятся в 30–150 минутах от центра.',
+        comparisonHeading: 'Куда поехать из Батуми зимой: время в пути и формат отдыха',
+        comparisonTable: {
+          headers: ['Локация / активность', 'Время на авто от Батуми', 'Какое авто подойдёт'],
+          rows: [
+            ['Курорт Годердзи (лыжи, снег, снегоходы, après-ski)', '2–2.5 часа', 'Кроссовер / SUV 4x4 (AWD) на зимней резине'],
+            ['Paragraph Resort & Spa (Шекветили)', '45–50 минут', 'Любой седан, гибрид или кроссовер'],
+            ['Нацпарк Мтирала и Ботанический сад', '20–45 минут', 'Любое авто / кроссовер для комфорта'],
+            ['Баня с горячим чаном, купелью и барбекю в горах', '20–40 минут', 'Кроссовер / 4x4 (удобно на подъёмах)'],
+            ['Эндуро, багги и офф-роуд джиппинг в предгорьях', '25–45 минут до базы', 'Доезд на любом авто, катание на спецтехнике'],
+          ],
+        },
+        sections: [
+          {
+            id: 'goderdzi-ski-snow',
+            badge: 'Горы и снег • 2–2.5 часа от Батуми',
+            heading: 'Горнолыжный курорт Годердзи: снег, лыжи, снегоходы и après-ski',
+            paragraphs: [
+              'Хотите увидеть настоящую снежную зиму без переезда через всю страну в Гудаури? Всего в 2–2,5 часах езды от Батуми находится высокогорный курорт Годердзи (более 2 000 м над уровнем моря) с одним из самых снежных сезонов в Грузии.',
+            ],
+            bullets: [
+              'Катание на лыжах и сноуборде по широким трассам без длинных очередей на подъёмники.',
+              'Прогулки по заснеженному хвойному лесу и катание на снегоходах по горным хребтам.',
+              'Тёплые après-ski бары прямо у склонов — глинтвейн, горячая грузинская кухня и музыка после катания.',
+              'Где остаться на ночь: если хочется максимального комфорта и SPA — стильный Ambassadori Goderdzi Hotel; если нужен более бюджетный вариант — уютные деревянные коттеджи и гостевые дома рядом с курортом.',
+            ],
+            callout:
+              'Для поездки в Годердзи зимой выбирайте полноприводный автомобиль (AWD / 4x4) на зимней резине — в нашем автопарке в Батуми все горные кроссоверы подготовлены к зимним перевалам.',
+          },
+          {
+            id: 'batumi-boulevard-dining-views',
+            badge: 'В самом городе • Море, гастрономия и виды',
+            heading: 'Солнечный зимний Батуми: набережная, рестораны, скайбары и натуральное вино',
+            paragraphs: [
+              'В хорошую зимнюю погоду в Батуми тепло, свежо и почти нет летней суеты — идеальное время для неспешных прогулок и гастрономии:',
+            ],
+            bullets: [
+              'Длинная набережная (Батумский бульвар): километры прогулочной зоны вдоль моря, кофе с видом на волны и закаты без толп.',
+              'Грузинские рестораны: горячий аджарский хачапури, хинкали, харчо и свежая черноморская барабулька согревают лучше любого пледа.',
+              'Вечер на высоте: загляните в панорамный 360 Sky Bar на верхнем этаже отеля Sheraton Batumi или в ресторан Panorama — отличные коктейли, ужин и вид на ночные огни Батуми и море.',
+              'Натуральное вино в MIDI Wine Bar & Shop (ул. Константина Гамсахурдиа, 19): камерный бар с отборными натуральными квеври-винами от малых грузинских виноделов и отличными закусками.',
+            ],
+          },
+          {
+            id: 'paragraph-banya-spa',
+            badge: 'Релакс и SPA • Тёплая вода зимой',
+            heading: 'Отель Paragraph в Шекветили и баня с горячим чаном на горе',
+            paragraphs: [
+              'Зима в Аджарии — лучший сезон для тёплых бассейнов, SPA и банных контрастов:',
+            ],
+            bullets: [
+              'Paragraph Resort & Spa Shekvetili (45–50 минут от Батуми): один из самых впечатляющих отелей на всём побережье — огромный аквариум прямо в лобби, мощный SPA-комплекс и подогреваемый открытый бассейн с морской водой, в котором можно плавать даже в январе с видом на море.',
+              'Баня с горячим чаном в горах Аджарии: загородные банные комплексы на склонах гор с горячим чаном на дровах, ледяной купелью, зоной барбекю и потрясающим панорамным видом на Чёрное море и закат.',
+            ],
+          },
+          {
+            id: 'mtirala-botanical-nature',
+            badge: 'Природа круглый год • 20–45 минут',
+            heading: 'Национальный парк Мтирала и Батумский ботанический сад зимой',
+            paragraphs: [
+              'Благодаря субтропическому климату природа вокруг Батуми остаётся зелёной даже в разгар зимы:',
+            ],
+            bullets: [
+              'Национальный парк Мтирала: маршруты для пеших прогулок через реликтовый колхидский лес, мох, горные реки, водопад и подвесной мост — зимой здесь особенно тихо и мистически красиво.',
+              'Батумский ботанический сад: огромная вечнозелёная территория на зелёном мысу прямо над морем, где зимой цветут камелии, цитрусовые и открываются лучшие панорамы побережья.',
+            ],
+          },
+          {
+            id: 'enduro-buggy-jeeping',
+            badge: 'Адреналин • Активный отдых',
+            heading: 'Кроссовые мотоциклы, багги и офф-роуд джиппинг в предгорьях',
+            paragraphs: [
+              'Если хочется драйва и грязевых маршрутов по горам, в окрестностях Батуми круглый год работают базы активного отдыха:',
+            ],
+            bullets: [
+              'Эндуро (кроссовые мотоциклы) и багги-туры по лесным и горным тропам Аджарии — маршруты подбирают и для новичков, и для опытных райдеров.',
+              'Джиппинг / офф-роуд туры на подготовленных внедорожниках к труднодоступным горным смотровым и водопадам.',
+            ],
+            callout:
+              'Напоминаем: на обычном арендованном автомобиле выезд на жёсткое бездорожье запрещён по условиям страховки — удобнее всего доехать на комфортной машине прямо до базы багги/эндуро, а по бездорожью прокатиться на специально подготовленной технике.',
+          },
+        ],
+        tipsHeading: 'Почему зимой в Батуми особенно удобно быть на машине',
+        tips: [
+          {
+            icon: '🏔️',
+            title: 'Главная база автопарка — в Батуми',
+            text: 'В Батуми у нас максимальный выбор машин, включая полноприводные кроссоверы 4x4 на зимней резине для поездок в Годердзи.',
+          },
+          {
+            icon: '💳',
+            title: 'Залог 0 ₾ и скидки -20% от 6 дней',
+            text: 'Зимний уикенд или неделя отдыха без блокировки денег на карте и без предоплаты. Полное КАСКО + ОСАГО уже в цене.',
+          },
+          {
+            icon: '✈️',
+            title: 'Бесплатная подача в аэропорт Батуми',
+            text: 'Выдача с базы бесплатно, подача в аэропорт Батуми (BUS) или к отелю — бесплатно по запросу.',
+          },
+          {
+            icon: '⇄',
+            title: 'Возврат в Кутаиси или Тбилиси — 0 ₾',
+            text: 'Прилетели в Кутаиси, отдохнули в Батуми и Годердзи, улетаете из Тбилиси? Вернуть авто в другом городе можно за 0 ₾.',
+          },
+        ],
+        carsHeading: 'Лучшие авто для зимнего отдыха в Батуми и поездок в Годердзи',
+        carsSubtitle:
+          'Цены указаны за сутки при аренде на 6–13 дней (-20%). Залог 0 ₾, КАСКО + ОСАГО и безлимитный пробег включены.',
+        faqs: [
+          {
+            q: 'Сколько ехать из Батуми до горнолыжного курорта Годердзи зимой?',
+            a: 'Около 2–2,5 часов по живописной дороге через горную Аджарию. Зимой для комфортного и безопасного подъёма рекомендуем полноприводный кроссовер (4x4 / AWD) на зимней резине.',
+          },
+          {
+            q: 'Стоит ли ехать в Батуми зимой, если не катаешься на лыжах?',
+            a: 'Да! В солнечные дни в Батуми +10…+15°C: открыты длинная набережная, Ботанический сад, нацпарк Мтирала, SPA-отель Paragraph в Шекветили, горные бани с горячими чанами, винные бары (MIDI) и панорамные рестораны (360 Sky Bar, Panorama).',
+          },
+          {
+            q: 'Открыт ли отель Paragraph в Шекветили и его подогреваемый бассейн зимой?',
+            a: 'Да, Paragraph Resort & Spa Shekvetili работает круглый год, включая огромный крытый аквариум, SPA-зону и подогреваемый открытый бассейн с морской водой.',
+          },
+        ],
+      },
+
+      en: {
+        title: 'Things to Do in Batumi in Winter: Goderdzi Ski Resort, Paragraph SPA, Mtirala, Mountain Bath & Wine Bars',
+        description:
+          'Best winter experiences in Batumi & Adjara by car: skiing & snowmobiles in Goderdzi (2–2.5 hrs), Ambassadori Goderdzi, Paragraph Shekvetili, Mtirala National Park, Botanical Garden, hot-tub banya with sea sunset views, 360 Sky Bar, Panorama & MIDI wine bar.',
+        badge: '❄️ Winter Guide • Batumi & Mountainous Adjara by Car',
+        h1: 'Things to Do in Batumi in Winter: From Goderdzi Snow & Mountain Baths to Sea Views & SPA',
+        subtitle:
+          'Winter in Batumi blends mild Black Sea sunshine (+10 to +15°C on clear days) with deep alpine snow just 2–2.5 hours away in the mountains. Here is our local guide to the best winter adventures in and around Batumi by car.',
+        readTime: '7 min read',
+        breadcrumb: 'Batumi in Winter',
+        intro:
+          'Most travelers only think of Batumi as a summer beach destination — which means winter is Georgia’s best-kept secret. In a single weekend you can ski and ride snowmobiles in snowy Goderdzi, soak in a wood-fired hot tub overlooking a Black Sea sunset, hike evergreen Mtirala National Park and the Botanical Garden, and unwind with natural qvevri wine or panoramic skyline cocktails. Having a rental car unlocks all of these spots within 20 minutes to 2.5 hours of town.',
+        comparisonHeading: 'Best Winter Day Trips & Activities from Batumi',
+        comparisonTable: {
+          headers: ['Activity / Destination', 'Drive from Batumi', 'Recommended Car'],
+          rows: [
+            ['Goderdzi Ski Resort (snow, skiing, snowmobiles, après-ski)', '2–2.5 hours', '4x4 / AWD SUV with winter tires'],
+            ['Paragraph Resort & Spa (Shekvetili)', '45–50 minutes', 'Any sedan, hybrid, or SUV'],
+            ['Mtirala National Park & Batumi Botanical Garden', '20–45 minutes', 'Any car or crossover'],
+            ['Mountain Banya with wood-fired hot tub, ice plunge & BBQ', '20–40 minutes', 'Crossover / AWD SUV'],
+            ['Dirt bikes (enduro), buggies & off-road jeeping', '25–45 min to base', 'Drive any car to base; ride guided gear'],
+          ],
+        },
+        sections: [
+          {
+            id: 'goderdzi-ski-snow',
+            badge: 'Snow & Skiing • 2–2.5 Hours from Batumi',
+            heading: 'Goderdzi Ski Resort: Real Snow, Skiing, Snowmobiles & Après-Ski',
+            paragraphs: [
+              'Want real alpine snow without crossing the entire country to Gudauri? Just 2–2.5 hours inland from Batumi sits Goderdzi Ski Resort (over 2,000 m elevation), famous for having some of the deepest powder in Georgia.',
+            ],
+            bullets: [
+              'Skiing and snowboarding on wide, uncrowded slopes with minimal lift lines.',
+              'Snowmobile rides along panoramic mountain ridges and peaceful walks through snowy pine forests.',
+              'Cozy après-ski bars right by the slopes serving mulled wine, hot Georgian comfort food, and music.',
+              'Where to stay overnight: splash out on the modern, upscale Ambassadori Goderdzi Hotel (with SPA & comfort), or choose cozy budget-friendly wooden cottages and guesthouses nearby.',
+            ],
+            callout:
+              'For winter drives up to Goderdzi, choose an AWD / 4x4 SUV equipped with winter tires — our main fleet base in Batumi has plenty of mountain-ready 4x4s.',
+          },
+          {
+            id: 'batumi-boulevard-dining-views',
+            badge: 'In Batumi • Seafront, Dining & Skyline Views',
+            heading: 'Sunny Winter Days in Batumi: Boulevard, Restaurants, Sky Bars & Natural Wine',
+            paragraphs: [
+              'On crisp, sunny winter days, Batumi is calm, green, and free of summer crowds:',
+            ],
+            bullets: [
+              'Batumi Boulevard: stroll kilometers of palm-lined seafront promenade with coffee and winter sea views.',
+              'Georgian dining: warm up with freshly baked Adjarian khachapuri, khinkali, kharcho soup, and local Black Sea fish.',
+              'High-floor evening views: head up to 360 Sky Bar at the top of Sheraton Batumi or Panorama Restaurant for sunset cocktails, dinner, and sweeping views over the glowing city and sea.',
+              'Natural wine at MIDI Wine Bar & Shop (19 Konstantine Gamsakhurdia St): Batumi’s cozy insider bar focused exclusively on authentic Georgian natural & qvevri wines from small independent winemakers.',
+            ],
+          },
+          {
+            id: 'paragraph-banya-spa',
+            badge: 'Warmth & Wellness • Winter SPA',
+            heading: 'Paragraph Resort in Shekvetili & Mountain Banya with Hot Tub',
+            paragraphs: [
+              'Winter on the Black Sea coast is peak season for thermal contrasts and luxury SPA escapes:',
+            ],
+            bullets: [
+              'Paragraph Resort & Spa Shekvetili (45–50 min north of Batumi): iconic 5-star coastal resort featuring a massive walk-through aquarium in the lobby, full SPA facilities, and a heated outdoor seawater pool overlooking the Black Sea — open even in winter.',
+              'Mountain banya with wood-fired hot tub (chan): hillside bathhouses in Adjara offering steaming outdoor hot tubs, icy cold plunges, BBQ terraces, and dramatic views of the sea sunset from the mountain slopes.',
+            ],
+          },
+          {
+            id: 'mtirala-botanical-nature',
+            badge: 'Evergreen Nature • 20–45 Minutes',
+            heading: 'Mtirala National Park & Batumi Botanical Garden in Winter',
+            paragraphs: [
+              'Thanks to Adjara’s humid subtropical climate, the hills stay lush green year-round:',
+            ],
+            bullets: [
+              'Mtirala National Park: scenic hiking trails through ancient Colchic rainforest, mossy canyons, mountain streams, and waterfalls — wonderfully quiet in winter.',
+              'Batumi Botanical Garden: a massive evergreen cliffside park overlooking the Black Sea, where winter camellias and citrus trees bloom along panoramic walking paths.',
+            ],
+          },
+          {
+            id: 'enduro-buggy-jeeping',
+            badge: 'Adrenaline • Off-Road Adventures',
+            heading: 'Enduro Dirt Bikes, Buggies & Off-Road Jeeping in Adjara',
+            paragraphs: [
+              'Craving adrenaline? Outdoor adventure operators around Batumi run year-round tours into the rugged foothills:',
+            ],
+            bullets: [
+              'Guided enduro dirt bike rides and buggy tours through forest trails and mountain viewpoints (routes for both beginners and experienced riders).',
+              'Off-road jeeping excursions in lifted 4x4s to remote Adjarian waterfalls and highlands.',
+            ],
+            callout:
+              'Good to know: extreme off-roading without paved/public roads is excluded from standard rental car insurance — drive your comfortable rental car straight to the adventure base, then hop on their specialized buggies, dirt bikes, or trail jeeps.',
+          },
+        ],
+        tipsHeading: 'Why Renting a Car in Batumi Makes Winter Travel Effortless',
+        tips: [
+          {
+            icon: '🏔️',
+            title: 'Main Fleet Hub Right in Batumi',
+            text: 'Our largest selection of cars — including winter-tire 4x4 SUVs for Goderdzi — is based right in Batumi.',
+          },
+          {
+            icon: '💳',
+            title: '0 ₾ Deposit & -20% Off for 6–13 Days',
+            text: 'Book in advance with zero prepayment, no credit card hold, and full CDW + TPL insurance included.',
+          },
+          {
+            icon: '✈️',
+            title: 'Free Batumi Airport (BUS) Delivery',
+            text: 'Free pickup at our Batumi base or free delivery to Batumi Airport / hotel on request.',
+          },
+          {
+            icon: '⇄',
+            title: 'Free One-Way to Kutaisi or Tbilisi (0 ₾)',
+            text: 'Fly into Kutaisi Airport, enjoy winter Batumi & Goderdzi, and return the car in Tbilisi or Kutaisi for 0 ₾.',
+          },
+        ],
+        carsHeading: 'Best Cars for Winter Batumi & Goderdzi Trips',
+        carsSubtitle:
+          'Rates shown include the 6–13 day discount (-20%). 0 ₾ deposit, full insurance, unlimited mileage.',
+        faqs: [
+          {
+            q: 'How far is Goderdzi Ski Resort from Batumi by car?',
+            a: 'Goderdzi is about 2 to 2.5 hours from Batumi via mountainous Adjara. In winter, we strongly recommend an AWD / 4x4 SUV fitted with winter tires.',
+          },
+          {
+            q: 'Is Batumi worth visiting in winter if I don’t ski?',
+            a: 'Absolutely! Clear winter days often reach 10–15°C — great for walking Batumi Boulevard, exploring Mtirala National Park and the Botanical Garden, visiting Paragraph Resort & Spa in Shekvetili, soaking in a mountain hot-tub banya, and enjoying MIDI wine bar or 360 Sky Bar.',
+          },
+          {
+            q: 'Is Paragraph Resort & Spa in Shekvetili open in winter?',
+            a: 'Yes, Paragraph Resort & Spa operates year-round, including its indoor aquarium, SPA, and heated outdoor seawater pool.',
+          },
+        ],
+      },
+
+      pl: {
+        title: 'Co robić w Batumi zimą: narty w Goderdzi, Paragraph SPA, Mtirala, bania z balią i wino',
+        description:
+          'Zimowy przewodnik po Batumi i Adżarii samochodem: ośrodek narciarski Goderdzi (2–2.5 godz.), Ambassadori Goderdzi, hotel Paragraph w Szekwetili, park Mtirala, Ogród Botaniczny, bania z widokiem na morze, 360 Sky Bar i MIDI Wine Bar.',
+        badge: '❄️ Przewodnik zimowy • Batumi i Adżaria samochodem',
+        h1: 'Co robić w Batumi zimą: narty w Goderdzi, SPA w Paragraph, góry i wino',
+        subtitle:
+          'Zimowe Batumi łączy łagodne słońce nad Morzem Czarnym z prawdziwym śniegiem i nartami w Goderdzi zaledwie 2–2,5 godziny drogi autem. Sprawdź nasz lokalny przewodnik.',
+        readTime: '7 min czytania',
+        breadcrumb: 'Batumi zimą',
+      },
+
+      de: {
+        title: 'Batumi im Winter: Skifahren in Goderdzi, Paragraph SPA, Mtirala, Berg-Banja & Weinbars',
+        description:
+          'Die besten Winter-Tipps für Batumi & Adscharien mit dem Mietwagen: Skigebiet Goderdzi (2–2,5 Std.), Ambassadori Goderdzi, Paragraph Shekvetili, Mtirala-Nationalpark, Botanischer Garten, 360 Sky Bar & MIDI Wine Bar.',
+        badge: '❄️ Winter-Guide • Batumi & Adscharien mit dem Auto',
+        h1: 'Batumi im Winter: Von Skifahren in Goderdzi bis SPA am Meer & Naturwein',
+        subtitle:
+          'Milde Wintertage am Schwarzen Meer und echter Tiefschnee im Skigebiet Goderdzi nur 2–2,5 Stunden entfernt — der perfekte Winter-Roadtrip ab Batumi ohne Kaution (0 ₾).',
+        readTime: '7 Min. Lesezeit',
+        breadcrumb: 'Batumi im Winter',
+      },
+
+      ar: {
+        title: 'أفضل أنشطة الشتاء في باتومي بالسيارة: منتجع غوديردزي الثلجي، باراغراف سبا، متيرالا والمطاعم',
+        description:
+          'دليل الشتاء في باتومي وأجاريا بالسيارة: التزلج والثلوج في غوديردزي (ساعتين من باتومي)، فندق أمباسادوري غوديردزي، منتجع باراغراف شيكفيتيلي، حديقة متيرالا الوطنية، الحديقة النباتية وإطلالات سكاي بار 360.',
+        badge: '❄️ دليل الشتاء • باتومي وجبال أجاريا بالسيارة',
+        h1: 'أجمل أنشطة الشتاء في باتومي: من ثلوج غوديردزي إلى منتجع باراغراف والطبيعة',
+        subtitle:
+          'استمتع بدفء البحر الأسود نهاراً والثلوج الكثيفة والتزلج في منتجع غوديردزي على بُعد ساعتين فقط بالسيارة من باتومي بدون وديعة (0 لاري).',
+        readTime: '7 دقائق قراءة',
+        breadcrumb: 'باتومي في الشتاء',
       },
     },
   },
