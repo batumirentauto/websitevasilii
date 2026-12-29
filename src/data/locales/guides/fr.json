@@ -612,5 +612,164 @@
         "a": "Oui, le Paragraph Resort & Spa est ouvert toute l'année, y compris son aquarium intérieur, son SPA et sa piscine extérieure chauffée à l'eau de mer."
       }
     ]
+  },
+  "georgia-driving-rules-tolls-parking-fines": {
+    "title": "Y a-t-il des routes à péage en Géorgie ? + Stationnement, carburant, amendes téléphone, accidents & animaux sur la route",
+    "description": "Guide de conduite honnête en Géorgie : zéro péage, pourquoi ne jamais régler un accident à l'amiable, amendes pour téléphone en main, permis physique obligatoire, radars tronçons (+15 km/h), stationnement, stations-service & vaches sur l'autoroute.",
+    "badge": "🚦 Guide conduite • Péages, stationnement, police & code de la route en Géorgie",
+    "h1": "Y a-t-il des routes à péage en Géorgie ? Stationnement, carburant, amendes téléphone & vraies règles locales",
+    "subtitle": "Réponse courte : la Géorgie ne compte aucune route à péage ni vignette. Il existe toutefois 5 règles pratiques où les touristes perdent de l'argent — du règlement à l'amiable d'un petit accrochage aux amendes pour téléphone en main et aux vaches sur le terre-plein central.",
+    "readTime": "7 min de lecture",
+    "breadcrumb": "Péages, règles & amendes",
+    "intro": "Conduire à travers la Géorgie est simple : les grands axes reliant Tbilissi, Koutaïssi et Batoumi sont gratuits et bien entretenus, et Google Maps / Waze fonctionnent de manière fiable. Pour profiter de votre road trip sans aucune amende ni mauvaise surprise, voici les règles locales essentielles que tout conducteur étranger doit connaître avant de tourner la clé.",
+    "comparisonHeading": "Mémo rapide : les règles de conduite en Géorgie",
+    "comparisonTable": {
+      "headers": [
+        "Sujet",
+        "Règle en Géorgie",
+        "Points de vigilance"
+      ],
+      "rows": [
+        [
+          "Routes à péage / vignettes",
+          "Aucune (0 ₾)",
+          "Toutes les autoroutes et routes de montagne sont gratuites pour les voitures"
+        ],
+        [
+          "Téléphone en main au volant",
+          "Activement verbalisé par la police",
+          "Utilisez toujours un support de tableau de bord, le Bluetooth ou CarPlay"
+        ],
+        [
+          "Permis de conduire",
+          "Original physique obligatoire",
+          "Les permis numériques / sur application mobile ne sont PAS acceptés pour les étrangers"
+        ],
+        [
+          "Radars de vitesse",
+          "Marge de tolérance de +15 km/h",
+          "Les autoroutes utilisent des radars tronçons (vitesse moyenne)"
+        ],
+        [
+          "Accident matériel mineur",
+          "Toujours appeler le 112 et faire un constat",
+          "Ne réglez jamais à l'amiable — l'assurance exige un rapport officiel"
+        ],
+        [
+          "Alcool au volant",
+          "Limite stricte de 0,3 ‰",
+          "Lourdes amendes et retrait de permis ; ajoutez un 2e conducteur gratuit (0 ₾)"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "toll-roads-fuel-parking",
+        "badge": "1. Péages, carburant & stationnement",
+        "heading": "Zéro péage, meilleures stations-service et stationnement à Tbilissi et Batoumi",
+        "paragraphs": [
+          "Il n'existe aucune route à péage, barrière de péage ni vignette autoroutière en Géorgie pour les véhicules de tourisme — vous pouvez circuler librement dans tout le pays."
+        ],
+        "bullets": [
+          "Meilleures enseignes de carburant : Wissol, Rompetrol, Gulf et Socar offrent un carburant fiable et acceptent cartes bancaires et espèces (un pompiste vous sert généralement).",
+          "Stationnement payant à Tbilissi & Batoumi : les zones centrales appliquent un tarif horaire par zone, réglable via des applications mobiles ou des bornes de rue avec le numéro de plaque. Les contrôleurs passent fréquemment.",
+          "Vérifier les amendes radar en ligne : vous pouvez consulter à tout moment les contraventions par numéro de plaque sur protocols.ge."
+        ]
+      },
+      {
+        "id": "accident-never-settle-informally",
+        "badge": "2. Règle n° 1 après tout accident",
+        "heading": "Pourquoi il ne faut jamais « s'arranger à l'amiable » après un accrochage",
+        "paragraphs": [
+          "Si un conducteur local heurte votre voiture (même une légère rayure sur le pare-chocs ou le rétroviseur), vous entendrez presque à coup sûr un plaidoyer pressant : « Mon ami, s'il te plaît, n'appelle pas la police — j'ai mon propre mécanicien, je paierai tout demain. » N'acceptez jamais cela lorsque votre voiture de location est assurée."
+        ],
+        "bullets": [
+          "Pas de rapport de police (112) = aucune prise en charge par l'assurance CDW.",
+          "Une fois que vous repartez sur une simple promesse orale, l'autre conducteur cesse souvent de répondre au téléphone — vous laissant avec l'intégralité de la facture de réparation dans un pays étranger.",
+          "Lorsque la police de patrouille constate officiellement que l'autre conducteur est en tort, l'assurance complète CDW couvre intégralement les dommages sans aucun frais pour vous.",
+          "Marche à suivre exacte : ne déplacez pas les véhicules (ou filmez d'abord une vidéo claire montrant le marquage au sol), appelez votre loueur ainsi que le 112 (opérateurs anglophones 24/7), et insistez poliment pour obtenir un constat officiel."
+        ],
+        "callout": "VASILII RENT met à votre disposition une ligne d'assistance routière et accident dédiée 24/7 (+995 591 181 430) — nous vous guidons étape par étape."
+      },
+      {
+        "id": "phone-fines-and-license",
+        "badge": "3. Police & règles de permis",
+        "heading": "Amendes pour téléphone en main & permis de conduire physique obligatoire",
+        "paragraphs": [
+          "La police de patrouille géorgienne circule en permanence gyrophares allumés et applique strictement deux règles :"
+        ],
+        "bullets": [
+          "Téléphone en main en conduisant : la police arrête et verbalise activement les conducteurs, même si vous tenez simplement le téléphone pour regarder Google Maps. Fixez toujours votre téléphone sur un support et utilisez le Bluetooth ou Apple CarPlay.",
+          "Original physique uniquement : les permis numériques sur application mobile ou les photos sur téléphone ne sont PAS acceptés pour les conducteurs étrangers en Géorgie et sont considérés comme une conduite sans permis.",
+          "Permis de conduire international (PCI) : si votre permis national utilise l'alphabet latin (UE, Royaume-Uni, États-Unis, Canada, Australie, Émirats arabes unis, Israël, CEI avec caractères latins), aucun PCI n'est requis."
+        ]
+      },
+      {
+        "id": "speed-cameras-alcohol",
+        "badge": "4. Radars & alcoolémie",
+        "heading": "Zones de radars tronçons (+15 km/h) & limite stricte d'alcoolémie",
+        "bullets": [
+          "Radars tronçons de vitesse moyenne : sur l'autoroute Tbilissi–Koutaïssi–Batoumi, freiner juste devant un portique ne sert à rien — le système calcule votre vitesse moyenne sur l'ensemble du tronçon.",
+          "Tolérance de vitesse : +15 km/h au-dessus de la limite affichée (par exemple, dans une zone à 90 km/h, l'amende s'applique à partir de 106 km/h).",
+          "Limite d'alcoolémie : seuil strict de 0,3 ‰ sanctionné par de lourdes amendes et un retrait de permis. Pour les dégustations de vin en Kakhétie, passez la nuit sur place ou ajoutez gratuitement un 2e conducteur (0 ₾) à votre contrat."
+        ]
+      },
+      {
+        "id": "cows-pigs-on-highways",
+        "badge": "5. Animaux sur la route",
+        "heading": "Vaches sur les terre-pleins d'autoroute & cochons dans l'ouest de la Géorgie",
+        "paragraphs": [
+          "En Géorgie, le bétail ne se limite pas aux lacets de montagne de Svanétie ou de Kazbegui — restez vigilant même sur les autoroutes à plusieurs voies :"
+        ],
+        "bullets": [
+          "Vaches sur les autoroutes : les vaches paissent tranquillement sur le terre-plein central herbeux des grands axes et traversent les voies rapides au crépuscule pour rentrer.",
+          "Cochons dans l'ouest de la Géorgie (Iméréthie, Mingrélie, Adjarie) : plus bas, plus rapides et plus difficiles à repérer à la tombée du jour.",
+          "Règle d'or : levez le pied à l'approche des virages sans visibilité et dès que vous apercevez des animaux sur le bas-côté ou le terre-plein central."
+        ]
+      }
+    ],
+    "tipsHeading": "Comment conduire en Géorgie en toute sérénité",
+    "tips": [
+      {
+        "icon": "🛡️",
+        "title": "Assurance complète CDW + TPL incluse",
+        "text": "La couverture complète est intégrée à chaque tarif VASILII RENT, avec 0 ₾ de franchise pour les conducteurs ayant 2 ans et plus d'expérience."
+      },
+      {
+        "icon": "🚨",
+        "title": "Assistance routière & accident 24/7",
+        "text": "Ligne d'urgence dédiée et garantie de véhicule de remplacement pour que votre voyage ne s'arrête jamais."
+      },
+      {
+        "icon": "👥",
+        "title": "Deuxième conducteur gratuit (0 ₾)",
+        "text": "Partagez les longs trajets sur autoroute et les dégustations dans les régions viticoles sans aucun supplément."
+      },
+      {
+        "icon": "🛣️",
+        "title": "Kilométrage illimité & 0 ₾ de caution",
+        "text": "Explorez la Géorgie librement, sans plafond de kilomètres ni blocage sur carte bancaire."
+      }
+    ],
+    "carsHeading": "Voitures fiables et pleinement assurées pour sillonner la Géorgie",
+    "carsSubtitle": "Les tarifs affichés incluent la remise de 6 à 13 jours (-20 %). 0 ₾ de caution, assurance complète CDW + TPL, kilométrage illimité & assistance 24/7.",
+    "faqs": [
+      {
+        "q": "Y a-t-il des routes à péage ou des vignettes en Géorgie ?",
+        "a": "Non ! La Géorgie ne possède aucune route à péage ni vignette pour les voitures de tourisme — chaque axe, y compris la voie rapide Tbilissi–Koutaïssi–Batoumi, est entièrement gratuit."
+      },
+      {
+        "q": "La police géorgienne verbalise-t-elle les touristes qui tiennent leur téléphone au volant ?",
+        "a": "Oui, la police de patrouille met activement des amendes aux conducteurs tenant leur téléphone en main, même simplement pour regarder la navigation. Utilisez toujours un support de téléphone ou le Bluetooth / CarPlay."
+      },
+      {
+        "q": "Que faire si un conducteur local demande de régler un petit accident sans appeler la police ?",
+        "a": "N'acceptez jamais un arrangement à l'amiable. Appelez toujours le 112 et votre loueur pour établir un constat de police officiel — sinon l'assurance complète ne pourra pas couvrir la réparation."
+      },
+      {
+        "q": "Comment vérifier si j'ai reçu une amende radar en Géorgie ?",
+        "a": "Vous pouvez vérifier vos contraventions radar à tout moment en ligne avec le numéro de plaque sur le portail officiel protocols.ge."
+      }
+    ]
   }
 }

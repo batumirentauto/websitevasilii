@@ -612,5 +612,164 @@
         "a": "Sì, il Paragraph Resort & Spa è aperto tutto l’anno, inclusi il grande acquario interno, la SPA e la piscina esterna riscaldata ad acqua di mare."
       }
     ]
+  },
+  "georgia-driving-rules-tolls-parking-fines": {
+    "title": "Ci Sono Strade a Pedaggio in Georgia? + Parcheggi, Carburante, Multe per il Telefono, Incidenti e Bestiame in Autostrada",
+    "description": "Guida onesta alla guida in Georgia: zero autostrade a pedaggio, perché non devi mai risolvere un incidente in modo informale, multe della polizia per il telefono in mano, regola della patente fisica, tutor di velocità media (+15 km/h), parcheggi, benzinai e mucche in autostrada.",
+    "badge": "🚦 Guida alla Guida • Pedaggi, Parcheggi, Polizia e Regole Stradali in Georgia",
+    "h1": "Ci Sono Strade a Pedaggio in Georgia? Parcheggi, Carburante, Multe per il Telefono e Regole Locali Reali",
+    "subtitle": "Risposta breve: in Georgia non esistono strade a pedaggio né vignette. Tuttavia, ci sono 5 regole pratiche su strada dove i turisti perdono soldi — dal risolvere piccoli incidenti in via informale alle multe per il telefono in mano, fino alle mucche che pascolano sullo spartiacque autostradale.",
+    "readTime": "7 min di lettura",
+    "breadcrumb": "Pedaggi, Regole e Multe",
+    "intro": "Guidare in Georgia è semplice: le principali autostrade che collegano Tbilisi, Kutaisi e Batumi sono gratuite e ben asfaltate, e Google Maps / Waze funzionano in modo affidabile. Per goderti il viaggio on the road senza una sola multa o grattacapo, ecco le regole locali pratiche che ogni conducente straniero dovrebbe conoscere prima di girare la chiave.",
+    "comparisonHeading": "Promemoria Rapido: Regole di Guida in Georgia",
+    "comparisonTable": {
+      "headers": [
+        "Tema",
+        "Regola in Georgia",
+        "A Cosa Fare Attenzione"
+      ],
+      "rows": [
+        [
+          "Strade a pedaggio / vignette",
+          "Nessuna (0 ₾)",
+          "Tutte le autostrade e strade di montagna sono gratuite per le autovetture"
+        ],
+        [
+          "Telefono in mano alla guida",
+          "Multato attivamente dalla polizia stradale",
+          "Usa sempre un supporto da cruscotto, Bluetooth o CarPlay"
+        ],
+        [
+          "Patente di guida",
+          "Richiesto l’originale fisico",
+          "Le patenti digitali o su app NON sono accettate per gli stranieri"
+        ],
+        [
+          "Autovelox",
+          "Margine di tolleranza +15 km/h",
+          "Le autostrade usano sistemi di controllo della velocità media di tratta"
+        ],
+        [
+          "Piccolo incidente stradale",
+          "Chiama sempre il 112 e fai redigere verbale",
+          "Non accordarti mai in via informale — l’assicurazione richiede un verbale ufficiale"
+        ],
+        [
+          "Guida in stato di ebbrezza",
+          "Limite severo di 0,3‰",
+          "Multe salate e sospensione della patente; aggiungi un 2° conducente gratuito (0 ₾)"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "toll-roads-fuel-parking",
+        "badge": "1. Pedaggi, Carburante e Parcheggi",
+        "heading": "Zero Strade a Pedaggio, Migliori Stazioni di Servizio e Parcheggi a Tbilisi e Batumi",
+        "paragraphs": [
+          "In tutta la Georgia non esistono strade a pedaggio, caselli né vignette autostradali per le autovetture — puoi guidare liberamente in tutto il paese."
+        ],
+        "bullets": [
+          "Migliori catene di carburante: Wissol, Rompetrol, Gulf e Socar offrono carburante di qualità affidabile e accettano sia carte che contanti (di norma è l’addetto a fare rifornimento).",
+          "Parcheggi urbani a pagamento a Tbilisi e Batumi: le zone centrali utilizzano la sosta oraria a zone, pagabile tramite app mobili o parcometri stradali inserendo la targa. Gli ausiliari del traffico controllano frequentemente.",
+          "Controlla online le multe da autovelox: eventuali sanzioni rilevate dalle telecamere possono essere verificate in qualsiasi momento tramite targa su protocols.ge."
+        ]
+      },
+      {
+        "id": "accident-never-settle-informally",
+        "badge": "2. Regola N° 1 Dopo Ogni Incidente",
+        "heading": "Perché Non Devi Mai «Metterti d’Accordo Sul Posto» Dopo un Piccolo Urto",
+        "paragraphs": [
+          "Se un automobilista locale urta la tua auto (anche solo un piccolo graffio sul paraurti o sullo specchietto), quasi certamente sentirai una supplica accorata: «Amico mio, ti prego non chiamare la polizia — ho il mio meccanico di fiducia, pago tutto domani». Non accettare mai quando la tua auto a noleggio è assicurata."
+        ],
+        "bullets": [
+          "Nessun verbale della polizia (112) = nessun indennizzo dell’assicurazione CDW.",
+          "Una volta ripartito sulla base di una promessa verbale, spesso l’altro conducente smette di rispondere al telefono — lasciandoti l’intero conto della riparazione in un paese straniero.",
+          "Quando la polizia stradale attesta ufficialmente che la colpa è dell’altro conducente, l’assicurazione completa CDW copre interamente il danno a zero costi per te.",
+          "Passaggi esatti: non spostare i veicoli (oppure gira prima un video chiaro in cui si vedano le linee della carreggiata), chiama la tua agenzia di noleggio e componi il 112 (operatori che parlano inglese 24/7) e insisti con cortesia per avere un verbale ufficiale."
+        ],
+        "callout": "VASILII RENT mette a disposizione una linea dedicata 24/7 per assistenza stradale e incidenti (+995 591 181 430) — ti guidiamo passo dopo passo."
+      },
+      {
+        "id": "phone-fines-and-license",
+        "badge": "3. Polizia e Regole sulla Patente",
+        "heading": "Multe per Telefono in Mano e Obbligo di Patente Fisica",
+        "paragraphs": [
+          "La polizia stradale georgiana pattuglia costantemente con i lampeggianti accesi sul tetto e applica con rigore due regole:"
+        ],
+        "bullets": [
+          "Tenere il telefono in mano alla guida: la polizia ferma e multa attivamente i conducenti anche se tieni in mano il cellulare solo per guardare Google Maps. Fissa sempre il telefono al supporto e usa Bluetooth o Apple CarPlay.",
+          "Solo patente fisica originale: le patenti digitali su app mobile o le foto sul telefono NON sono accettate per i conducenti stranieri in Georgia e vengono considerate come guida senza patente.",
+          "Patente Internazionale di Guida (IDP): se la tua patente nazionale utilizza l’alfabeto latino (UE, Regno Unito, USA, Canada, Australia, EAU, Israele, CSI con caratteri latini), non è necessario alcun permesso internazionale."
+        ]
+      },
+      {
+        "id": "speed-cameras-alcohol",
+        "badge": "4. Autovelox e Alcol",
+        "heading": "Tratte con Tutor di Velocità Media (+15 km/h) e Limite Severo di Alcol",
+        "bullets": [
+          "Tutor di velocità media di tratta: sull’autostrada Tbilisi–Kutaisi–Batumi, frenare proprio davanti a un singolo palo con telecamera non serve — il sistema calcola la velocità media lungo l’intero tratto.",
+          "Tolleranza sulla velocità: +15 km/h oltre il limite indicato dal cartello (es. in una zona da 90 km/h, la multa scatta da 106 km/h).",
+          "Limite alcolemico: soglia severa dello 0,3‰ con multe pesanti e sospensione della patente. Per le gite enologiche in Kakheti, fermati a dormire oppure aggiungi gratuitamente un 2° conducente (0 ₾) al contratto."
+        ]
+      },
+      {
+        "id": "cows-pigs-on-highways",
+        "badge": "5. Bestiame sulle Strade",
+        "heading": "Mucche sugli Spartiacque Autostradali e Maiali nella Georgia Occidentale",
+        "paragraphs": [
+          "In Georgia il bestiame non si trova soltanto sui tornanti di montagna nello Svaneti o a Kazbegi — resta vigile anche sulle autostrade a più corsie:"
+        ],
+        "bullets": [
+          "Mucche in autostrada: le mucche pascolano tranquillamente proprio sulla striscia erbosa centrale delle grandi arterie e attraversano le corsie veloci al tramonto quando tornano verso casa.",
+          "Maiali nella Georgia occidentale (Imereti, Samegrelo, Adjara): più bassi, più veloci e più difficili da notare al crepuscolo.",
+          "Regola d’oro: rallenta togliendo il piede dall’acceleratore prima delle curve cieche e ogni volta che avvisti animali a bordo strada o sullo spartiacque centrale."
+        ]
+      }
+    ],
+    "tipsHeading": "Come Rendere la Guida in Georgia Totalmente Senza Stress",
+    "tips": [
+      {
+        "icon": "🛡️",
+        "title": "Assicurazione Completa CDW + TPL Inclusa",
+        "text": "La copertura completa è inclusa in ogni tariffa VASILII RENT, con franchigia 0 ₾ per conducenti con oltre 2 anni di esperienza."
+      },
+      {
+        "icon": "🚨",
+        "title": "Assistenza Stradale e Incidenti 24/7",
+        "text": "Linea di emergenza dedicata più garanzia di auto sostitutiva affinché il tuo viaggio non si fermi mai."
+      },
+      {
+        "icon": "👥",
+        "title": "Secondo Conducente Gratuito (0 ₾)",
+        "text": "Condividi i lunghi trasferimenti in autostrada e le degustazioni nelle regioni vinicole senza alcun costo extra."
+      },
+      {
+        "icon": "🛣️",
+        "title": "Chilometraggio Illimitato e 0 ₾ di Deposito",
+        "text": "Esplora la Georgia in libertà senza limiti di chilometri né blocchi sulla carta di credito."
+      }
+    ],
+    "carsHeading": "Auto Affidabili e Completamente Assicurate per Guidare in Georgia",
+    "carsSubtitle": "Le tariffe mostrate includono lo sconto per 6–13 giorni (-20%). 0 ₾ deposito, assicurazione completa CDW + TPL, chilometraggio illimitato e assistenza 24/7.",
+    "faqs": [
+      {
+        "q": "Ci sono strade a pedaggio o vignette in Georgia?",
+        "a": "No! La Georgia non ha alcuna strada a pedaggio né vignetta per le autovetture — ogni autostrada, inclusa la superstrada Tbilisi–Kutaisi–Batumi, è completamente gratuita."
+      },
+      {
+        "q": "La polizia georgiana multa i turisti se tengono il telefono in mano mentre guidano?",
+        "a": "Sì, la polizia stradale multa attivamente chi guida tenendo il telefono in mano, anche solo per guardare il navigatore. Usa sempre un supporto per telefono oppure Bluetooth / CarPlay."
+      },
+      {
+        "q": "Cosa devo fare se un automobilista locale chiede di risolvere un piccolo incidente senza chiamare la polizia?",
+        "a": "Non accettare mai di accordarti in modo informale. Chiama sempre il 112 e la tua agenzia di noleggio per far redigere un verbale ufficiale della polizia — altrimenti l’assicurazione completa non può coprire la riparazione."
+      },
+      {
+        "q": "Come posso verificare se ho ricevuto una multa da autovelox in Georgia?",
+        "a": "Puoi controllare online in qualsiasi momento le multe da telecamera tramite numero di targa sul portale ufficiale protocols.ge."
+      }
+    ]
   }
 }

@@ -612,5 +612,164 @@
         "a": "Tak, Paragraph Resort & Spa działa przez cały rok, włącznie z krytym akwarium, strefą SPA i podgrzewanym zewnętrznym basenem z wodą morską."
       }
     ]
+  },
+  "georgia-driving-rules-tolls-parking-fines": {
+    "title": "Czy w Gruzji są płatne drogi? + Parkowanie, paliwo, mandaty za telefon, stłuczki i zwierzęta na trasie",
+    "description": "Praktyczny poradnik dla kierowców w Gruzji: brak płatnych dróg, dlaczego nigdy nie wolno dogadywać się po stłuczce bez policji, mandaty za telefon w ręku, obowiązkowe plastikowe prawo jazdy, odcinkowy pomiar prędkości (+15 km/h), parkowanie, stacje paliw i krowy na autostradach.",
+    "badge": "🚦 Poradnik kierowcy • Opłaty drogowe, parkowanie, policja i przepisy w Gruzji",
+    "h1": "Czy w Gruzji są płatne drogi? Parkowanie, paliwo, mandaty za telefon i lokalne przepisy w praktyce",
+    "subtitle": "Krótka odpowiedź: w Gruzji nie ma żadnych płatnych autostrad ani winiet. Mimo to jest 5 realnych zasad drogowych, przez które turyści tracą pieniądze — od nieformalnego załatwiania drobnych stłuczek po mandaty za trzymanie telefonu i krowy pasące się na pasie zieleni autostrady.",
+    "readTime": "7 min czytania",
+    "breadcrumb": "Opłaty, przepisy i mandaty",
+    "intro": "Jazda samochodem po Gruzji jest prosta: główne trasy łączące Tbilisi, Kutaisi i Batumi są darmowe i mają dobrą nawierzchnię, a Google Maps i Waze działają niezawodnie. Aby cieszyć się podróżą bez ani jednego mandatu i zbędnych nerwów, poznaj praktyczne lokalne zasady, które każdy zagraniczny kierowca powinien znać przed przekręceniem kluczyka.",
+    "comparisonHeading": "Ściągawka kierowcy: przepisy drogowe w Gruzji",
+    "comparisonTable": {
+      "headers": [
+        "Temat",
+        "Zasada w Gruzji",
+        "Na co uważać"
+      ],
+      "rows": [
+        [
+          "Płatne drogi / winiety",
+          "Brak (0 ₾)",
+          "Wszystkie autostrady i drogi górskie są bezpłatne dla aut osobowych"
+        ],
+        [
+          "Telefon w ręku podczas jazdy",
+          "Skrupulatnie karane przez policję patrolową",
+          "Zawsze używaj uchwytu na deskę rozdzielczą, Bluetooth lub CarPlay"
+        ],
+        [
+          "Prawo jazdy",
+          "Wymagany fizyczny oryginał dokumentu",
+          "Cyfrowe prawo jazdy / w aplikacji mobilnej NIE jest akceptowane dla obcokrajowców"
+        ],
+        [
+          "Fotoradary",
+          "Tolerancja +15 km/h",
+          "Na autostradach działa odcinkowy pomiar średniej prędkości"
+        ],
+        [
+          "Drobna stłuczka",
+          "Zawsze dzwoń pod 112 i zgłoś protokół",
+          "Nigdy nie dogaduj się „na słowo” — ubezpieczyciel wymaga oficjalnego raportu"
+        ],
+        [
+          "Alkohol za kierownicą",
+          "Rygorystyczny limit 0,3‰",
+          "Wysokie mandaty i utrata prawa jazdy; dopisz 2. kierowcę gratis (0 ₾)"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "toll-roads-fuel-parking",
+        "badge": "1. Opłaty, paliwo i parkowanie",
+        "heading": "Brak płatnych dróg, najlepsze stacje paliw oraz parkowanie w Tbilisi i Batumi",
+        "paragraphs": [
+          "W całej Gruzji nie ma żadnych płatnych dróg, bramek ani winiet dla samochodów osobowych — możesz bezpłatnie podróżować po całym kraju."
+        ],
+        "bullets": [
+          "Sprawdzone sieci stacji paliw: Wissol, Rompetrol, Gulf i Socar oferują dobrą jakość paliwa oraz akceptują płatności kartą i gotówką (zazwyczaj tankuje obsługa stacji).",
+          "Płatne parkowanie w Tbilisi i Batumi: w strefach centralnych obowiązuje godzinowe parkowanie strefowe opłacane w aplikacjach mobilnych lub ulicznych parkomatach na numer rejestracyjny. Kontrole są częste.",
+          "Sprawdzanie mandatów z kamer online: ewentualne mandaty z fotoradarów możesz w każdej chwili sprawdzić po numerze rejestracyjnym na stronie protocols.ge."
+        ]
+      },
+      {
+        "id": "accident-never-settle-informally",
+        "badge": "2. Zasada nr 1 po każdej kolizji",
+        "heading": "Dlaczego po drobnej stłuczce nigdy nie wolno „dogadywać się na miejscu”",
+        "paragraphs": [
+          "Jeśli lokalny kierowca zahaczy Twoje auto (nawet przy drobnym otarciu zderzaka czy lusterka), niemal na pewno usłyszysz emocjonalną prośbę: „Przyjacielu, nie dzwoń na policję — mam swojego mechanika, jutro wszystko zapłacę”. Jeśli Twoje auto z wypożyczalni jest ubezpieczone, nigdy się na to nie zgadzaj."
+        ],
+        "bullets": [
+          "Brak policyjnego protokołu (112) = brak wypłaty z ubezpieczenia CDW.",
+          "Gdy odjedziesz po ustnej obietnicy, drugi kierowca często przestaje odbierać telefon — zostawiając Cię z pełnym kosztem naprawy w obcym kraju.",
+          "Jeśli policja patrolowa oficjalnie stwierdzi winę drugiego kierowcy, pełne ubezpieczenie CDW pokrywa szkodę w 100%, bez żadnych kosztów dla Ciebie.",
+          "Właściwe kroki: nie przestawiaj aut (lub najpierw nagraj wyraźne wideo z widocznymi pasami ruchu), zadzwoń do wypożyczalni oraz pod 112 (anglojęzyczni dyspozytorzy działają 24/7) i uprzejmie nalegaj na spisanie oficjalnego protokołu."
+        ],
+        "callout": "VASILII RENT zapewnia dedykowaną całodobową linię pomocy drogowej i powypadkowej (+995 591 181 430) — poprowadzimy Cię krok po kroku."
+      },
+      {
+        "id": "phone-fines-and-license",
+        "badge": "3. Policja i prawo jazdy",
+        "heading": "Mandaty za telefon w ręku i obowiązek posiadania fizycznego prawa jazdy",
+        "paragraphs": [
+          "Gruzińska policja patrolowa nieustannie patroluje drogi z włączonymi kogutami na dachu i bezwzględnie egzekwuje dwie zasady:"
+        ],
+        "bullets": [
+          "Trzymanie telefonu w dłoni podczas jazdy: policja aktywnie zatrzymuje i karze kierowców mandatami, nawet jeśli tylko trzymasz telefon w ręku, aby zerknąć na Google Maps. Zawsze używaj uchwytu na telefon oraz Bluetooth lub Apple CarPlay.",
+          "Wyłącznie fizyczny oryginał prawa jazdy: cyfrowe dokumenty w aplikacji mobilnej lub zdjęcia w telefonie NIE są w Gruzji honorowane dla zagranicznych kierowców i są traktowane jak jazda bez uprawnień.",
+          "Międzynarodowe prawo jazdy (IDP): jeśli Twoje krajowe prawo jazdy jest wydane w alfabecie łacińskim (UE, Wielka Brytania, USA, Kanada, Australia, ZEA, Izrael, kraje WNP z zapisem łacińskim), międzynarodowe prawo jazdy nie jest wymagane."
+        ]
+      },
+      {
+        "id": "speed-cameras-alcohol",
+        "badge": "4. Fotoradary i alkohol",
+        "heading": "Odcinkowe pomiary prędkości (+15 km/h) i rygorystyczny limit alkoholu",
+        "bullets": [
+          "Odcinkowy pomiar średniej prędkości: na trasie Tbilisi–Kutaisi–Batumi hamowanie tuż przed pojedynczym słupem z kamerą nic nie daje — system wylicza średnią prędkość na całym odcinku.",
+          "Tolerancja prędkości: +15 km/h powyżej limitu na znaku (np. w strefie 90 km/h mandat nalicza się od 106 km/h).",
+          "Limit alkoholu: surowy próg 0,3‰, za którego przekroczenie grożą wysokie mandaty i odebranie prawa jazdy. Na wyjazdy winiarskie do Kachetii zaplanuj nocleg lub dopisz do umowy drugiego kierowcę za darmo (0 ₾)."
+        ]
+      },
+      {
+        "id": "cows-pigs-on-highways",
+        "badge": "5. Zwierzęta na drodze",
+        "heading": "Krowy na pasach rozdziału autostrad i świnie w zachodniej Gruzji",
+        "paragraphs": [
+          "Zwierzęta gospodarskie w Gruzji spotkasz nie tylko na górskich serpentynach Swanetii czy Kazbegi — zachowaj czujność nawet na wielopasmowych drogach ekspresowych:"
+        ],
+        "bullets": [
+          "Krowy na autostradach: krowy spokojnie pasą się na trawiastym pasie dzielącym główne autostrady, a o zmierzchu potrafią nagle wejść na szybkie pasy ruchu, wracając do gospodarstw.",
+          "Świnie w zachodniej Gruzji (Imeretia, Samegrelo, Adżaria): są niższe, szybsze i trudniejsze do zauważenia po zmroku.",
+          "Złota zasada: zdejmij nogę z gazu przed ślepymi zakrętami i zawsze wtedy, gdy zauważysz zwierzęta na poboczu lub pasie rozdziału."
+        ]
+      }
+    ],
+    "tipsHeading": "Jak sprawić, by jazda po Gruzji była całkowicie bezstresowa",
+    "tips": [
+      {
+        "icon": "🛡️",
+        "title": "Pełne ubezpieczenie CDW + TPL w cenie",
+        "text": "Kompleksowa ochrona jest zawarta w każdej stawce VASILII RENT, z udziałem własnym 0 ₾ dla kierowców z co najmniej 2-letnim stażem."
+      },
+      {
+        "icon": "🚨",
+        "title": "Całodobowa pomoc drogowa i powypadkowa 24/7",
+        "text": "Dedykowana infolinia alarmowa oraz gwarancja auta zastępczego, aby Twoja podróż nigdy nie stanęła w miejscu."
+      },
+      {
+        "icon": "👥",
+        "title": "Drugi kierowca gratis (0 ₾)",
+        "text": "Dziel długie odcinki autostradowe i winiarskie degustacje bez żadnej dopłaty."
+      },
+      {
+        "icon": "🛣️",
+        "title": "Nielimitowany przebieg i 0 ₾ kaucji",
+        "text": "Zwiedzaj Gruzję swobodnie bez limitu kilometrów i bez blokady środków na karcie kredytowej."
+      }
+    ],
+    "carsHeading": "Niezawodne, w pełni ubezpieczone auta na podróż po Gruzji",
+    "carsSubtitle": "Podane ceny uwzględniają rabat za 6–13 dni (-20%). 0 ₾ kaucji, pełne ubezpieczenie CDW + TPL, nielimitowany przebieg i wsparcie 24/7.",
+    "faqs": [
+      {
+        "q": "Czy w Gruzji obowiązują płatne drogi lub winiety?",
+        "a": "Nie! W Gruzji nie ma żadnych płatnych dróg ani winiet dla samochodów osobowych — każda trasa, w tym droga ekspresowa Tbilisi–Kutaisi–Batumi, jest całkowicie bezpłatna."
+      },
+      {
+        "q": "Czy gruzińska policja karze turystów mandatami za trzymanie telefonu podczas jazdy?",
+        "a": "Tak, policja patrolowa aktywnie wystawia mandaty za trzymanie telefonu w dłoni, nawet jeśli tylko sprawdzasz na nim nawigację. Zawsze korzystaj z uchwytu na telefon lub Bluetooth / CarPlay."
+      },
+      {
+        "q": "Co zrobić, jeśli lokalny kierowca prosi o załatwienie drobnej stłuczki bez wzywania policji?",
+        "a": "Nigdy nie zgadzaj się na nieformalne dogadanie się na miejscu. Zawsze zadzwoń pod 112 i do wypożyczalni, aby spisać oficjalny protokół policyjny — w przeciwnym razie pełne ubezpieczenie nie pokryje kosztów naprawy."
+      },
+      {
+        "q": "Jak mogę sprawdzić, czy dostałem w Gruzji mandat z fotoradaru?",
+        "a": "Mandaty z kamer drogowych możesz w każdej chwili sprawdzić online po numerze rejestracyjnym na oficjalnym portalu protocols.ge."
+      }
+    ]
   }
 }

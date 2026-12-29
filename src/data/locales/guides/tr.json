@@ -612,5 +612,164 @@
         "a": "Evet, Paragraph Resort & Spa kapalı akvaryumu, SPA’sı ve ısıtmalı açık deniz suyu havuzu dahil yıl boyunca hizmet verir."
       }
     ]
+  },
+  "georgia-driving-rules-tolls-parking-fines": {
+    "title": "Gürcistan’da Ücretli Yol Var mı? + Otopark, Yakıt, Telefon Cezaları, Kazalar ve Otoyoldaki Hayvanlar",
+    "description": "Gürcistan için dürüst sürüş rehberi: sıfır ücretli yol, bir kazayı neden asla gayriresmî şekilde kapatmamanız gerektiği, elde telefon tutma cezaları, fiziksel ehliyet kuralı, ortalama hız kameraları (+15 km/sa), otopark, akaryakıt istasyonları ve otoyoldaki inekler.",
+    "badge": "🚦 Sürüş Rehberi • Gürcistan’da Geçiş Ücretleri, Otopark, Polis ve Trafik Kuralları",
+    "h1": "Gürcistan’da Ücretli Yol Var mı? Otopark, Yakıt, Telefon Cezaları ve Gerçek Yerel Trafik Kuralları",
+    "subtitle": "Kısa yanıt: Gürcistan’da hiçbir ücretli yol veya vinyet yoktur. Yine de turistlerin para kaybettiği 5 gerçek trafik kuralı vardır — küçük kazaları kendi aranızda kapatmaktan elde telefon cezalarına ve otoyol orta refüjünde otlayan ineklere kadar.",
+    "readTime": "7 dk okuma",
+    "breadcrumb": "Geçiş Ücretleri, Kurallar ve Cezalar",
+    "intro": "Gürcistan’da araç kullanmak oldukça rahattır: Tiflis, Kutaisi ve Batum’u birbirine bağlayan ana otoyollar ücretsiz ve iyi asfaltlıdır; Google Maps / Waze güvenilir şekilde çalışır. Yolculuğunuzun tadını tek bir ceza veya baş ağrısı olmadan çıkarmak için, kontağı çevirmeden önce her yabancı sürücünün bilmesi gereken pratik yerel kurallar bunlardır.",
+    "comparisonHeading": "Hızlı Özet Tablosu: Gürcistan’da Sürüş Kuralları",
+    "comparisonTable": {
+      "headers": [
+        "Konu",
+        "Gürcistan’daki Kural",
+        "Nelere Dikkat Etmeli?"
+      ],
+      "rows": [
+        [
+          "Ücretli yollar / vinyetler",
+          "Yok (0 ₾)",
+          "Tüm otoyollar ve dağ yolları binek araçlar için ücretsizdir"
+        ],
+        [
+          "Sürüş sırasında elde telefon",
+          "Devriye polisi tarafından aktif olarak cezalandırılır",
+          "Her zaman torpido tutucusu, Bluetooth veya CarPlay kullanın"
+        ],
+        [
+          "Sürücü belgesi",
+          "Fiziksel orijinali zorunludur",
+          "Dijital / mobil uygulama ehliyetleri yabancılar için GEÇERLİ DEĞİLDİR"
+        ],
+        [
+          "Hız kameraları",
+          "+15 km/sa tolerans payı",
+          "Otoyollarda kesim ortalama hız kameraları kullanılır"
+        ],
+        [
+          "Küçük trafik kazası",
+          "Her zaman 112’yi arayın ve tutanak tutturun",
+          "Asla gayriresmî anlaşmayın — sigorta için resmî tutanak şarttır"
+        ],
+        [
+          "Alkollü araç kullanımı",
+          "Katı 0,3‰ sınırı",
+          "Ağır para cezaları ve ehliyete el koyma; ücretsiz 2. sürücü ekleyin (0 ₾)"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "toll-roads-fuel-parking",
+        "badge": "1. Geçiş Ücretleri, Yakıt ve Otopark",
+        "heading": "Sıfır Ücretli Yol, En İyi Akaryakıt İstasyonları ve Tiflis ile Batum’da Şehir İçi Otopark",
+        "paragraphs": [
+          "Gürcistan genelinde binek araçlar için hiçbir ücretli yol, gişe veya otoyol vinyeti yoktur — ülkenin dört bir yanında serbestçe araç kullanabilirsiniz."
+        ],
+        "bullets": [
+          "En iyi yakıt zincirleri: Wissol, Rompetrol, Gulf ve Socar güvenilir yakıt kalitesi sunar ve hem kart hem nakit kabul eder (yakıtı genellikle istasyon görevlileri doldurur).",
+          "Tiflis ve Batum’da ücretli şehir içi otopark: merkez bölgelerde plaka üzerinden mobil uygulamalar veya sokak ödeme cihazlarıyla ödenen saatlik bölgesel otopark uygulanır. Park görevlileri sıkça denetim yapar.",
+          "Kamera cezalarını çevrimiçi kontrol edin: tüm trafik kamerası cezaları dilediğiniz zaman plaka numarasıyla protocols.ge adresinden sorgulanabilir."
+        ]
+      },
+      {
+        "id": "accident-never-settle-informally",
+        "badge": "2. Herhangi Bir Kaza Sonrası 1 Numaralı Kural",
+        "heading": "Küçük Bir Çarpışmadan Sonra Neden Asla «Olay Yerinde Anlaşmamalısınız»?",
+        "paragraphs": [
+          "Yerel bir sürücü aracınıza çarparsa (tamponda veya aynada ufak bir sıyrık bile olsa), neredeyse kesinlikle duygusal bir rica duyarsınız: «Dostum, lütfen polisi arama — kendi tamircim var, yarın her şeyi öderim.» Kiralık aracınız sigortalıyken buna asla razı olmayın."
+        ],
+        "bullets": [
+          "Polis tutanağı (112) yok = CDW kasko sigortası ödemesi yok.",
+          "Sözlü bir vaade güvenip olay yerinden ayrıldığınızda, diğer sürücü çoğu zaman telefona cevap vermeyi keser ve yabancı bir ülkede tüm onarım faturası size kalır.",
+          "Devriye polisi diğer sürücünün kusurlu olduğunu resmî olarak belgelediğinde, kapsamlı CDW sigortası hasarı size sıfır maliyetle tamamen karşılar.",
+          "Kesin adımlar: araçları yerinden oynatmayın (veya önce şerit çizgilerini net gösteren bir video çekin), kiralama şirketinizi ve 112’yi arayın (7/24 İngilizce konuşan operatörler mevcuttur) ve nazikçe resmî tutanak düzenlenmesini isteyin."
+        ],
+        "callout": "VASILII RENT 7/24 özel yol yardım ve kaza destek hattı (+995 591 181 430) sunar — size adım adım rehberlik ederiz."
+      },
+      {
+        "id": "phone-fines-and-license",
+        "badge": "3. Polis ve Ehliyet Kuralları",
+        "heading": "Elde Telefon Cezaları ve Zorunlu Fiziksel Sürücü Belgesi",
+        "paragraphs": [
+          "Gürcistan devriye polisi tepe lambaları yanıp sönerek sürekli devriye gezer ve iki kuralı tavizsiz uygular:"
+        ],
+        "bullets": [
+          "Sürüş sırasında telefonu elde tutmak: polis, yalnızca Google Maps’e bakmak için bile olsa elinde telefon tutan sürücüleri aktif olarak durdurup ceza keser. Telefonunuzu her zaman tutucuya sabitleyin ve Bluetooth ya da Apple CarPlay kullanın.",
+          "Yalnızca orijinal fiziksel ehliyet: Gürcistan’da yabancı sürücüler için mobil uygulamadaki dijital ehliyetler veya telefon fotoğrafları KABUL EDİLMEZ ve ehliyetsiz araç kullanma olarak değerlendirilir.",
+          "Uluslararası Sürücü Belgesi (IDP): ulusal ehliyetiniz Latin alfabesiyle düzenlenmişse (AB, Birleşik Krallık, ABD, Kanada, Avustralya, BAE, İsrail, Latin harfli BDT ülkeleri) IDP gerekmez."
+        ]
+      },
+      {
+        "id": "speed-cameras-alcohol",
+        "badge": "4. Hız Kameraları ve Alkol",
+        "heading": "Ortalama Hız Kamerası Bölgeleri (+15 km/sa) ve Katı Alkol Sınırı",
+        "bullets": [
+          "Kesim ortalama hız kameraları: Tiflis–Kutaisi–Batum otoyolunda tek bir kamera direğinin hemen önünde fren yapmak işe yaramaz — sistem tüm güzergâh kesimi boyunca ortalama hızı hesaplar.",
+          "Hız toleransı: tabelada belirtilen hız sınırının üzerinde +15 km/sa (örneğin 90 km/sa bölgesinde cezalar 106 km/sa itibarıyla başlar).",
+          "Alkol sınırı: ağır para cezaları ve ehliyete el koyma yaptırımıyla birlikte katı 0,3‰ sınırı uygulanır. Kaheti şarap gezileri için gece konaklayın veya sözleşmenize ücretsiz 2. sürücü (0 ₾) ekleyin."
+        ]
+      },
+      {
+        "id": "cows-pigs-on-highways",
+        "badge": "5. Yollardaki Hayvanlar",
+        "heading": "Otoyol Orta Refüjlerindeki İnekler ve Batı Gürcistan’daki Domuzlar",
+        "paragraphs": [
+          "Gürcistan’da başıboş hayvanlar yalnızca Svaneti veya Kazbegi’deki dağ virajlarıyla sınırlı değildir — çok şeritli otoyollarda bile tetikte olun:"
+        ],
+        "bullets": [
+          "Otoyollardaki inekler: inekler ana otoyolların çimenlik orta ayırıcı şeridinde sakinçe otlar ve akşamüstü eve dönerken hızlı şeritlerden karşıya geçer.",
+          "Batı Gürcistan’da domuzlar (İmereti, Samegrelo, Acara): daha alçak, daha hızlı ve alacakaranlıkta fark edilmesi daha zordur.",
+          "Altın kural: kör virajlarda ve yol kenarında ya da orta refüjde hayvan gördüğünüz her an gazdan ayağınızı çekin."
+        ]
+      }
+    ],
+    "tipsHeading": "Gürcistan’da Araç Kullanmayı Nasıl Tamamen Stressiz Hale Getirirsiniz?",
+    "tips": [
+      {
+        "icon": "🛡️",
+        "title": "Tam CDW + TPL Sigortası Dahil",
+        "text": "2+ yıl deneyime sahip sürücüler için 0 ₾ muafiyetle kapsamlı güvence her VASILII RENT fiyatına dahildir."
+      },
+      {
+        "icon": "🚨",
+        "title": "7/24 Yol Yardım ve Kaza Desteği",
+        "text": "Yolculuğunuzun asla yarıda kalmaması için özel acil durum hattı ve ikame araç garantisi."
+      },
+      {
+        "icon": "👥",
+        "title": "Ücretsiz İkinci Sürücü (0 ₾)",
+        "text": "Uzun otoyol sürüşlerini ve şarap bölgesi tadımlarını sıfır ek ücretle paylaşın."
+      },
+      {
+        "icon": "🛣️",
+        "title": "Sınırsız Kilometre ve 0 ₾ Depozito",
+        "text": "Kilometre sınırı veya kredi kartı blokesi olmadan Gürcistan’ı özgürce keşfedin."
+      }
+    ],
+    "carsHeading": "Gürcistan Genelinde Sürüş İçin Güvenilir Tam Sigortalı Araçlar",
+    "carsSubtitle": "Gösterilen fiyatlara 6–13 günlük indirim (-%20) dahildir. 0 ₾ depozito, tam CDW + TPL sigortası, sınırsız kilometre ve 7/24 destek.",
+    "faqs": [
+      {
+        "q": "Gürcistan’da ücretli yol veya vinyet var mı?",
+        "a": "Hayır! Gürcistan’da binek araçlar için hiçbir ücretli yol veya vinyet yoktur — Tiflis–Kutaisi–Batum otoyolu dahil tüm yollar tamamen ücretsizdir."
+      },
+      {
+        "q": "Gürcistan polisi araç kullanırken elinde telefon tutan turistlere ceza kesiyor mu?",
+        "a": "Evet, devriye polisi yalnızca navigasyona bakmak için bile olsa sürüş sırasında elinde telefon tutan sürücülere aktif olarak ceza keser. Her zaman telefon tutucu veya Bluetooth / CarPlay kullanın."
+      },
+      {
+        "q": "Yerel bir sürücü küçük bir kazayı polisi aramadan kendi aramızda çözmeyi teklif ederse ne yapmalıyım?",
+        "a": "Asla gayriresmî anlaşmayı kabul etmeyin. Resmî polis tutanağı tutulması için her zaman 112’yi ve kiralama şirketinizi arayın — aksi halde kapsamlı sigorta onarımı karşılayamaz."
+      },
+      {
+        "q": "Gürcistan’da hız kamerası cezası alıp almadığımı nasıl kontrol edebilirim?",
+        "a": "Kamera cezalarını dilediğiniz zaman resmî protocols.ge portalı üzerinden plaka numaranızla çevrimiçi olarak kontrol edebilirsiniz."
+      }
+    ]
   }
 }

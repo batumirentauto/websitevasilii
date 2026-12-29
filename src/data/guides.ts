@@ -13,6 +13,7 @@ export const GUIDE_SLUGS = [
   'rent-car-georgia-without-credit-card',
   'best-natural-qvevri-wineries-georgia',
   'things-to-do-batumi-winter',
+  'georgia-driving-rules-tolls-parking-fines',
 ] as const
 export type GuideSlug = (typeof GUIDE_SLUGS)[number]
 
@@ -1505,6 +1506,300 @@ export const GUIDE_ARTICLES: Record<GuideSlug, GuideArticle> = {
           'استمتع بدفء البحر الأسود نهاراً والثلوج الكثيفة والتزلج في منتجع غوديردزي على بُعد ساعتين فقط بالسيارة من باتومي بدون وديعة (0 لاري).',
         readTime: '7 دقائق قراءة',
         breadcrumb: 'باتومي في الشتاء',
+      },
+    },
+  },
+
+  'georgia-driving-rules-tolls-parking-fines': {
+    slug: 'georgia-driving-rules-tolls-parking-fines',
+    publishedAt: '2026-12-29',
+    updatedAt: '2026-12-29',
+    heroImage: '/images/hero-georgia.jpg',
+    recommendedCarSlugs: [
+      'toyota-prius',
+      'ford-escape-2010',
+      'subaru-forester-2016',
+      'toyota-camry',
+    ],
+    relatedLandingSlugs: [
+      'no-deposit-car-rental-georgia',
+      'kutaisi-airport-car-rental',
+      'tbilisi-airport-car-rental',
+      '4x4-suv-rental-georgia',
+    ],
+    copy: {
+      ru: {
+        title: 'Есть ли платные дороги в Грузии? + Парковки, АЗС, штрафы за телефон, ДТП и коровы на автобане',
+        description:
+          'Честная памятка водителю в Грузии: платных дорог нет, почему нельзя «договариваться на месте» при ДТП, штрафы за телефон в руке, оригинал прав, камеры средней скорости (+15 км/ч), парковки, АЗС и животные на трассе.',
+        badge: '🚦 Памятка водителю • Дороги, штрафы, ДТП и АЗС в Грузии',
+        h1: 'Есть ли платные дороги в Грузии? Парковки, АЗС, штрафы за телефон, ДТП и реальные правила',
+        subtitle:
+          'Короткий ответ: платных дорог и виньеток в Грузии нет. Но есть 5 жёстких нюансов, на которых туристы реально теряют деньги: от попыток «договориться на месте» при ДТП до штрафов за телефон в руке и коров на разделительной автобана.',
+        readTime: '7 мин чтения',
+        breadcrumb: 'Платные дороги, ПДД и штрафы',
+        intro:
+          'Водить машину в Грузии комфортно: главные трассы между Тбилиси, Кутаиси и Батуми бесплатные и с хорошим покрытием, а навигаторы Google Maps и Waze работают отлично. Чтобы поездка прошла без единого штрафа и неприятных сюрпризов, собрали главные практические правила из реального опыта на дорогах Грузии.',
+        comparisonHeading: 'Быстрая шпаргалка по дорогам и правилам в Грузии',
+        comparisonTable: {
+          headers: ['Вопрос', 'Как устроено в Грузии', 'На что обратить внимание'],
+          rows: [
+            ['Платные дороги / виньетки', 'Отсутствуют (0 ₾)', 'Все трассы и автобан бесплатны для легковых авто'],
+            ['Телефон в руке за рулём', 'Строгий штраф от патруля', 'Используйте держатель, Bluetooth или CarPlay'],
+            ['Водительские права', 'Только физический оригинал', 'Электронные права в приложении для иностранцев не действуют'],
+            ['Превышение скорости', 'Нештрафуемый порог +15 км/ч', 'На трассах стоят секционные камеры средней скорости'],
+            ['ДТП с местным водителем', 'Всегда вызывать 112 и оформлять', 'Никогда не «договаривайтесь на месте» — иначе КАСКО не сработает'],
+            ['Алкоголь за рулём', 'Порог 0.3 промилле, строгий штраф', 'Лишение прав; для винных поездок берите 2-го водителя (0 ₾)'],
+          ],
+        },
+        sections: [
+          {
+            id: 'toll-roads-fuel-parking',
+            badge: '1. Трассы, АЗС и парковки',
+            heading: 'Платные дороги, лучшие АЗС и парковки в Тбилиси и Батуми',
+            paragraphs: [
+              'В Грузии нет платных автобанов, пунктов оплаты или электронных виньеток для туристических легковых автомобилей — вы свободно ездите по всей стране.',
+            ],
+            bullets: [
+              'Лучшие сетевые АЗС: Wissol, Rompetrol, Gulf и Socar — стабильное качество топлива, оплата картой и наличными (заправщики обычно заливают топливо сами, выходить не обязательно).',
+              'Платные парковки в Тбилиси и Батуми: в центральных районах действует зональная почасовая парковка. Оплачивается через мобильное приложение или уличный терминал по номеру авто — инспекторы проверяют машины очень часто.',
+              'Проверка штрафов онлайн: любые видеоштрафы с камер можно в любой момент проверить по номеру авто на официальном портале protocols.ge.',
+            ],
+          },
+          {
+            id: 'accident-never-settle-informally',
+            badge: '2. Главное правило при ДТП',
+            heading: 'Почему при ДТП никогда нельзя «договариваться на месте»',
+            paragraphs: [
+              'Если вас задел местный водитель (даже слегка притёр бампер или зеркало), почти наверняка начнутся эмоциональные уговоры: «Брат, не вызывай полицию, у меня свой мастер, завтра всё оплачу». На это категорически нельзя соглашаться, если машина застрахована по КАСКО.',
+            ],
+            bullets: [
+              'Без протокола полиции (112) страховая компания КАСКО откажет в выплате.',
+              'Как только вы разъехались «под честное слово», виновник в чужой стране часто перестаёт брать трубку — и весь ремонт ложится на вас.',
+              'При официальном оформлении через 112 (операторы говорят по-русски и по-английски), если виновник — третье лицо, полная страховка КАСКО покрывает ущерб без доплат с вашей стороны.',
+              'Алгоритм: не двигайте машины (или сначала снимите подробное видео), сразу позвоните в прокат и в 112, и спокойно настаивайте на официальном протоколе.',
+            ],
+            callout:
+              'В VASILII RENT работает круглосуточная линия помощи при ДТП (+995 591 181 430) — мы сразу подключаемся и ведём вас по шагам.',
+          },
+          {
+            id: 'phone-fines-and-license',
+            badge: '3. Полиция и документы',
+            heading: 'Штрафы за телефон в руке и строго оригинал водительских прав',
+            paragraphs: [
+              'Патрульная полиция в Грузии ездит с включёнными мигалками и внимательно следит за двумя вещами:',
+            ],
+            bullets: [
+              'Телефон в руке за рулём: патруль реально останавливает и штрафует даже если вы не разговариваете, а просто держите телефон в руке, чтобы посмотреть поворот на карте. Всегда крепите телефон в держатель и используйте Bluetooth / Apple CarPlay.',
+              'Строго оригинал прав (пластик): электронные права в мобильном приложении или фото в телефоне для иностранцев в Грузии не действуют и приравниваются к езде без прав.',
+              'Международное ВУ (МВУ): если ваши национальные права продублированы латиницей (РФ, СНГ, ЕС, США, Великобритания, ОАЭ, Израиль), МВУ не требуется.',
+            ],
+          },
+          {
+            id: 'speed-cameras-alcohol',
+            badge: '4. Камеры и алкоголь',
+            heading: 'Секционные камеры средней скорости (+15 км/ч) и строгий лимит алкоголя',
+            bullets: [
+              'Камеры средней скорости: на магистралях (Тбилиси – Кутаиси – Батуми) притормозить перед одним столбом бесполезно — система считает среднюю скорость на всём участке.',
+              'Нештрафуемый лимит: +15 км/ч к знаку (при ограничении 90 км/ч штраф приходит от 106 км/ч).',
+              'Алкоголь за рулём: допустимый порог 0.3 промилле, за превышение — сразу лишение прав и крупный штраф. Для винных поездок по Кахетии планируйте ночёвку или бесплатно вписывайте второго водителя (0 ₾).',
+            ],
+          },
+          {
+            id: 'cows-pigs-on-highways',
+            badge: '5. Животные на дорогах',
+            heading: 'Коровы на разделительной полосе автобана и свиньи в западной Грузии',
+            paragraphs: [
+              'Животные на дорогах в Грузии встречаются не только на горных серпантинах Сванетии и Казбеги — будьте внимательны даже на скоростных магистралях:',
+            ],
+            bullets: [
+              'Коровы на автобанах: спокойно пасутся прямо на зелёной центральной разделительной полосе, а к вечеру, возвращаясь домой, начинают переходить через скоростные ряды.',
+              'Свиньи на дорогах западной Грузии (Имеретия, Самегрело, Аджария): они ниже коров, резче меняют направление и их сложнее заметить в сумерках.',
+              'Золотое правило: сбрасывайте скорость перед слепыми поворотами и при виде любых животных на обочине или разделительной.',
+            ],
+          },
+        ],
+        tipsHeading: 'Как сделать поездку за рулём в Грузии максимально спокойной',
+        tips: [
+          {
+            icon: '🛡️',
+            title: 'Полное КАСКО + ОСАГО без франшизы',
+            text: 'В VASILII RENT полная страховка уже включена в цену; при стаже от 2 лет франшиза 0 ₾.',
+          },
+          {
+            icon: '🚨',
+            title: 'Поддержка на дороге 24/7 (SOS)',
+            text: 'Круглосуточная горячая линия и гарантия подмены авто, если в пути возникнет техническая проблема.',
+          },
+          {
+            icon: '👥',
+            title: 'Второй водитель — 0 ₾',
+            text: 'Делите дорогу в дальних переездах и на винных маршрутах без доплат в договоре.',
+          },
+          {
+            icon: '🛣️',
+            title: 'Безлимитный пробег и залог 0 ₾',
+            text: 'Ездите по всей Грузии без лимитов километража и без блокировки денег на карте.',
+          },
+        ],
+        carsHeading: 'Надёжные авто с полным КАСКО для поездок по Грузии',
+        carsSubtitle:
+          'Цены указаны за сутки на 6–13 дней (-20%). Залог 0 ₾, КАСКО + ОСАГО, безлимитный пробег и поддержка 24/7.',
+        faqs: [
+          {
+            q: 'Есть ли платные дороги или виньетки в Грузии?',
+            a: 'Нет, в Грузии нет платных дорог и виньеток для легковых автомобилей — все трассы, включая автобан Тбилиси – Кутаиси – Батуми, полностью бесплатны.',
+          },
+          {
+            q: 'Штрафует ли полиция Грузии за телефон в руке за рулём?',
+            a: 'Да, патрульная полиция активно следит за этим и выписывает штрафы даже за то, что вы держите телефон в руке для навигации. Используйте держатель или Bluetooth / CarPlay.',
+          },
+          {
+            q: 'Что делать, если в Грузии произошло ДТП и виновник просит не вызывать полицию?',
+            a: 'Никогда не соглашайтесь «договориться на месте». Всегда звоните в 112 и в прокат для официального оформления протокола — только так действует страховка КАСКО.',
+          },
+          {
+            q: 'Как проверить штрафы с камер в Грузии?',
+            a: 'Штрафы можно проверить онлайн по государственному номеру автомобиля на официальном сайте protocols.ge.',
+          },
+        ],
+      },
+
+      en: {
+        title: 'Are There Toll Roads in Georgia? + Parking, Fuel, Phone Fines, Accidents & Highway Livestock',
+        description:
+          'Honest driving guide for Georgia: zero toll roads, why you must never settle an accident informally, police fines for holding a phone, physical license rule, average-speed cameras (+15 km/h), parking, fuel stations & cows on highways.',
+        badge: '🚦 Driving Guide • Tolls, Parking, Police & Road Rules in Georgia',
+        h1: 'Are There Toll Roads in Georgia? Parking, Fuel, Phone Fines & Real Local Road Rules',
+        subtitle:
+          'Short answer: Georgia has zero toll roads or vignettes. Still, there are 5 real-world road rules where tourists lose money — from settling minor accidents informally to phone-in-hand fines and cows grazing on highway medians.',
+        readTime: '7 min read',
+        breadcrumb: 'Tolls, Rules & Fines',
+        intro:
+          'Driving across Georgia is straightforward: main highways linking Tbilisi, Kutaisi, and Batumi are free and well-paved, and Google Maps / Waze work reliably. To enjoy your road trip without a single fine or headache, here are the practical local rules every foreign driver should know before turning the key.',
+        comparisonHeading: 'Quick Cheat Sheet: Driving Rules in Georgia',
+        comparisonTable: {
+          headers: ['Topic', 'Rule in Georgia', 'What to Watch Out For'],
+          rows: [
+            ['Toll roads / vignettes', 'None (0 ₾)', 'All highways & mountain roads are free for passenger cars'],
+            ['Phone in hand while driving', 'Actively fined by patrol police', 'Always use a dashboard mount, Bluetooth, or CarPlay'],
+            ['Driver’s license', 'Physical original required', 'Digital / mobile app licenses are NOT accepted for foreigners'],
+            ['Speed cameras', '+15 km/h tolerance buffer', 'Highways use section average-speed cameras'],
+            ['Minor traffic accident', 'Always call 112 & file a report', 'Never settle informally — insurance requires an official report'],
+            ['Drink-driving', 'Strict 0.3‰ limit', 'Heavy fines & license suspension; add a free 2nd driver (0 ₾)'],
+          ],
+        },
+        sections: [
+          {
+            id: 'toll-roads-fuel-parking',
+            badge: '1. Tolls, Fuel & Parking',
+            heading: 'Zero Toll Roads, Best Gas Stations & City Parking in Tbilisi and Batumi',
+            paragraphs: [
+              'There are no toll roads, toll booths, or highway vignettes anywhere in Georgia for passenger cars — you can drive freely across the entire country.',
+            ],
+            bullets: [
+              'Best fuel chains: Wissol, Rompetrol, Gulf, and Socar offer reliable fuel quality and accept both cards and cash (attendants normally pump the fuel for you).',
+              'Paid city parking in Tbilisi & Batumi: central zones use hourly zonal parking paid via mobile apps or street payboxes by license plate. Parking inspectors patrol frequently.',
+              'Check camera fines online: any traffic camera tickets can be checked anytime by plate number at protocols.ge.',
+            ],
+          },
+          {
+            id: 'accident-never-settle-informally',
+            badge: '2. #1 Rule After Any Accident',
+            heading: 'Why You Must Never “Settle on the Spot” After a Fender-Bender',
+            paragraphs: [
+              'If a local driver bumps your car (even a minor scrape on the bumper or mirror), you will almost certainly hear an emotional plea: “My friend, please don’t call the police — I have my own mechanic, I’ll pay everything tomorrow.” Never agree to this when your rental car is insured.',
+            ],
+            bullets: [
+              'No police report (112) = no CDW insurance payout.',
+              'Once you drive away on a verbal promise, the other driver often stops answering the phone — leaving you with the full repair bill in a foreign country.',
+              'When patrol police officially document that another driver is at fault, comprehensive CDW insurance covers the damage completely with zero cost to you.',
+              'Exact steps: do not move the cars (or film clear video with lane markings first), call your rental company and dial 112 (English-speaking operators 24/7), and politely insist on an official report.',
+            ],
+            callout:
+              'VASILII RENT provides a dedicated 24/7 roadside & accident support line (+995 591 181 430) — we guide you step by step.',
+          },
+          {
+            id: 'phone-fines-and-license',
+            badge: '3. Police & License Rules',
+            heading: 'Phone-in-Hand Fines & Mandatory Physical Driver’s License',
+            paragraphs: [
+              'Georgian patrol police cruise constantly with flashing roof lights and strictly enforce two rules:',
+            ],
+            bullets: [
+              'Holding your phone while driving: police actively pull over and fine drivers even if you are only holding the phone to check Google Maps. Always mount your phone and use Bluetooth or Apple CarPlay.',
+              'Original physical license only: digital mobile-app licenses or phone photos are NOT accepted for foreign drivers in Georgia and are treated as driving without a license.',
+              'International Driving Permit (IDP): if your national license uses Latin script (EU, UK, US, Canada, Australia, UAE, Israel, CIS with Latin letters), no IDP is required.',
+            ],
+          },
+          {
+            id: 'speed-cameras-alcohol',
+            badge: '4. Speed Cameras & Alcohol',
+            heading: 'Average-Speed Camera Zones (+15 km/h) & Strict Alcohol Limit',
+            bullets: [
+              'Section average-speed cameras: on the Tbilisi–Kutaisi–Batumi highway, braking right before a single camera pole doesn’t help — the system calculates average speed across the entire stretch.',
+              'Speed tolerance: +15 km/h above the posted sign (e.g., in a 90 km/h zone, fines start at 106 km/h).',
+              'Alcohol limit: strict 0.3‰ threshold with heavy fines and license suspension. For Kakheti wine trips, stay overnight or add a free 2nd driver (0 ₾) to your contract.',
+            ],
+          },
+          {
+            id: 'cows-pigs-on-highways',
+            badge: '5. Livestock on Roads',
+            heading: 'Cows on Highway Medians & Pigs in Western Georgia',
+            paragraphs: [
+              'Livestock in Georgia isn’t limited to mountain switchbacks in Svaneti or Kazbegi — stay alert even on multi-lane highways:',
+            ],
+            bullets: [
+              'Cows on highways: cows calmly graze right on the grassy central dividing strip of major highways and cross fast lanes at dusk when walking home.',
+              'Pigs in western Georgia (Imereti, Samegrelo, Adjara): lower, faster, and harder to spot at twilight.',
+              'Golden rule: ease off the gas around blind turns and whenever you spot animals on the shoulder or center median.',
+            ],
+          },
+        ],
+        tipsHeading: 'How to Make Driving in Georgia Completely Stress-Free',
+        tips: [
+          {
+            icon: '🛡️',
+            title: 'Full CDW + TPL Insurance Included',
+            text: 'Comprehensive coverage is built into every VASILII RENT rate, with 0 ₾ deductible for drivers with 2+ years of experience.',
+          },
+          {
+            icon: '🚨',
+            title: '24/7 Roadside & Accident Support',
+            text: 'Dedicated emergency line plus a replacement car guarantee so your trip never stops.',
+          },
+          {
+            icon: '👥',
+            title: 'Free Second Driver (0 ₾)',
+            text: 'Share long highway drives and wine-country tastings with zero extra fee.',
+          },
+          {
+            icon: '🛣️',
+            title: 'Unlimited Mileage & 0 ₾ Deposit',
+            text: 'Explore Georgia freely without kilometer caps or credit card holds.',
+          },
+        ],
+        carsHeading: 'Reliable Fully Insured Cars for Driving Across Georgia',
+        carsSubtitle:
+          'Rates shown include the 6–13 day discount (-20%). 0 ₾ deposit, full CDW + TPL insurance, unlimited mileage & 24/7 support.',
+        faqs: [
+          {
+            q: 'Are there any toll roads or vignettes in Georgia?',
+            a: 'No! Georgia has zero toll roads or vignettes for passenger cars — every highway, including the Tbilisi–Kutaisi–Batumi expressway, is completely free.',
+          },
+          {
+            q: 'Do Georgian police fine tourists for holding a phone while driving?',
+            a: 'Yes, patrol police actively fine drivers for holding a phone in their hand, even just to look at navigation. Always use a phone mount or Bluetooth / CarPlay.',
+          },
+          {
+            q: 'What should I do if a local driver asks to settle a minor accident without calling police?',
+            a: 'Never agree to settle informally. Always call 112 and your rental company to file an official police report — otherwise comprehensive insurance cannot cover the repair.',
+          },
+          {
+            q: 'How can I check if I received a speed camera fine in Georgia?',
+            a: 'You can check camera fines anytime online by license plate at the official portal protocols.ge.',
+          },
+        ],
       },
     },
   },

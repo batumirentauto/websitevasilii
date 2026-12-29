@@ -72,6 +72,7 @@ export const SEO_UI: Record<Locale, SeoUiStrings> = {
       '/guides/rent-car-georgia-without-credit-card': 'Rent Without Credit Card (Guide)',
       '/guides/best-natural-qvevri-wineries-georgia': '🍷 Natural Qvevri Wineries & Bars',
       '/guides/things-to-do-batumi-winter': '❄️ Batumi in Winter (Goderdzi, SPA)',
+      '/guides/georgia-driving-rules-tolls-parking-fines': '🚦 Tolls, Parking & Road Rules',
     },
     guidesIndexTitle: 'Georgia Road Trip & Travel Guides — Self-Drive Itineraries & Tips',
     guidesIndexDesc:
@@ -121,6 +122,7 @@ export const SEO_UI: Record<Locale, SeoUiStrings> = {
       '/guides/rent-car-georgia-without-credit-card': 'Аренда без кредитки и залога',
       '/guides/best-natural-qvevri-wineries-georgia': '🍷 Натуральные винодельни и бары',
       '/guides/things-to-do-batumi-winter': '❄️ Батуми зимой (Годердзи, SPA)',
+      '/guides/georgia-driving-rules-tolls-parking-fines': '🚦 Платные дороги, ПДД и штрафы',
     },
     guidesIndexTitle: 'Гид путешественника по Грузии на машине: маршруты, советы и лайфхаки',
     guidesIndexDesc:
@@ -170,6 +172,7 @@ export const SEO_UI: Record<Locale, SeoUiStrings> = {
       '/guides/rent-car-georgia-without-credit-card': 'Оренда без кредитки і застави',
       '/guides/best-natural-qvevri-wineries-georgia': '🍷 Натуральні виноробні та бари',
       '/guides/things-to-do-batumi-winter': '❄️ Батумі взимку (Годердзі, SPA)',
+      '/guides/georgia-driving-rules-tolls-parking-fines': '🚦 Платні дороги, ПДР і штрафи',
     },
     guidesIndexTitle: 'Гід автоподорожей Грузією: маршрути, поради та локації',
     guidesIndexDesc:
@@ -219,6 +222,7 @@ export const SEO_UI: Record<Locale, SeoUiStrings> = {
       '/guides/rent-car-georgia-without-credit-card': 'Bez karty kredytowej i kaucji',
       '/guides/best-natural-qvevri-wineries-georgia': '🍷 Naturalne winnice i bary',
       '/guides/things-to-do-batumi-winter': '❄️ Batumi zimą (Goderdzi, SPA)',
+      '/guides/georgia-driving-rules-tolls-parking-fines': '🚦 Opłaty drogowe, mandaty i przepisy',
     },
     guidesIndexTitle: 'Przewodnik po Gruzji samochodem: gotowe trasy i porady',
     guidesIndexDesc:
@@ -268,6 +272,7 @@ export const SEO_UI: Record<Locale, SeoUiStrings> = {
       '/guides/rent-car-georgia-without-credit-card': 'Ohne Kreditkarte & Kaution',
       '/guides/best-natural-qvevri-wineries-georgia': '🍷 Naturwein-Qvevri & Bars',
       '/guides/things-to-do-batumi-winter': '❄️ Batumi im Winter (Goderdzi)',
+      '/guides/georgia-driving-rules-tolls-parking-fines': '🚦 Maut, Parken & Verkehrsregeln',
     },
     guidesIndexTitle: 'Georgien Roadtrip-Guide: fertige Routen & Tipps für Selbstfahrer',
     guidesIndexDesc:
@@ -317,6 +322,7 @@ export const SEO_UI: Record<Locale, SeoUiStrings> = {
       '/guides/rent-car-georgia-without-credit-card': 'Sans carte de crédit ni caution',
       '/guides/best-natural-qvevri-wineries-georgia': '🍷 Vignobles qvevri & bars',
       '/guides/things-to-do-batumi-winter': '❄️ Batumi en hiver (Goderdzi)',
+      '/guides/georgia-driving-rules-tolls-parking-fines': '🚦 Péages, parkings et code de la route',
     },
     guidesIndexTitle: 'Guides Road Trip en Géorgie : itinéraires et conseils',
     guidesIndexDesc:
@@ -366,6 +372,7 @@ export const SEO_UI: Record<Locale, SeoUiStrings> = {
       '/guides/rent-car-georgia-without-credit-card': 'Senza carta di credito',
       '/guides/best-natural-qvevri-wineries-georgia': '🍷 Cantine qvevri e wine bar',
       '/guides/things-to-do-batumi-winter': '❄️ Batumi in inverno (Goderdzi)',
+      '/guides/georgia-driving-rules-tolls-parking-fines': '🚦 Pedaggi, parcheggi e regole stradali',
     },
     guidesIndexTitle: 'Guide Road Trip in Georgia: itinerari e consigli locali',
     guidesIndexDesc:
@@ -415,6 +422,7 @@ export const SEO_UI: Record<Locale, SeoUiStrings> = {
       '/guides/rent-car-georgia-without-credit-card': 'Kredi Kartsız ve Depozitosuz',
       '/guides/best-natural-qvevri-wineries-georgia': '🍷 Doğal Qvevri Şaraphaneleri',
       '/guides/things-to-do-batumi-winter': '❄️ Kışın Batum (Goderdzi, SPA)',
+      '/guides/georgia-driving-rules-tolls-parking-fines': '🚦 Ücretli Yollar, Park ve Kurallar',
     },
     guidesIndexTitle: 'Gürcistan Araba ile Gezi Rehberi: Rotalar ve İpuçları',
     guidesIndexDesc:
@@ -464,6 +472,7 @@ export const SEO_UI: Record<Locale, SeoUiStrings> = {
       '/guides/rent-car-georgia-without-credit-card': 'بدون بطاقة ائتمان وتأمين',
       '/guides/best-natural-qvevri-wineries-georgia': '🍇 مزارع كاخيتي وإيميريتي',
       '/guides/things-to-do-batumi-winter': '❄️ باتومي في الشتاء (غوديردزي)',
+      '/guides/georgia-driving-rules-tolls-parking-fines': '🚦 الطرق والمواقف وقوانين القيادة',
     },
     guidesIndexTitle: 'دليل السفر بالسيارة في جورجيا: برامج سياحية ومسارات جاهزة',
     guidesIndexDesc:
@@ -513,6 +522,7 @@ export const SEO_UI: Record<Locale, SeoUiStrings> = {
       '/guides/rent-car-georgia-without-credit-card': 'بدون کارت اعتباری و دیپوزیت',
       '/guides/best-natural-qvevri-wineries-georgia': '🍷 تاکستان‌ها و کافه‌های گرجستان',
       '/guides/things-to-do-batumi-winter': '❄️ باتومی در زمستان (گودردزی)',
+      '/guides/georgia-driving-rules-tolls-parking-fines': '🚦 عوارض جاده، پارکینگ و قوانین',
     },
     guidesIndexTitle: 'راهنمای سفر با خودرو در گرجستان: مسیرها و نکات محلی',
     guidesIndexDesc:

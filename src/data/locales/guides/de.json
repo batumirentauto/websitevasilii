@@ -612,5 +612,164 @@
         "a": "Ja, das Paragraph Resort & Spa ist ganzjährig geöffnet — inklusive des Indoor-Aquariums, des SPA-Bereichs und des beheizten Meerwasser-Außenpools."
       }
     ]
+  },
+  "georgia-driving-rules-tolls-parking-fines": {
+    "title": "Gibt es Mautstraßen in Georgien? + Parken, Tanken, Handy-Bußgelder, Unfälle & Tiere auf der Straße",
+    "description": "Ehrlicher Fahr-Guide für Georgien: keine Mautstraßen, warum man einen Unfall niemals unter der Hand regeln darf, Polizeistrafen fürs Handy am Steuer, Pflicht zum physischen Führerschein, Abschnittskontrollen (+15 km/h), Parken, Tankstellen & Kühe auf Autobahnen.",
+    "badge": "🚦 Fahr-Guide • Maut, Parken, Polizei & Verkehrsregeln in Georgien",
+    "h1": "Gibt es Mautstraßen in Georgien? Parken, Tanken, Handy-Bußgelder & echte lokale Verkehrsregeln",
+    "subtitle": "Kurze Antwort: In Georgien gibt es weder Mautstraßen noch Vignetten. Dennoch gibt es 5 typische Praxisregeln, bei denen Touristen Geld verlieren — von der privaten Einigung nach Bagatellunfällen bis zu Bußgeldern fürs Handy in der Hand und Kühen auf Autobahn-Mittelstreifen.",
+    "readTime": "7 Min. Lesezeit",
+    "breadcrumb": "Maut, Regeln & Bußgelder",
+    "intro": "Autofahren in Georgien ist unkompliziert: Die Hauptachsen zwischen Tiflis, Kutaissi und Batumi sind kostenlos und gut ausgebaut, und Google Maps sowie Waze funktionieren zuverlässig. Damit Sie Ihre Rundreise ohne ein einziges Bußgeld und ohne Ärger genießen können, sollten Sie als ausländischer Fahrer vor dem Start diese praktischen Regeln vor Ort kennen.",
+    "comparisonHeading": "Kurzübersicht: Verkehrsregeln in Georgien",
+    "comparisonTable": {
+      "headers": [
+        "Thema",
+        "Regel in Georgien",
+        "Worauf Sie achten sollten"
+      ],
+      "rows": [
+        [
+          "Mautstraßen / Vignetten",
+          "Keine (0 ₾)",
+          "Alle Autobahnen & Bergstraßen sind für Pkw kostenlos"
+        ],
+        [
+          "Handy in der Hand beim Fahren",
+          "Wird von der Streifenpolizei konsequent bestraft",
+          "Immer Halterung am Armaturenbrett, Bluetooth oder CarPlay nutzen"
+        ],
+        [
+          "Führerschein",
+          "Physisches Original erforderlich",
+          "Digitale Führerscheine / App-Nachweise werden für Ausländer NICHT akzeptiert"
+        ],
+        [
+          "Blitzer & Tempokontrollen",
+          "+15 km/h Toleranzpuffer",
+          "Auf Autobahnen messen Kameras die Durchschnittsgeschwindigkeit pro Abschnitt"
+        ],
+        [
+          "Kleiner Verkehrsunfall",
+          "Immer 112 anrufen & Protokoll aufnehmen lassen",
+          "Niemals unter der Hand einigen — die Versicherung verlangt einen offiziellen Polizeibericht"
+        ],
+        [
+          "Alkohol am Steuer",
+          "Strenge 0,3-‰-Grenze",
+          "Hohe Strafen & Führerscheinentzug; kostenlos einen 2. Fahrer eintragen (0 ₾)"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "id": "toll-roads-fuel-parking",
+        "badge": "1. Maut, Tanken & Parken",
+        "heading": "Keine Mautstraßen, die besten Tankstellen & Stadt-Parken in Tiflis und Batumi",
+        "paragraphs": [
+          "In ganz Georgien gibt es für Pkw keine Mautstraßen, keine Mautstationen und keine Autobahnvignetten — Sie fahren im gesamten Land völlig gebührenfrei."
+        ],
+        "bullets": [
+          "Die besten Tankstellenketten: Wissol, Rompetrol, Gulf und Socar bieten verlässliche Kraftstoffqualität und akzeptieren Karte wie Bargeld (in der Regel betankt Sie ein Tankwart).",
+          "Kostenpflichtiges Parken in Tiflis & Batumi: In den Innenstadtzonen gilt stündliches Zonenparken, das per App oder am Parkautomaten über das Kennzeichen bezahlt wird. Parkkontrolleure sind häufig unterwegs.",
+          "Kamerabußgelder online prüfen: Eventuelle Blitzer-Tickets lassen sich jederzeit über das Kennzeichen auf protocols.ge abfragen."
+        ]
+      },
+      {
+        "id": "accident-never-settle-informally",
+        "badge": "2. Regel Nr. 1 nach jedem Unfall",
+        "heading": "Warum Sie sich nach einem Parkrempler niemals „auf der Stelle einigen“ dürfen",
+        "paragraphs": [
+          "Wenn ein einheimischer Fahrer Ihr Auto streift (selbst bei einem kleinen Kratzer an Stoßstange oder Spiegel), hören Sie fast sicher dieselbe emotionale Bitte: „Mein Freund, ruf bitte keine Polizei — ich habe meinen eigenen Mechaniker, ich zahle morgen alles.“ Gehen Sie bei einem versicherten Mietwagen niemals darauf ein."
+        ],
+        "bullets": [
+          "Kein Polizeiprotokoll (112) = keine Leistung der CDW-Vollkaskoversicherung.",
+          "Sobald Sie auf Basis eines mündlichen Versprechens weiterfahren, geht der Unfallgegner oft nicht mehr ans Telefon — und Sie bleiben im Ausland auf der gesamten Reparaturrechnung sitzen.",
+          "Dokumentiert die Streifenpolizei offiziell die Schuld des anderen Fahrers, deckt die umfassende CDW-Versicherung den Schaden komplett ab — ohne Kosten für Sie.",
+          "Richtiges Vorgehen: Fahrzeuge nicht bewegen (oder zuvor ein klares Video inklusive Fahrbahnmarkierungen aufnehmen), den Vermieter anrufen sowie die 112 wählen (englischsprachige Disponenten 24/7) und höflich auf ein offizielles Protokoll bestehen."
+        ],
+        "callout": "VASILII RENT bietet eine eigene 24/7-Notfall- und Unfallhotline (+995 591 181 430) — wir begleiten Sie Schritt für Schritt."
+      },
+      {
+        "id": "phone-fines-and-license",
+        "badge": "3. Polizei & Führerscheinregeln",
+        "heading": "Bußgelder fürs Handy in der Hand & Pflicht zum physischen Führerschein",
+        "paragraphs": [
+          "Die georgische Streifenpolizei patrouilliert ständig mit eingeschaltetem Dachblaulicht und setzt zwei Regeln besonders strikt durch:"
+        ],
+        "bullets": [
+          "Handy am Steuer in der Hand: Die Polizei winkt Fahrer aktiv heraus und verhängt Bußgelder, selbst wenn Sie das Smartphone nur kurz in die Hand nehmen, um auf Google Maps zu schauen. Befestigen Sie das Handy immer in einer Halterung und nutzen Sie Bluetooth oder Apple CarPlay.",
+          "Nur der physische Original-Führerschein gilt: Digitale Führerscheine in Apps oder Fotos auf dem Handy werden für ausländische Fahrer in Georgien NICHT anerkannt und wie Fahren ohne Führerschein behandelt.",
+          "Internationaler Führerschein (IDP): Wenn Ihr nationaler Führerschein in lateinischer Schrift ausgestellt ist (EU, UK, USA, Kanada, Australien, VAE, Israel, GUS mit lateinischer Schrift), ist kein IDP nötig."
+        ]
+      },
+      {
+        "id": "speed-cameras-alcohol",
+        "badge": "4. Blitzer & Alkoholgrenze",
+        "heading": "Abschnittskontrollen (+15 km/h Toleranz) & strenge Promillegrenze",
+        "bullets": [
+          "Abschnittsweise Durchschnittsgeschwindigkeitsmessung: Auf der Autobahn Tiflis–Kutaissi–Batumi hilft kurzes Abbremsen vor einem einzelnen Kameramast nicht — das System berechnet die Durchschnittsgeschwindigkeit über den gesamten Streckenabschnitt.",
+          "Toleranz bei Tempolimits: +15 km/h über dem ausgeschilderten Limit (in einer 90er-Zone beginnen Bußgelder beispielsweise ab 106 km/h).",
+          "Promillegrenze: Strenges Limit von 0,3 ‰ mit hohen Geldstrafen und Führerscheinentzug. Planen Sie für Weintouren in Kachetien eine Übernachtung ein oder tragen Sie kostenlos einen 2. Fahrer (0 ₾) in den Vertrag ein."
+        ]
+      },
+      {
+        "id": "cows-pigs-on-highways",
+        "badge": "5. Tiere auf den Straßen",
+        "heading": "Kühe auf Autobahn-Mittelstreifen & Schweine in Westgeorgien",
+        "paragraphs": [
+          "Nutztiere begegnen Ihnen in Georgien nicht nur auf den Bergserpentinen in Swanetien oder Kasbegi — bleiben Sie selbst auf mehrspurigen Schnellstraßen aufmerksam:"
+        ],
+        "bullets": [
+          "Kühe auf Autobahnen: Rinder grasen seelenruhig direkt auf dem begrünten Mittelstreifen großer Autobahnen und überqueren in der Dämmerung auf dem Heimweg plötzlich schnelle Fahrspuren.",
+          "Schweine in Westgeorgien (Imereti, Samegrelo, Adscharien): niedriger, flinker und im Zwielicht schwerer rechtzeitig zu erkennen.",
+          "Goldene Regel: Nehmen Sie vor unübersichtlichen Kurven und immer dann, wenn Sie Tiere am Straßenrand oder auf dem Mittelstreifen sehen, rechtzeitig Gas weg."
+        ]
+      }
+    ],
+    "tipsHeading": "So fahren Sie in Georgien völlig entspannt",
+    "tips": [
+      {
+        "icon": "🛡️",
+        "title": "Volle CDW + TPL-Versicherung inklusive",
+        "text": "Umfassender Versicherungsschutz ist in jedem Tarif von VASILII RENT enthalten — mit 0 ₾ Selbstbeteiligung für Fahrer ab 2 Jahren Fahrpraxis."
+      },
+      {
+        "icon": "🚨",
+        "title": "24/7 Pannen- & Unfallhilfe",
+        "text": "Eigene Notfallhotline plus Ersatzwagen-Garantie, damit Ihre Reise niemals ins Stocken gerät."
+      },
+      {
+        "icon": "👥",
+        "title": "Kostenloser Zweitfahrer (0 ₾)",
+        "text": "Teilen Sie sich lange Autobahnetappen und Weinverkostungen ganz ohne Aufpreis."
+      },
+      {
+        "icon": "🛣️",
+        "title": "Unbegrenzte Kilometer & 0 ₾ Kaution",
+        "text": "Entdecken Sie Georgien frei ohne Kilometerbegrenzung und ohne Kreditkartenblockierung."
+      }
+    ],
+    "carsHeading": "Zuverlässige, vollversicherte Mietwagen für Ihre Fahrt durch Georgien",
+    "carsSubtitle": "Die gezeigten Preise beinhalten den Rabatt für 6–13 Tage (-20 %). 0 ₾ Kaution, volle CDW + TPL-Versicherung, unbegrenzte Kilometer & 24/7-Support.",
+    "faqs": [
+      {
+        "q": "Gibt es in Georgien Mautstraßen oder Vignetten?",
+        "a": "Nein! In Georgien gibt es für Pkw weder Mautstraßen noch Vignetten — jede Straße, einschließlich der Autobahn Tiflis–Kutaissi–Batumi, ist komplett kostenlos."
+      },
+      {
+        "q": "Bestraft die georgische Polizei Touristen, wenn sie beim Fahren ein Handy in der Hand halten?",
+        "a": "Ja, die Streifenpolizei verhängt aktiv Bußgelder, wenn man beim Fahren ein Handy in der Hand hält — selbst wenn man nur kurz auf die Navigation schaut. Nutzen Sie immer eine Handyhalterung oder Bluetooth / CarPlay."
+      },
+      {
+        "q": "Was soll ich tun, wenn mich ein einheimischer Fahrer bittet, einen kleinen Unfall ohne Polizei zu regeln?",
+        "a": "Stimmen Sie niemals einer privaten Einigung ohne Polizei zu. Rufen Sie immer die 112 und Ihren Vermieter an, damit ein offizielles Polizeiprotokoll erstellt wird — andernfalls kann die Vollkaskoversicherung die Reparatur nicht übernehmen."
+      },
+      {
+        "q": "Wie kann ich prüfen, ob ich in Georgien ein Blitzer-Bußgeld erhalten habe?",
+        "a": "Sie können Kamerabußgelder jederzeit online über das Kfz-Kennzeichen auf dem offiziellen Portal protocols.ge überprüfen."
+      }
+    ]
   }
 }
